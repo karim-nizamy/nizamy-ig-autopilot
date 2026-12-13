@@ -14,5 +14,17 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_qa_5.jpg"
     ],
     "published_at": "2026-12-13T21:01:37.442884+02:00"
+  },
+  {
+    "id": "b2_story_night",
+    "type": "story",
+    "status": "published",
+    "ig_media_id": "17884403109553960",
+    "creation_id": "17931154740260060",
+    "permalink": "https://www.instagram.com/stories/nizamy.app/4051508845066666191",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b2_story_night.jpg"
+    ],
+    "published_at": "2026-12-13T23:32:00.440149+02:00"
   }
 ]
