@@ -84,5 +84,29 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_5.jpg"
     ],
     "published_at": "2026-12-14T14:36:19.081577+02:00"
+  },
+  {
+    "id": "b1_typo",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18503794783119315",
+    "creation_id": "17931362766260060",
+    "permalink": "https://www.instagram.com/p/Dg75EK0l3Q5/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_typo.jpg"
+    ],
+    "published_at": "2026-12-14T18:33:19.519090+02:00"
+  },
+  {
+    "id": "b1_typo",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122111730561567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_typo.jpg"
+    ],
+    "published_at": "2026-12-14T18:33:26.022466+02:00"
   }
 ]

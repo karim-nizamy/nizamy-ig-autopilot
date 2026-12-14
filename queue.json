@@ -50,9 +50,16 @@
     "caption": "الرسالة اللي محتاج تقرأها قبل ما تأجّل لبكرة 🌿✨\n\nخطوة صغيرة النهارده أحسن من خطة مثالية متأجلة للأسبوع الجاي.\nابعتها لصاحبك اللي مستني «الوقت المناسب» عشان يبدأ 👇\n\n#نظامي #تحفيز #ابدأ_الآن #تنظيم_الوقت #تطوير_الذات",
     "publish_at": "2026-12-14T18:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-14T18:33:19.519090+02:00",
+    "ig_media_id": "18503794783119315",
+    "permalink": "https://www.instagram.com/p/Dg75EK0l3Q5/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-14T18:33:26.022466+02:00",
+    "fb_post_id": "1491203177416349_122111730561567228"
   },
   {
     "id": "b1_split",
