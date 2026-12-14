@@ -375,6 +375,23 @@ class InstagramPublisher:
             raise MetaAPIError(f"Missing container id in /media response: {res}")
         return str(creation_id)
 
+    def create_container_with_collab_fallback(
+        self, payload: dict[str, Any]
+    ) -> tuple[str, str | None]:
+        """Create container, retrying without 'collaborators' if Meta API rejects it."""
+        try:
+            return self.create_container(payload), None
+        except MetaAPIError as exc:
+            if "collaborators" not in payload:
+                raise
+            warning = (
+                "Meta API rejected 'collaborators'; fell back to publishing without "
+                f"collaborators ({exc})"
+            )
+            print(f"[warn][ig] {warning}", file=sys.stderr)
+            fallback_payload = {k: v for k, v in payload.items() if k != "collaborators"}
+            return self.create_container(fallback_payload), warning
+
     def wait_for_container(
         self,
         creation_id: str,
@@ -442,6 +459,7 @@ class InstagramPublisher:
 
         clean_caption = caption.strip()
         clean_collabs = normalize_collaborators(collaborators, mode)
+        collab_warning: str | None = None
 
         if mode == "post":
             if len(media_items) != 1 or media_items[0][1] != "image":
@@ -451,7 +469,7 @@ class InstagramPublisher:
                 payload["caption"] = clean_caption
             if clean_collabs:
                 payload["collaborators"] = json.dumps(clean_collabs)
-            creation_id = self.create_container(payload)
+            creation_id, collab_warning = self.create_container_with_collab_fallback(payload)
             self.wait_for_container(creation_id, timeout=120, poll_interval=3)
             media_id = self.publish_container(creation_id)
 
@@ -480,7 +498,9 @@ class InstagramPublisher:
                 parent_payload["caption"] = clean_caption
             if clean_collabs:
                 parent_payload["collaborators"] = json.dumps(clean_collabs)
-            creation_id = self.create_container(parent_payload)
+            creation_id, collab_warning = self.create_container_with_collab_fallback(
+                parent_payload
+            )
             self.wait_for_container(creation_id, timeout=180, poll_interval=4)
             media_id = self.publish_container(creation_id)
 
@@ -515,7 +535,9 @@ class InstagramPublisher:
                 reel_payload["cover_url"] = cover_url
             if thumb_offset is not None:
                 reel_payload["thumb_offset"] = str(thumb_offset)
-            creation_id = self.create_container(reel_payload)
+            creation_id, collab_warning = self.create_container_with_collab_fallback(
+                reel_payload
+            )
             self.wait_for_container(creation_id, timeout=300, poll_interval=5)
             media_id = self.publish_container(creation_id)
 
@@ -524,6 +546,8 @@ class InstagramPublisher:
             "creation_id": creation_id,
             "ig_media_id": media_id,
             "permalink": permalink,
+            "collaborators_applied": bool(clean_collabs and not collab_warning),
+            "collaborators_warning": collab_warning,
         }
 
 
@@ -1032,6 +1056,11 @@ def process_queue(
                 }
                 if collaborators:
                     log_entry["collaborators"] = collaborators
+                    log_entry["collaborators_applied"] = bool(
+                        result.get("collaborators_applied")
+                    )
+                if result.get("collaborators_warning"):
+                    log_entry["collaborators_warning"] = result["collaborators_warning"]
                 append_log_entry(log_path, log_entry)
                 print(
                     f"[ok][ig] Published '{item_id}' -> ig_media_id={result['ig_media_id']}"
@@ -1229,6 +1258,11 @@ def main(argv: list[str] | None = None) -> int:
         }
         if collaborators:
             log_record["collaborators"] = collaborators
+            log_record["collaborators_applied"] = bool(
+                result.get("collaborators_applied")
+            )
+        if result.get("collaborators_warning"):
+            log_record["collaborators_warning"] = result["collaborators_warning"]
         append_log_entry(Path(args.log_file), log_record)
 
         if fb_page_id:

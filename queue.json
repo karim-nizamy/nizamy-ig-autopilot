@@ -288,5 +288,295 @@
     "status": "pending",
     "ig_published": false,
     "fb_published": false
+  },
+  {
+    "id": "b5_break_trick_carousel",
+    "type": "carousel",
+    "files": [
+      "b5_break_1.jpg",
+      "b5_break_2.jpg",
+      "b5_break_3.jpg",
+      "b5_break_4.jpg"
+    ],
+    "caption": "أكبر غلطة بنعملها في «البريك»: إننا بنريح من الشغل أو المذاكرة… على شاشة الموبايل! 📱🔋\n\nجرب النهارده في البريك الجاي تسيب الموبايل ٥ دقايق وتاخد راحة حقيقية، وهتحس بفرق غريب أول ما ترجع.\n\nبتعمل إيه في البريك عادةً؟ 😅👇\n#نظامي #راحة_الذهن #تركيز #مذاكرة #تطوير_الذات",
+    "publish_at": "2026-12-21T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false,
+    "collaborators": [
+      "its_karim_abdelaziz"
+    ]
+  },
+  {
+    "id": "b5_story_dua",
+    "type": "story",
+    "files": [
+      "b5_story_dua.jpg"
+    ],
+    "caption": "",
+    "publish_at": "2026-12-22T09:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b5_flex_schedule",
+    "type": "post",
+    "files": [
+      "b5_flex_schedule.jpg"
+    ],
+    "caption": "الجدول العسكري اللي بنكتبه يوم الجمعة بالليل بحماس… ونرميه يوم السبت الضهر! 😅📋\n\nالسّر إنك دايمًا تعمل لنفسك «حد أدنى» للأيام اللي طاقتك فيها قليلة، بدل ما الجدول كله يقع منك.\n\nمكتوبلك كام ساعة النهارده في جدولك؟ 👇\n#نظامي #تنظيم_الوقت #جداول #مذاكرة #انتاجية",
+    "publish_at": "2026-12-22T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b5_23min_tax",
+    "type": "post",
+    "files": [
+      "b5_23min_tax.jpg"
+    ],
+    "caption": "النظرة السريعة «أشوف مين بعتلي في ١٠ ثواني» طلعت بتضيع ٢٣ دقيقة تركيز كاملة! ⏱️🧠\n\nاقلب موبايلك على وشه أو فعّل «عدم الإزعاج» وقت الشغل والمذاكرة… وهتخلص في ساعة اللي كان بياخد ٤ ساعات.\n\n#نظامي #تركيز #علم_النفس #مذاكرة #انتاجية",
+    "publish_at": "2026-12-22T18:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b5_time_thief",
+    "type": "post",
+    "files": [
+      "b5_time_thief.jpg"
+    ],
+    "caption": "خلينا صرحاء مع نفسنا النهارده… أكتر واحدة في الـ ٤ بتضيع وقتك إيه؟ 🤔👇\n\nاكتب رقمها في الكومنتات، وهرد عليك بالحل العملي بتاعها في بوست جاي! 🌿\n#نظامي #تطوير_الذات #تنظيم_الوقت #عادات #انتاجية",
+    "publish_at": "2026-12-23T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b6_morning_barakah_carousel",
+    "type": "carousel",
+    "files": [
+      "b6_morning_1.jpg",
+      "b6_morning_2.jpg",
+      "b6_morning_3.jpg",
+      "b6_morning_4.jpg"
+    ],
+    "caption": "السر مش إن يومك محتاج ساعات أكتر… السر إنك تحمي «أول ساعة» في يومك! 🌅🌿\n\nالبركة في البكور مع صفاء ذهنك قبل زحمة الإشعارات بتخليك تخلّص في ساعة اللي بياخد منك ٣ ساعات بالليل.\n\nأنت من فريق الصبح بدري ولا لسه بتحاول تظبطها؟ 😅👇\n#نظامي #بركة_البكور #الفجر #تنظيم_الوقت #تركيز",
+    "publish_at": "2026-12-23T18:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false,
+    "collaborators": [
+      "its_karim_abdelaziz"
+    ]
+  },
+  {
+    "id": "b6_story_parkinson",
+    "type": "story",
+    "files": [
+      "b6_story_parkinson.jpg"
+    ],
+    "caption": "",
+    "publish_at": "2026-12-24T10:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b6_huberman_morning_light",
+    "type": "post",
+    "files": [
+      "b6_huberman.jpg"
+    ],
+    "caption": "قبل ما تجري على كوباية القهوة وأنت لسه قايم… افتح البلكونة أو الشباك ١٠ دقايق لضوء النهار الطبيعي! ☀️🧠\n\nد. أندرو هوبرمان (أستاذ الأعصاب بجامعة ستانفورد) بيأكد إن ضوء الصبح هو اللي بيشغّل «مؤقت التركيز» في مخّك الصبح و«مؤقت النوم العميق» بالليل.\n\nجربها ٣ أيام ولاحظ الفرق في نومك وطاقتك! 🌿\n#نظامي #أندرو_هوبرمان #نوم_صحي #تركيز #عادات_صحية",
+    "publish_at": "2026-12-24T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false,
+    "collaborators": [
+      "its_karim_abdelaziz"
+    ]
+  },
+  {
+    "id": "b6_multitasking_myth",
+    "type": "post",
+    "files": [
+      "b6_multitasking.jpg"
+    ],
+    "caption": "لما تفتح ٣ حاجات مع بعض وتحس إنك «منجز»… وبعد ساعتين تلاقي نفسك ما خلصتش ولا واحدة منهم! 😅📉\n\nأبحاث علم النفس المعرفي بتوضح إن التنقّل السريع بين المهام بيقلّل إنتاجيتك بنسبة توصل لـ ٤٠٪ ويزوّد الأخطاء.\n\nاقفل كل حاجة وامسك مهمة واحدة بس لمدة ٤٥ دقيقة… وهتشوف الفرق بنفسك! 🌿\n#نظامي #تعدد_المهام #تركيز #مذاكرة #انتاجية",
+    "publish_at": "2026-12-24T18:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b6_ibn_alqayyim_time",
+    "type": "post",
+    "files": [
+      "b6_ibn_alqayyim.jpg"
+    ],
+    "caption": "كلمة تستاهل نقف قدامها كل يوم قبل ما نضيّع ساعاتنا من غير ما نحس… 🌿⏳\n\n«إضاعة الوقت أشد من الموت؛ لأن إضاعة الوقت تقطعك عن الله والدار الآخرة، والموت يقطعك عن الدنيا وأهلها.» — الإمام ابن القيم رحمه الله.\n\nاللهم بارك لنا في أوقاتنا وأعمارنا وأعنّا على استغلالها فيما يرضيك. 🤲\n#نظامي #ابن_القيم #قيمة_الوقت #تنظيم_الوقت #تطوير_الذات",
+    "publish_at": "2026-12-25T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b7_perfectionism_trap_carousel",
+    "type": "carousel",
+    "files": [
+      "b7_perfectionism_1.jpg",
+      "b7_perfectionism_2.jpg",
+      "b7_perfectionism_3.jpg",
+      "b7_perfectionism_4.jpg"
+    ],
+    "caption": "أغلب الوقت اللي بتأجّل فيه مش عشان أنت «كسلان»… عشان مخّك خايف يبدأ في مهمة شكلها ضخم! 🧠⚡\n\nصغّر أول خطوة، اقبل إن البداية تبقى بسيطة، وهتلاقي نفسك ماشي أسرع مما تتخيل.\n\nإيه أكتر مهمة مأجّلها من أول الأسبوع؟ اكتبها في كومنت وابدأ فيها ١٠ دقايق دلوقتي! 👇🌿\n#نظامي #التسويف #المثالية #مذاكرة #تطوير_الذات",
+    "publish_at": "2026-12-25T18:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false,
+    "collaborators": [
+      "its_karim_abdelaziz"
+    ]
+  },
+  {
+    "id": "b7_story_10min",
+    "type": "story",
+    "files": [
+      "b7_story_10min.jpg"
+    ],
+    "caption": "",
+    "publish_at": "2026-12-26T10:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b7_essentialism",
+    "type": "post",
+    "files": [
+      "b7_essentialism.jpg"
+    ],
+    "caption": "أكبر فرق بين شخص «مشغول طول اليوم» وشخص «منجز بجد»: الثاني بيعرف يقول «لأ» للحاجات اللي مش أولوية! 🎯🌿\n\nجريج ماكيون في كتاب «الجوهرية» بيلخصها في جملة: لو ما اخترتش أولوياتك بنفسك، الظروف والناس هيختاروهالك.\n\nإيه أهم أولوية واحدة عندك الأسبوع ده؟ 👇\n#نظامي #الجوهرية #تنظيم_الوقت #أولويات #انتاجية",
+    "publish_at": "2026-12-26T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b7_pareto_8020",
+    "type": "post",
+    "files": [
+      "b7_pareto_8020.jpg"
+    ],
+    "caption": "قاعدة الـ ٨٠/٢٠ بتوفر عليك نص مجهودك اليومي! 📊🌿\n\nبدل ما توزّع طاقتك على ١٠ مهام صغيرة، اختار أهم مهمتين بس وابدأ بيهم قبل أي حاجة تانية.\n\nجرب تختار مهمتينك الأساسيتين النهارده! 👇\n#نظامي #قاعدة_٨٠_٢٠ #تنظيم_الوقت #مذاكرة #انتاجية",
+    "publish_at": "2026-12-26T18:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b7_ibn_aljawzi_time",
+    "type": "post",
+    "files": [
+      "b7_ibn_aljawzi.jpg"
+    ],
+    "caption": "الإمام ابن الجوزي رحمه الله لخّص سر البركة والإنجاز في جملة واحدة: «اعرف شرف زمانك وقدر وقتك، وقدّم الأفضل فالأفضل». 🌿📖\n\nاللهم أعنّا على حفظ أوقاتنا فيما ينفعنا في ديننا ودنيانا. 🤲\n#نظامي #صيد_الخاطر #ابن_الجوزي #قيمة_الوقت #تطوير_الذات",
+    "publish_at": "2026-12-27T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b8_brain_dump_carousel",
+    "type": "carousel",
+    "files": [
+      "b8_brain_dump_1.jpg",
+      "b8_brain_dump_2.jpg",
+      "b8_brain_dump_3.jpg",
+      "b8_brain_dump_4.jpg"
+    ],
+    "caption": "لو مخّك بيفتح ١٠٠ ملف ومهمة أول ما تطفّي النور وتنام… جرب «تفريغ الدماغ» في ٣ دقايق قبل النوم! 🌙📝\n\nأول ما تكتب مهام بكرة على ورقة أو في نظامي، مخّك بيهدى وتصحى تاني يوم عارف هتبدأ بإيه فورًا.\n\nبتكتب مهامك من بالليل ولا الصبح؟ 👇\n#نظامي #نوم_عميق #تنظيم_الوقت #هدوء_نفسي #عادات",
+    "publish_at": "2026-12-27T18:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false,
+    "collaborators": [
+      "its_karim_abdelaziz"
+    ]
+  },
+  {
+    "id": "b8_story_offline",
+    "type": "story",
+    "files": [
+      "b8_story_offline.jpg"
+    ],
+    "caption": "",
+    "publish_at": "2026-12-28T10:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b8_feynman_technique",
+    "type": "post",
+    "files": [
+      "b8_feynman.jpg"
+    ],
+    "caption": "أقوى طريقة تذاكر بيها وتفتكر المعلومة في الامتحان من غير ما تنسى! 🧠📚\n\n«تقنية فاينمان»: بعد ما تقرأ الدرس، اقفل الكتاب وحاول تشرحه بصوت عالي بأبسط كلمات كأنك بتشرحه لطفل… الحتة اللي هتتلعثم فيها هي بالظبط اللي محتاج تراجعها!\n\nجربها في مذاكرة النهارده وابعتها لصاحبك اللي عنده امتحانات! 👇🌿\n#نظامي #طريقة_فاينمان #مذاكرة #امتحانات #فهم_عميق",
+    "publish_at": "2026-12-28T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false,
+    "collaborators": [
+      "its_karim_abdelaziz"
+    ]
+  },
+  {
+    "id": "b8_consistency_30min",
+    "type": "post",
+    "files": [
+      "b8_consistency.jpg"
+    ],
+    "caption": "اللي بيقرأ ٣ صفحات كل يوم هيختم قبل اللي بيستنى «يوم فاضي» يقرأ فيه جزء كامل! 📈🌿\n\n٣٠ دقيقة ثابتة كل يوم بتبني عادة ومهارة حقيقية من غير احتراق ولا إحباط… «أحبُّ الأعمال إلى الله أدومُها وإن قلّ».\n\nإيه العادة اللي نفسك تثبّت عليها ٣٠ دقيقة يوميًا؟ 👇\n#نظامي #الاستمرارية #القليل_الدائم #عادات #تطوير_الذات",
+    "publish_at": "2026-12-28T18:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b8_imam_shafii_momentum",
+    "type": "post",
+    "files": [
+      "b8_shafii.jpg"
+    ],
+    "caption": "بيت شعر للإمام الشافعي رحمه الله بيشرح ليه القعدة الطويلة من غير هدف بتجيب ملل وضيق! 🌊🌿\n\n«إِنِّي رَأَيْتُ وُقُوفَ المَاءِ يُفْسِدُهُ • إِنْ سَاحَ طَابَ وَإِنْ لَمْ يَجْرِ لَمْ يَطِبِ»\n\nاتحرّك النهارده ولو خطوة واحدة في علم أو طاعة أو شغل نافع… الحركة بركة!\n#نظامي #الإمام_الشافعي #الهمة #تطوير_الذات #استمرارية",
+    "publish_at": "2026-12-29T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
   }
 ]
