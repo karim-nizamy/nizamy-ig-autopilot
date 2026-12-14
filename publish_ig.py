@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Nizamy IG Autopilot publisher using the official Meta Graph API.
+"""Nizamy Autopilot publisher for Instagram & Facebook Page using Meta Graph API.
 
-Supports 4 Instagram publishing modes (post, carousel, story, reel),
-automatic PNG/WebP/BMP -> JPEG (92%) conversion, public URL verification /
-optional GitHub Contents API upload, Cairo-timezone scheduling with a strict
-`approved: true` gate, and structured logging to `published_log.json`.
+Supports simultaneous publishing to Instagram (`@nizamy.app`) and Facebook Page
+(`نظامي - Nizamy`) across 4 modes (post, carousel, story, reel), automatic
+PNG/WebP/BMP -> JPEG (92%) conversion, public URL verification / optional GitHub
+Contents API upload, Cairo-timezone scheduling with a strict `approved: true`
+gate, independent `ig_published`/`fb_published` tracking, Facebook duplicate
+detection via recent posts, and structured logging to `published_log.json`.
 """
 
 from __future__ import annotations
@@ -38,6 +40,7 @@ except Exception:  # pragma: no cover - fallback when tzdata is absent
 
 DEFAULT_MEDIA_BASE_URL = "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/"
 DEFAULT_GRAPH_VERSION = "v21.0"
+DEFAULT_FB_PAGE_ID = "1491203177416349"
 IMAGE_CONVERT_EXTS = {".png", ".webp", ".bmp"}
 IMAGE_JPEG_EXTS = {".jpg", ".jpeg"}
 VIDEO_EXTS = {".mp4", ".mov", ".m4v"}
@@ -168,6 +171,11 @@ def normalize_collaborators(raw: Any, mode: str) -> list[str]:
     if len(cleaned) > 3:
         raise ValueError("Meta Graph API supports at most 3 collaborators per post")
     return cleaned
+
+
+def normalize_caption_prefix(text: str, length: int = 40) -> str:
+    """Normalize whitespace and return leading prefix for FB duplicate detection."""
+    return " ".join(text.split())[:length]
 
 
 def detect_media_kind(ref: str) -> str:
@@ -519,6 +527,242 @@ class InstagramPublisher:
         }
 
 
+class FacebookPublisher:
+    """Official Meta Graph API client for Facebook Page publishing."""
+
+    def __init__(
+        self,
+        page_id: str,
+        user_access_token: str,
+        api_version: str = DEFAULT_GRAPH_VERSION,
+    ) -> None:
+        self.page_id = str(page_id).strip()
+        self.base_url = f"https://graph.facebook.com/{api_version}"
+        self.user_session = requests.Session()
+        self.user_session.headers.update({"Authorization": f"Bearer {user_access_token}"})
+        self._page_session: requests.Session | None = None
+        self._page_name: str | None = None
+        self._recent_posts_cache: list[dict[str, Any]] | None = None
+
+    def _request(
+        self,
+        session: requests.Session,
+        method: str,
+        path_or_url: str,
+        *,
+        params: dict[str, Any] | None = None,
+        data: dict[str, Any] | None = None,
+        timeout: int = 30,
+    ) -> dict[str, Any]:
+        url = (
+            path_or_url
+            if path_or_url.startswith(("http://", "https://"))
+            else f"{self.base_url}/{path_or_url.lstrip('/')}"
+        )
+        resp = session.request(method, url, params=params, data=data, timeout=timeout)
+        try:
+            payload = resp.json()
+        except ValueError:
+            payload = {"raw": resp.text}
+
+        if not resp.ok or "error" in payload:
+            err = payload.get("error", payload)
+            if isinstance(err, dict):
+                msg = err.get("message") or str(err)
+                code = err.get("code")
+                subcode = err.get("error_subcode")
+                raise MetaAPIError(
+                    f"Facebook Graph API error ({resp.status_code}, code={code}, subcode={subcode}): {msg}"
+                )
+            raise MetaAPIError(f"Facebook Graph API error ({resp.status_code}): {err}")
+        return payload
+
+    def resolve_page_token(self) -> str:
+        """Fetch Page Access Token from GET /{api_version}/me/accounts."""
+        if self._page_session is not None:
+            return self._page_name or self.page_id
+
+        next_target: str | None = "me/accounts"
+        next_params: dict[str, Any] | None = {"fields": "id,name,access_token", "limit": 50}
+        while next_target:
+            res = self._request(
+                self.user_session, "GET", next_target, params=next_params
+            )
+            for page in res.get("data") or []:
+                if str(page.get("id")) == self.page_id:
+                    page_token = str(page.get("access_token") or "").strip()
+                    if not page_token:
+                        raise MetaAPIError(
+                            f"Facebook Page {self.page_id} found in me/accounts but access_token is missing"
+                        )
+                    self._page_name = str(page.get("name") or "")
+                    self._page_session = requests.Session()
+                    self._page_session.headers.update(
+                        {"Authorization": f"Bearer {page_token}"}
+                    )
+                    return self._page_name or self.page_id
+            next_target = (res.get("paging") or {}).get("next")
+            next_params = None
+
+        raise MetaAPIError(
+            f"Facebook Page {self.page_id} was not found in GET /me/accounts"
+        )
+
+    def _ensure_page_session(self) -> requests.Session:
+        if self._page_session is None:
+            self.resolve_page_token()
+        assert self._page_session is not None
+        return self._page_session
+
+    def get_recent_posts(self, limit: int = 10) -> list[dict[str, Any]]:
+        """Read recent posts from GET /{page_id}/posts (cached per run)."""
+        if self._recent_posts_cache is not None:
+            return self._recent_posts_cache
+        session = self._ensure_page_session()
+        res = self._request(
+            session,
+            "GET",
+            f"{self.page_id}/posts",
+            params={"fields": "id,message,created_time", "limit": limit},
+        )
+        posts = list(res.get("data") or [])
+        self._recent_posts_cache = posts
+        return posts
+
+    def find_existing_post_by_caption(self, caption: str) -> dict[str, Any] | None:
+        """Check last 10 FB posts for a matching caption prefix to avoid duplicates."""
+        clean_caption = caption.strip()
+        if not clean_caption:
+            return None
+        target_prefix = normalize_caption_prefix(clean_caption, 40)
+        if not target_prefix:
+            return None
+        for post in self.get_recent_posts(limit=10):
+            existing_msg = str(post.get("message") or "")
+            if existing_msg and normalize_caption_prefix(existing_msg, 40) == target_prefix:
+                return post
+        return None
+
+    def upload_unpublished_photo(self, image_url: str) -> str:
+        """Upload a photo with published=false for carousel attached_media or photo_stories."""
+        session = self._ensure_page_session()
+        res = self._request(
+            session,
+            "POST",
+            f"{self.page_id}/photos",
+            data={"url": image_url, "published": "false"},
+            timeout=60,
+        )
+        photo_id = res.get("id")
+        if not photo_id:
+            raise MetaAPIError(f"Missing photo id in /{self.page_id}/photos response: {res}")
+        return str(photo_id)
+
+    def publish_item(
+        self,
+        *,
+        mode: str,
+        media_items: list[tuple[str, str]],
+        caption: str = "",
+    ) -> dict[str, Any]:
+        """Publish post, carousel, story, or reel to the Facebook Page."""
+        if mode not in VALID_MODES:
+            raise ValueError(f"Unsupported mode '{mode}'. Expected one of {sorted(VALID_MODES)}")
+        if not media_items:
+            raise ValueError("At least one media file is required")
+
+        session = self._ensure_page_session()
+        clean_caption = caption.strip()
+
+        if mode != "story" and clean_caption:
+            existing = self.find_existing_post_by_caption(clean_caption)
+            if existing is not None:
+                return {
+                    "already_exists": True,
+                    "fb_post_id": str(existing.get("id") or ""),
+                    "created_time": existing.get("created_time"),
+                }
+
+        if mode == "post":
+            if len(media_items) != 1 or media_items[0][1] != "image":
+                raise ValueError("Facebook 'post' mode requires exactly 1 image file")
+            payload: dict[str, Any] = {
+                "url": media_items[0][0],
+                "published": "true",
+            }
+            if clean_caption:
+                payload["message"] = clean_caption
+            res = self._request(session, "POST", f"{self.page_id}/photos", data=payload, timeout=60)
+            fb_post_id = str(res.get("post_id") or res.get("id") or "")
+            if not fb_post_id:
+                raise MetaAPIError(f"Missing post id in /{self.page_id}/photos response: {res}")
+            if self._recent_posts_cache is not None and clean_caption:
+                self._recent_posts_cache.insert(0, {"id": fb_post_id, "message": clean_caption})
+            return {
+                "already_exists": False,
+                "fb_post_id": fb_post_id,
+                "fb_photo_id": str(res.get("id") or ""),
+            }
+
+        if mode == "carousel":
+            if not (2 <= len(media_items) <= 10):
+                raise ValueError("Facebook 'carousel' mode requires between 2 and 10 images")
+            if any(kind != "image" for _, kind in media_items):
+                raise ValueError("Facebook multi-photo carousel via attached_media supports images only")
+            photo_ids = [self.upload_unpublished_photo(url) for url, _ in media_items]
+            feed_payload: dict[str, Any] = {
+                f"attached_media[{idx}]": json.dumps({"media_fbid": pid})
+                for idx, pid in enumerate(photo_ids)
+            }
+            if clean_caption:
+                feed_payload["message"] = clean_caption
+            res = self._request(session, "POST", f"{self.page_id}/feed", data=feed_payload, timeout=60)
+            fb_post_id = str(res.get("id") or "")
+            if not fb_post_id:
+                raise MetaAPIError(f"Missing post id in /{self.page_id}/feed response: {res}")
+            if self._recent_posts_cache is not None and clean_caption:
+                self._recent_posts_cache.insert(0, {"id": fb_post_id, "message": clean_caption})
+            return {
+                "already_exists": False,
+                "fb_post_id": fb_post_id,
+                "fb_photo_ids": photo_ids,
+            }
+
+        if mode == "story":
+            if len(media_items) != 1 or media_items[0][1] != "image":
+                raise ValueError("Facebook 'story' mode via photo_stories requires 1 image file")
+            photo_id = self.upload_unpublished_photo(media_items[0][0])
+            time.sleep(2)
+            res = self._request(
+                session,
+                "POST",
+                f"{self.page_id}/photo_stories",
+                data={"photo_id": photo_id},
+                timeout=60,
+            )
+            fb_post_id = str(res.get("post_id") or res.get("id") or photo_id)
+            return {
+                "already_exists": False,
+                "fb_post_id": fb_post_id,
+                "fb_photo_id": photo_id,
+                "success": bool(res.get("success", True)),
+            }
+
+        # reel / video fallback
+        if len(media_items) != 1 or media_items[0][1] != "video":
+            raise ValueError("Facebook 'reel' mode requires 1 video file")
+        video_payload: dict[str, Any] = {"file_url": media_items[0][0]}
+        if clean_caption:
+            video_payload["description"] = clean_caption
+        res = self._request(
+            session, "POST", f"{self.page_id}/videos", data=video_payload, timeout=120
+        )
+        fb_post_id = str(res.get("id") or "")
+        if not fb_post_id:
+            raise MetaAPIError(f"Missing video id in /{self.page_id}/videos response: {res}")
+        return {"already_exists": False, "fb_post_id": fb_post_id}
+
+
 def build_media_config(args: argparse.Namespace) -> MediaConfig:
     """Create MediaConfig from environment variables and CLI args."""
     base_url = os.getenv("GITHUB_MEDIA_BASE_URL", DEFAULT_MEDIA_BASE_URL).strip()
@@ -548,23 +792,71 @@ def require_meta_credentials() -> tuple[str, str]:
     return ig_user_id, token
 
 
+def resolve_fb_page_id() -> str | None:
+    """Return configured Facebook Page ID, defaulting safely to Nizamy Page."""
+    raw = os.getenv("FB_PAGE_ID")
+    if raw is None:
+        return DEFAULT_FB_PAGE_ID
+    cleaned = raw.strip()
+    return cleaned or None
+
+
+def _is_ig_done(item: dict[str, Any]) -> bool:
+    if item.get("ig_published") is True:
+        return True
+    if "ig_published" not in item and item.get("status") == "published":
+        return True
+    return False
+
+
+def _is_fb_done(item: dict[str, Any]) -> bool:
+    return item.get("fb_published") is True
+
+
+def _is_ig_exhausted(item: dict[str, Any], ig_done: bool) -> bool:
+    if item.get("ig_status") == "failed":
+        return True
+    if "ig_status" not in item and item.get("status") == "failed" and not ig_done:
+        return True
+    return False
+
+
+def _is_fb_exhausted(item: dict[str, Any]) -> bool:
+    return item.get("fb_status") == "failed"
+
+
+def _sync_item_status(item: dict[str, Any], fb_enabled: bool) -> None:
+    ig_done = _is_ig_done(item)
+    fb_done = _is_fb_done(item)
+    ig_failed = _is_ig_exhausted(item, ig_done)
+    fb_failed = _is_fb_exhausted(item)
+    if ig_done:
+        item["status"] = "published"
+    elif ig_failed and (not fb_enabled or fb_failed or fb_done):
+        item["status"] = "failed"
+    else:
+        item["status"] = "pending"
+
+
 def process_queue(
     *,
     queue_path: Path,
     log_path: Path,
     media_cfg: MediaConfig,
-    publisher: InstagramPublisher | None,
+    ig_publisher: InstagramPublisher | None,
+    fb_publisher: FacebookPublisher | None = None,
+    fb_enabled: bool = False,
     dry_run: bool,
     target_id: str | None = None,
 ) -> int:
-    """Process due, explicitly approved (`approved: true`) pending items from queue.json."""
+    """Process due, approved items from queue.json across Instagram and Facebook."""
     queue = read_json_list(queue_path)
     if not queue:
         print("[queue] queue.json is empty.")
         return 0
 
     current_time = now_cairo()
-    candidates: list[tuple[datetime, dict[str, Any]]] = []
+    candidates: list[tuple[datetime, dict[str, Any], bool, bool]] = []
     skipped_unapproved = 0
     skipped_future = 0
 
@@ -572,12 +864,20 @@ def process_queue(
         item_id = item.get("id", "<unknown>")
         if target_id and item_id != target_id:
             continue
-        if item.get("status") != "pending":
+
+        ig_done = _is_ig_done(item)
+        fb_done = _is_fb_done(item)
+        ig_pending = (not ig_done) and (not _is_ig_exhausted(item, ig_done))
+        fb_pending = fb_enabled and (not fb_done) and (not _is_fb_exhausted(item))
+
+        if not ig_pending and not fb_pending:
             continue
+
         if item.get("approved") is not True:
             skipped_unapproved += 1
             print(f"[skip] {item_id}: approved is not true")
             continue
+
         publish_at_raw = item.get("publish_at")
         if not publish_at_raw:
             raise ValueError(f"Queue item '{item_id}' is missing 'publish_at'")
@@ -586,10 +886,10 @@ def process_queue(
             skipped_future += 1
             print(f"[wait] {item_id}: scheduled for {publish_dt.isoformat()} (Cairo)")
             continue
-        candidates.append((publish_dt, item))
+        candidates.append((publish_dt, item, ig_pending, fb_pending))
 
     if target_id and not candidates:
-        print(f"[queue] No eligible approved pending item found for id='{target_id}'.")
+        print(f"[queue] No eligible approved item needing IG/FB publish for id='{target_id}'.")
         return 0
 
     if not candidates:
@@ -599,11 +899,11 @@ def process_queue(
         )
         return 0
 
-    candidates.sort(key=lambda pair: pair[0])
+    candidates.sort(key=lambda entry: entry[0])
     http_session = requests.Session()
     failures = 0
 
-    for _, item in candidates:
+    for _, item, ig_pending, fb_pending in candidates:
         item_id = str(item.get("id"))
         mode = str(item.get("type", "")).lower().strip()
         files = item.get("files") or []
@@ -612,7 +912,10 @@ def process_queue(
         share_to_feed = bool(item.get("share_to_feed", True))
         thumb_offset = item.get("thumb_offset")
 
-        print(f"[item] Processing '{item_id}' (mode={mode}, files={len(files)})")
+        print(
+            f"[item] Processing '{item_id}' "
+            f"(mode={mode}, files={len(files)}, ig_pending={ig_pending}, fb_pending={fb_pending})"
+        )
         try:
             if not isinstance(files, list) or not files:
                 raise ValueError(f"Queue item '{item_id}' must have a non-empty 'files' list")
@@ -628,83 +931,196 @@ def process_queue(
                 )
                 if cover_kind != "image":
                     raise ValueError(f"cover_image for '{item_id}' must be an image")
-
-            if dry_run:
-                collab_note = f", collaborators={collaborators}" if collaborators else ""
-                print(f"[dry-run] Would publish '{item_id}' ({mode}{collab_note}): {resolved_media}")
-                continue
-
-            assert publisher is not None
-            result = publisher.publish_item(
-                mode=mode,
-                media_items=resolved_media,
-                caption=caption,
-                collaborators=collaborators,
-                cover_url=cover_url,
-                share_to_feed=share_to_feed,
-                thumb_offset=int(thumb_offset) if thumb_offset is not None else None,
-            )
-            published_at = now_cairo().isoformat()
-            item["status"] = "published"
-            item["published_at"] = published_at
-            item["ig_media_id"] = result["ig_media_id"]
-            if result.get("permalink"):
-                item["permalink"] = result["permalink"]
-            item.pop("last_error", None)
-            atomic_write_json(queue_path, queue)
-
-            log_entry: dict[str, Any] = {
-                "id": item_id,
-                "type": mode,
-                "status": "published",
-                "ig_media_id": result["ig_media_id"],
-                "creation_id": result["creation_id"],
-                "permalink": result.get("permalink"),
-                "media_urls": [u for u, _ in resolved_media],
-                "published_at": published_at,
-            }
-            if collaborators:
-                log_entry["collaborators"] = collaborators
-            append_log_entry(log_path, log_entry)
-            print(
-                f"[ok] Published '{item_id}' -> ig_media_id={result['ig_media_id']}"
-            )
-
         except Exception as exc:
             failures += 1
             err_msg = str(exc)
-            print(f"[error] Failed '{item_id}': {err_msg}", file=sys.stderr)
+            print(f"[error] Preparation failed for '{item_id}': {err_msg}", file=sys.stderr)
             if dry_run:
                 continue
-            retries = int(item.get("retry_count", 0)) + 1
-            item["retry_count"] = retries
-            item["last_error"] = err_msg
-            if retries >= MAX_RETRIES:
-                item["status"] = "failed"
+            if ig_pending:
+                retries = int(item.get("retry_count", 0)) + 1
+                item["retry_count"] = retries
+                item["last_error"] = err_msg
+                item["ig_last_error"] = err_msg
+                if retries >= MAX_RETRIES:
+                    item["ig_status"] = "failed"
+            if fb_pending:
+                fb_retries = int(item.get("fb_retry_count", 0)) + 1
+                item["fb_retry_count"] = fb_retries
+                item["fb_last_error"] = err_msg
+                if fb_retries >= MAX_RETRIES:
+                    item["fb_status"] = "failed"
+            _sync_item_status(item, fb_enabled)
             atomic_write_json(queue_path, queue)
-
             append_log_entry(
                 log_path,
                 {
                     "id": item_id,
                     "type": mode,
+                    "platform": "all",
                     "status": "error",
-                    "retry_count": retries,
                     "error": err_msg,
                     "timestamp": now_cairo().isoformat(),
                 },
             )
+            continue
+
+        if dry_run:
+            collab_note = f", collaborators={collaborators}" if collaborators else ""
+            if ig_pending:
+                print(f"[dry-run] Would publish to IG '{item_id}' ({mode}{collab_note}): {resolved_media}")
+            if fb_pending:
+                print(f"[dry-run] Would publish to FB '{item_id}' ({mode}): {resolved_media}")
+            continue
+
+        if ig_pending:
+            try:
+                assert ig_publisher is not None
+                result = ig_publisher.publish_item(
+                    mode=mode,
+                    media_items=resolved_media,
+                    caption=caption,
+                    collaborators=collaborators,
+                    cover_url=cover_url,
+                    share_to_feed=share_to_feed,
+                    thumb_offset=int(thumb_offset) if thumb_offset is not None else None,
+                )
+                published_at = now_cairo().isoformat()
+                item["ig_published"] = True
+                item["ig_status"] = "published"
+                item["published_at"] = published_at
+                item["ig_media_id"] = result["ig_media_id"]
+                if result.get("permalink"):
+                    item["permalink"] = result["permalink"]
+                item.pop("last_error", None)
+                item.pop("ig_last_error", None)
+                _sync_item_status(item, fb_enabled)
+                atomic_write_json(queue_path, queue)
+
+                log_entry: dict[str, Any] = {
+                    "id": item_id,
+                    "type": mode,
+                    "platform": "instagram",
+                    "status": "published",
+                    "ig_media_id": result["ig_media_id"],
+                    "creation_id": result["creation_id"],
+                    "permalink": result.get("permalink"),
+                    "media_urls": [u for u, _ in resolved_media],
+                    "published_at": published_at,
+                }
+                if collaborators:
+                    log_entry["collaborators"] = collaborators
+                append_log_entry(log_path, log_entry)
+                print(
+                    f"[ok][ig] Published '{item_id}' -> ig_media_id={result['ig_media_id']}"
+                )
+            except Exception as exc:
+                failures += 1
+                err_msg = str(exc)
+                print(f"[error][ig] Failed '{item_id}': {err_msg}", file=sys.stderr)
+                retries = int(item.get("retry_count", 0)) + 1
+                item["retry_count"] = retries
+                item["last_error"] = err_msg
+                item["ig_last_error"] = err_msg
+                if retries >= MAX_RETRIES:
+                    item["ig_status"] = "failed"
+                _sync_item_status(item, fb_enabled)
+                atomic_write_json(queue_path, queue)
+                append_log_entry(
+                    log_path,
+                    {
+                        "id": item_id,
+                        "type": mode,
+                        "platform": "instagram",
+                        "status": "error",
+                        "retry_count": retries,
+                        "error": err_msg,
+                        "timestamp": now_cairo().isoformat(),
+                    },
+                )
+
+        if fb_pending and fb_publisher is not None:
+            try:
+                fb_result = fb_publisher.publish_item(
+                    mode=mode,
+                    media_items=resolved_media,
+                    caption=caption,
+                )
+                fb_ts = now_cairo().isoformat()
+                item["fb_published"] = True
+                if fb_result.get("already_exists"):
+                    item["fb_status"] = "already_exists"
+                    item["fb_published_at"] = fb_result.get("created_time") or fb_ts
+                else:
+                    item["fb_status"] = "published"
+                    item["fb_published_at"] = fb_ts
+                if fb_result.get("fb_post_id"):
+                    item["fb_post_id"] = fb_result["fb_post_id"]
+                item.pop("fb_last_error", None)
+                _sync_item_status(item, fb_enabled)
+                atomic_write_json(queue_path, queue)
+
+                append_log_entry(
+                    log_path,
+                    {
+                        "id": item_id,
+                        "type": mode,
+                        "platform": "facebook",
+                        "status": item["fb_status"],
+                        "fb_post_id": fb_result.get("fb_post_id"),
+                        "media_urls": [u for u, _ in resolved_media],
+                        "published_at": item["fb_published_at"],
+                    },
+                )
+                if fb_result.get("already_exists"):
+                    print(
+                        f"[ok][fb] Already on Facebook '{item_id}' -> fb_post_id={fb_result.get('fb_post_id')}"
+                    )
+                else:
+                    print(
+                        f"[ok][fb] Published '{item_id}' -> fb_post_id={fb_result.get('fb_post_id')}"
+                    )
+            except Exception as exc:
+                err_msg = str(exc)
+                fb_retries = int(item.get("fb_retry_count", 0)) + 1
+                item["fb_retry_count"] = fb_retries
+                item["fb_last_error"] = err_msg
+                if fb_retries >= MAX_RETRIES:
+                    item["fb_status"] = "failed"
+                _sync_item_status(item, fb_enabled)
+                atomic_write_json(queue_path, queue)
+
+                append_log_entry(
+                    log_path,
+                    {
+                        "id": item_id,
+                        "type": mode,
+                        "platform": "facebook",
+                        "status": "error",
+                        "retry_count": fb_retries,
+                        "error": err_msg,
+                        "timestamp": now_cairo().isoformat(),
+                    },
+                )
+                if mode == "story":
+                    print(
+                        f"[warn][fb] Story publish failed for '{item_id}' (continuing without blocking other posts): {err_msg}",
+                        file=sys.stderr,
+                    )
+                else:
+                    failures += 1
+                    print(f"[error][fb] Failed '{item_id}': {err_msg}", file=sys.stderr)
 
     return 1 if failures else 0
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Nizamy IG Autopilot publisher for @nizamy.app (Meta Graph API)"
+        description="Nizamy Autopilot publisher for @nizamy.app & Facebook Page (Meta Graph API)"
     )
     parser.add_argument("--run-queue", action="store_true", help="Process due approved items in queue.json")
     parser.add_argument("--dry-run", action="store_true", help="Validate & convert PNGs without calling Meta POST APIs")
-    parser.add_argument("--check-auth", action="store_true", help="Read-only GET /{IG_USER_ID}?fields=id,username check")
+    parser.add_argument("--check-auth", action="store_true", help="Read-only IG & Facebook Page auth check")
     parser.add_argument("--id", dest="target_id", help="Publish a specific approved item ID from queue.json")
     parser.add_argument("--mode", choices=sorted(VALID_MODES), help="Direct publish mode (requires --confirm-publish)")
     parser.add_argument("--files", nargs="+", help="Media files or URLs for direct --mode publish")
@@ -722,12 +1138,22 @@ def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     load_env_with_fallback(Path(".env"))
     api_version = os.getenv("GRAPH_API_VERSION", DEFAULT_GRAPH_VERSION).strip() or DEFAULT_GRAPH_VERSION
+    fb_page_id = resolve_fb_page_id()
 
     if args.check_auth:
         ig_user_id, token = require_meta_credentials()
-        publisher = InstagramPublisher(ig_user_id, token, api_version=api_version)
-        info = publisher.check_auth()
-        print(json.dumps(info, ensure_ascii=False, indent=2))
+        ig_pub = InstagramPublisher(ig_user_id, token, api_version=api_version)
+        output: dict[str, Any] = {"instagram": ig_pub.check_auth()}
+        if fb_page_id:
+            fb_pub = FacebookPublisher(fb_page_id, token, api_version=api_version)
+            page_name = fb_pub.resolve_page_token()
+            recent_posts = fb_pub.get_recent_posts(limit=3)
+            output["facebook"] = {
+                "page_id": fb_page_id,
+                "page_name": page_name,
+                "recent_posts_count": len(recent_posts),
+            }
+        print(json.dumps(output, ensure_ascii=False, indent=2))
         return 0
 
     media_cfg = build_media_config(args)
@@ -759,8 +1185,8 @@ def main(argv: list[str] | None = None) -> int:
             return 0
 
         ig_user_id, token = require_meta_credentials()
-        publisher = InstagramPublisher(ig_user_id, token, api_version=api_version)
-        result = publisher.publish_item(
+        ig_pub = InstagramPublisher(ig_user_id, token, api_version=api_version)
+        result = ig_pub.publish_item(
             mode=args.mode,
             media_items=resolved,
             caption=args.caption,
@@ -771,6 +1197,7 @@ def main(argv: list[str] | None = None) -> int:
         log_record: dict[str, Any] = {
             "id": f"direct-{int(time.time())}",
             "type": args.mode,
+            "platform": "instagram",
             "status": "published",
             "ig_media_id": result["ig_media_id"],
             "creation_id": result["creation_id"],
@@ -781,19 +1208,51 @@ def main(argv: list[str] | None = None) -> int:
         if collaborators:
             log_record["collaborators"] = collaborators
         append_log_entry(Path(args.log_file), log_record)
+
+        if fb_page_id:
+            fb_pub = FacebookPublisher(fb_page_id, token, api_version=api_version)
+            try:
+                fb_res = fb_pub.publish_item(
+                    mode=args.mode, media_items=resolved, caption=args.caption
+                )
+                log_record["fb_post_id"] = fb_res.get("fb_post_id")
+                append_log_entry(
+                    Path(args.log_file),
+                    {
+                        "id": log_record["id"],
+                        "type": args.mode,
+                        "platform": "facebook",
+                        "status": "already_exists" if fb_res.get("already_exists") else "published",
+                        "fb_post_id": fb_res.get("fb_post_id"),
+                        "media_urls": [u for u, _ in resolved],
+                        "published_at": now_cairo().isoformat(),
+                    },
+                )
+            except Exception as exc:
+                if args.mode == "story":
+                    print(f"[warn][fb] Direct story failed: {exc}", file=sys.stderr)
+                else:
+                    raise
+
         print(json.dumps(log_record, ensure_ascii=False, indent=2))
         return 0
 
-    publisher: InstagramPublisher | None = None
+    ig_pub: InstagramPublisher | None = None
+    fb_pub: FacebookPublisher | None = None
+    fb_enabled = bool(fb_page_id)
     if not args.dry_run:
         ig_user_id, token = require_meta_credentials()
-        publisher = InstagramPublisher(ig_user_id, token, api_version=api_version)
+        ig_pub = InstagramPublisher(ig_user_id, token, api_version=api_version)
+        if fb_page_id:
+            fb_pub = FacebookPublisher(fb_page_id, token, api_version=api_version)
 
     return process_queue(
         queue_path=Path(args.queue_file),
         log_path=Path(args.log_file),
         media_cfg=media_cfg,
-        publisher=publisher,
+        ig_publisher=ig_pub,
+        fb_publisher=fb_pub,
+        fb_enabled=fb_enabled,
         dry_run=args.dry_run,
         target_id=args.target_id,
     )

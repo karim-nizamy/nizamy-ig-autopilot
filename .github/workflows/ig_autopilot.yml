@@ -48,9 +48,11 @@ jobs:
           fi
 
       - name: Run Nizamy IG Autopilot
+        id: run_autopilot
         env:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID || '1491203177416349' }}
           GITHUB_MEDIA_BASE_URL: ${{ vars.GITHUB_MEDIA_BASE_URL || 'https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -61,7 +63,7 @@ jobs:
           fi
 
       - name: Commit queue and publish log updates
-        if: ${{ github.event.inputs.dry_run != 'true' }}
+        if: ${{ (steps.run_autopilot.outcome == 'success' || steps.run_autopilot.outcome == 'failure') && github.event.inputs.dry_run != 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
