@@ -706,10 +706,32 @@ class FacebookPublisher:
 
         if mode == "carousel":
             if not (2 <= len(media_items) <= 10):
-                raise ValueError("Facebook 'carousel' mode requires between 2 and 10 images")
-            if any(kind != "image" for _, kind in media_items):
-                raise ValueError("Facebook multi-photo carousel via attached_media supports images only")
-            photo_ids = [self.upload_unpublished_photo(url) for url, _ in media_items]
+                raise ValueError("Facebook 'carousel' mode requires between 2 and 10 media items")
+            image_items = [(u, k) for u, k in media_items if k == "image"]
+            video_items = [(u, k) for u, k in media_items if k == "video"]
+            if video_items and (not image_items or len(image_items) < 2):
+                video_payload: dict[str, Any] = {"file_url": video_items[0][0]}
+                if clean_caption:
+                    video_payload["description"] = clean_caption
+                res = self._request(
+                    session, "POST", f"{self.page_id}/videos", data=video_payload, timeout=120
+                )
+                fb_post_id = str(res.get("id") or "")
+                if not fb_post_id:
+                    raise MetaAPIError(
+                        f"Missing video id in /{self.page_id}/videos response: {res}"
+                    )
+                if self._recent_posts_cache is not None and clean_caption:
+                    self._recent_posts_cache.insert(
+                        0, {"id": fb_post_id, "message": clean_caption}
+                    )
+                return {
+                    "already_exists": False,
+                    "fb_post_id": fb_post_id,
+                    "fb_video_carousel_fallback": True,
+                }
+
+            photo_ids = [self.upload_unpublished_photo(url) for url, _ in image_items]
             feed_payload: dict[str, Any] = {
                 f"attached_media[{idx}]": json.dumps({"media_fbid": pid})
                 for idx, pid in enumerate(photo_ids)

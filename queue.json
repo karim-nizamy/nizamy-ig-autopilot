@@ -148,5 +148,145 @@
     "status": "pending",
     "ig_published": false,
     "fb_published": false
+  },
+  {
+    "id": "b3_3mistakes_carousel",
+    "type": "carousel",
+    "files": [
+      "b3_3mistakes_1.jpg",
+      "b3_3mistakes_2.jpg",
+      "b3_3mistakes_3.jpg",
+      "b3_3mistakes_4.jpg",
+      "b3_3mistakes_5.jpg"
+    ],
+    "caption": "٣ أخطاء صغيرة بنعملها كل يوم… وبنسأل نفسنا اليوم ضاع فين! 👀⚡\n\nأنهي واحدة فيهم بتقع فيها أكتر؟ (١ ولا ٢ ولا ٣)؟ اكتبلي رقمها في الكومنتات 👇🌿\n\nرابط تحميل تطبيق نظامي في البايو.\n#نظامي #عادات #تنظيم_الوقت #تطوير_الذات #انتاجية",
+    "publish_at": "2026-12-14T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b3_story_midday",
+    "type": "story",
+    "files": [
+      "b3_story_midday.jpg"
+    ],
+    "caption": "",
+    "publish_at": "2026-12-15T13:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b3_one_percent",
+    "type": "post",
+    "files": [
+      "b3_one_percent.jpg"
+    ],
+    "caption": "رقم واحد لو اقتنعت بيه هيغيّر نظرتك ليومك كله 📈🌿\n\nصفحة قرآن زيادة، ٢٥ دقيقة تركيز زيادة، صلاة في وقتها… حاجات تبان صغيرة النهارده، بس بعد شهور بتصنع فرق خرافي.\n\nإيه الـ ١٪ اللي هتعملها النهارده؟ اكتبها في كومنت 👇\n#نظامي #قوة_العادات #الاستمرارية #تطوير_الذات #انتاجية",
+    "publish_at": "2026-12-15T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b3_phone_tool",
+    "type": "post",
+    "files": [
+      "b3_phone_tool.jpg"
+    ],
+    "caption": "الموبايل في إيدك كده كده… القرار في إيدك تخليه يضيع يومك ولا ينظمهولك 📱🌿\n\nجرب تحط تطبيق نظامي على الشاشة الرئيسية بدل تطبيقات السكرول، وشوف يومك هيتغير إزاي.\n\nرابط التحميل في البايو.\n#نظامي #تنظيم_الوقت #تركيز #تطوير_الذات #انتاجية",
+    "publish_at": "2026-12-16T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b3_7day_challenge",
+    "type": "post",
+    "files": [
+      "b3_7day_challenge.jpg"
+    ],
+    "caption": "تحدي ٧ أيام بسيط جدًا… بس هيفرق في نفسيتك وإنجازك فرق السما والأرض 🔥🌿\n\n٤ حاجات بس: الفجر، ٢٥ دقيقة تركيز، ورد قرآن ثابت، ونوم بدري.\nلو داخل التحدي معانا من النهارده اكتب «تم» في الكومنتات واعمل منشن لصاحبك يدخل معاك! 👇\n\n#نظامي #تحدي_٧_أيام #التزام #تطوير_الذات #عادات",
+    "publish_at": "2026-12-17T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b4_dopamine_carousel",
+    "type": "carousel",
+    "files": [
+      "b4_dopamine_1.jpg",
+      "b4_dopamine_2.jpg",
+      "b4_dopamine_3.jpg",
+      "b4_dopamine_4.jpg",
+      "b4_dopamine_5.jpg"
+    ],
+    "caption": "عمرك سألت نفسك ليه ممكن تسكرول ساعتين من غير ما تحس… بس مش قادر تذاكر ١٠ دقايق؟ 🧠📱\n\nالسر كله في «الدوبامين السريع» اللي بيخلي مخّك يستصعب أي حاجة مفيدة.\nجرب قاعدة الساعة الأولى الصبح من غير موبايل، وارجع قولي فرق التركيز!\n\nاحفظ البوست ده وابعته لصاحبك اللي دايمًا سرحان في الريلز 👇🌿\n#نظامي #علم_النفس #الدوبامين #تركيز #مذاكرة #تطوير_الذات",
+    "publish_at": "2026-12-17T18:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b4_atomic_motion_carousel",
+    "type": "carousel",
+    "files": [
+      "b4_atomic_1.mp4",
+      "b4_atomic_2.mp4",
+      "b4_atomic_3.mp4"
+    ],
+    "caption": "أشهر قاعدة في كتاب «العادات الذرية» لجيمس كلير… واللي بتفسر ليه بنبدأ ونقف كل مرة 📖✨\n\nقوة الإرادة بتخلص آخر اليوم، إنما النظام البسيط هو اللي بيشيلك حتى وإنت تعبان.\nاحفظ الكاروسيل ده عشان تفتكرها دايمًا 🌿👇\n\n#نظامي #العادات_الذرية #جيمس_كلير #تطوير_الذات #عادات #انتاجية",
+    "publish_at": "2026-12-18T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b4_deep_work",
+    "type": "post",
+    "files": [
+      "b4_deep_work.jpg"
+    ],
+    "caption": "في زمن الكل فيه مشتت بين الإشعارات… اللي بيعرف يركز ساعة واحدة بجد بيكسب السباق كله 📚⚡\n\nاقتباس من كتاب «العمل العميق» لكال نيوبورت.\nشاركها في الستوري عشان تفكّر نفسك والناس بقيمة التركيز 🌿\n\n#نظامي #العمل_العميق #كال_نيوبورت #تركيز #كتب #انتاجية",
+    "publish_at": "2026-12-19T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b4_story_book",
+    "type": "story",
+    "files": [
+      "b4_story_book.jpg"
+    ],
+    "caption": "",
+    "publish_at": "2026-12-19T21:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
+  },
+  {
+    "id": "b4_env_flow",
+    "type": "post",
+    "files": [
+      "b4_env_flow.jpg"
+    ],
+    "caption": "الناس الملتزمة مش عندهم قوة إرادة خارقة… هم بس بيشيلوا التشتيت من قدامهم قبل ما يبدأوا! 🎯🌿\n\nجرب النهارده تحط الموبايل بعيد عن إيدك وتشغّل مؤقّت ٢٥ دقيقة بس.\n\n#نظامي #تركيز #العادات_الذرية #مذاكرة #تنظيم_الوقت",
+    "publish_at": "2026-12-20T14:00:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false
   }
 ]
