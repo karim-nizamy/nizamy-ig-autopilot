@@ -52,5 +52,37 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b2_story_night.jpg"
     ],
     "published_at": "2026-12-14T12:02:38.331101+02:00"
+  },
+  {
+    "id": "b3_3mistakes_carousel",
+    "type": "carousel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18021596249747432",
+    "creation_id": "17931302283260060",
+    "permalink": "https://www.instagram.com/p/Dg7d7SiD6Fe/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_5.jpg"
+    ],
+    "published_at": "2026-12-14T14:36:09.202480+02:00"
+  },
+  {
+    "id": "b3_3mistakes_carousel",
+    "type": "carousel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122111644773567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_3mistakes_5.jpg"
+    ],
+    "published_at": "2026-12-14T14:36:19.081577+02:00"
   }
 ]
