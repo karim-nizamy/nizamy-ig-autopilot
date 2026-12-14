@@ -26,5 +26,31 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b2_story_night.jpg"
     ],
     "published_at": "2026-12-13T23:32:00.440149+02:00"
+  },
+  {
+    "id": "b1_qa_carousel",
+    "type": "carousel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122111573997567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_qa_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_qa_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_qa_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_qa_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_qa_5.jpg"
+    ],
+    "published_at": "2026-12-14T12:02:31.325661+02:00"
+  },
+  {
+    "id": "b2_story_night",
+    "type": "story",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1143974905113239",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b2_story_night.jpg"
+    ],
+    "published_at": "2026-12-14T12:02:38.331101+02:00"
   }
 ]

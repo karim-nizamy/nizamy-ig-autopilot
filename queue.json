@@ -14,10 +14,13 @@
     "approved": true,
     "status": "published",
     "ig_published": true,
-    "fb_published": false,
+    "fb_published": true,
     "published_at": "2026-12-13T21:01:37.442884+02:00",
     "ig_media_id": "18236531911329312",
-    "permalink": "https://www.instagram.com/p/Dg5lPvlj-ky/"
+    "permalink": "https://www.instagram.com/p/Dg5lPvlj-ky/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-14T12:02:31.325661+02:00",
+    "fb_post_id": "1491203177416349_122111573997567228"
   },
   {
     "id": "b2_story_night",
@@ -30,10 +33,13 @@
     "approved": true,
     "status": "published",
     "ig_published": true,
-    "fb_published": false,
+    "fb_published": true,
     "published_at": "2026-12-13T23:32:00.440149+02:00",
     "ig_media_id": "17884403109553960",
-    "permalink": "https://www.instagram.com/stories/nizamy.app/4051508845066666191"
+    "permalink": "https://www.instagram.com/stories/nizamy.app/4051508845066666191",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-14T12:02:38.331101+02:00",
+    "fb_post_id": "1143974905113239"
   },
   {
     "id": "b1_typo",
