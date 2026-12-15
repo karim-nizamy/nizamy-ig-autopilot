@@ -180,5 +180,30 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_split.jpg"
     ],
     "published_at": "2026-12-15T18:03:04.869146+02:00"
+  },
+  {
+    "id": "reel_05_streak_shield",
+    "type": "reel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "17928882339446349",
+    "creation_id": "17931627552260060",
+    "permalink": "https://www.instagram.com/reel/Dg-wkzlu1Gz/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_05_Streak_Shield_V5.mp4"
+    ],
+    "published_at": "2026-12-15T21:17:14.913902+02:00"
+  },
+  {
+    "id": "reel_05_streak_shield",
+    "type": "reel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1743535290461323",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_05_Streak_Shield_V5.mp4"
+    ],
+    "published_at": "2026-12-15T21:17:23.339427+02:00",
+    "fb_cover_applied": true
   }
 ]
