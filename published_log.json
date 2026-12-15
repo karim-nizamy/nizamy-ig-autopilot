@@ -156,5 +156,29 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_one_percent.jpg"
     ],
     "published_at": "2026-12-15T14:25:27.548966+02:00"
+  },
+  {
+    "id": "b1_split",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "17991208388888714",
+    "creation_id": "17931594540260060",
+    "permalink": "https://www.instagram.com/p/Dg-aY8WF0vx/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_split.jpg"
+    ],
+    "published_at": "2026-12-15T18:03:00.002785+02:00"
+  },
+  {
+    "id": "b1_split",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122112118101567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_split.jpg"
+    ],
+    "published_at": "2026-12-15T18:03:04.869146+02:00"
   }
 ]
