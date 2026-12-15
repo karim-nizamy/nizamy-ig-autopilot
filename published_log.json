@@ -108,5 +108,53 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_typo.jpg"
     ],
     "published_at": "2026-12-14T18:33:26.022466+02:00"
+  },
+  {
+    "id": "b3_story_midday",
+    "type": "story",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18017810441988888",
+    "creation_id": "17931547173260060",
+    "permalink": "https://www.instagram.com/stories/nizamy.app/4052683116531818894",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_story_midday.jpg"
+    ],
+    "published_at": "2026-12-15T14:25:05.293359+02:00"
+  },
+  {
+    "id": "b3_story_midday",
+    "type": "story",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1149958974505197",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_story_midday.jpg"
+    ],
+    "published_at": "2026-12-15T14:25:12.341980+02:00"
+  },
+  {
+    "id": "b3_one_percent",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "17946707418398860",
+    "creation_id": "17931547242260060",
+    "permalink": "https://www.instagram.com/p/Dg-BfNGiU65/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_one_percent.jpg"
+    ],
+    "published_at": "2026-12-15T14:25:22.962150+02:00"
+  },
+  {
+    "id": "b3_one_percent",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122112058077567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_one_percent.jpg"
+    ],
+    "published_at": "2026-12-15T14:25:27.548966+02:00"
   }
 ]

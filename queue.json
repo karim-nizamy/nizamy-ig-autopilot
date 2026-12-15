@@ -189,9 +189,16 @@
     "caption": "",
     "publish_at": "2026-12-15T13:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-15T14:25:05.293359+02:00",
+    "ig_media_id": "18017810441988888",
+    "permalink": "https://www.instagram.com/stories/nizamy.app/4052683116531818894",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-15T14:25:12.341980+02:00",
+    "fb_post_id": "1149958974505197"
   },
   {
     "id": "b3_one_percent",
@@ -202,9 +209,16 @@
     "caption": "رقم واحد لو اقتنعت بيه هيغيّر نظرتك ليومك كله 📈🌿\n\nصفحة قرآن زيادة، ٢٥ دقيقة تركيز زيادة، صلاة في وقتها… حاجات تبان صغيرة النهارده، بس بعد شهور بتصنع فرق خرافي.\n\nإيه الـ ١٪ اللي هتعملها النهارده؟ اكتبها في كومنت 👇\n#نظامي #قوة_العادات #الاستمرارية #تطوير_الذات #انتاجية",
     "publish_at": "2026-12-15T14:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-15T14:25:22.962150+02:00",
+    "ig_media_id": "17946707418398860",
+    "permalink": "https://www.instagram.com/p/Dg-BfNGiU65/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-15T14:25:27.548966+02:00",
+    "fb_post_id": "1491203177416349_122112058077567228"
   },
   {
     "id": "b3_phone_tool",
