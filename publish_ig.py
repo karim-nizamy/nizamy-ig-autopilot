@@ -551,6 +551,20 @@ class InstagramPublisher:
         }
 
 
+def resolve_local_image_path(file_ref: str, media_dir: Path) -> Path | None:
+    """Resolve a local image path (preferring converted .jpg if applicable)."""
+    if file_ref.startswith(("http://", "https://")):
+        return None
+    candidate = Path(file_ref)
+    if not candidate.is_file():
+        candidate = media_dir / file_ref
+    if candidate.suffix.lower() in IMAGE_CONVERT_EXTS:
+        jpg_candidate = candidate.with_suffix(".jpg")
+        if jpg_candidate.is_file():
+            return jpg_candidate
+    return candidate if candidate.is_file() else None
+
+
 class FacebookPublisher:
     """Official Meta Graph API client for Facebook Page publishing."""
 
@@ -576,6 +590,7 @@ class FacebookPublisher:
         *,
         params: dict[str, Any] | None = None,
         data: dict[str, Any] | None = None,
+        files: dict[str, Any] | None = None,
         timeout: int = 30,
     ) -> dict[str, Any]:
         url = (
@@ -583,7 +598,9 @@ class FacebookPublisher:
             if path_or_url.startswith(("http://", "https://"))
             else f"{self.base_url}/{path_or_url.lstrip('/')}"
         )
-        resp = session.request(method, url, params=params, data=data, timeout=timeout)
+        resp = session.request(
+            method, url, params=params, data=data, files=files, timeout=timeout
+        )
         try:
             payload = resp.json()
         except ValueError:
@@ -682,12 +699,63 @@ class FacebookPublisher:
             raise MetaAPIError(f"Missing photo id in /{self.page_id}/photos response: {res}")
         return str(photo_id)
 
+    def upload_video_thumbnail(
+        self,
+        video_id: str,
+        *,
+        cover_path: Path | None = None,
+        cover_url: str | None = None,
+    ) -> tuple[bool, str | None]:
+        """Best-effort upload of preferred custom cover thumbnail to POST /{video_id}/thumbnails."""
+        session = self._ensure_page_session()
+        img_bytes: bytes | None = None
+        filename = "cover.jpg"
+        try:
+            if cover_path is not None and cover_path.is_file():
+                img_bytes = cover_path.read_bytes()
+                filename = cover_path.name
+            elif cover_url:
+                dl = requests.get(cover_url, timeout=30)
+                dl.raise_for_status()
+                img_bytes = dl.content
+                parsed_name = Path(urllib.parse.urlparse(cover_url).path).name
+                if parsed_name:
+                    filename = parsed_name
+        except Exception as exc:
+            warning = f"Could not load Facebook Reel cover image: {exc}"
+            print(f"[warn][fb] {warning}", file=sys.stderr)
+            return False, warning
+
+        if not img_bytes:
+            return False, "Empty cover image bytes"
+
+        last_err: Exception | None = None
+        for attempt in range(2):
+            time.sleep(3 if attempt == 0 else 5)
+            try:
+                self._request(
+                    session,
+                    "POST",
+                    f"{video_id}/thumbnails",
+                    data={"is_preferred": "true"},
+                    files={"source": (filename, img_bytes, "image/jpeg")},
+                    timeout=60,
+                )
+                return True, None
+            except Exception as exc:
+                last_err = exc
+        warning = f"Thumbnail upload failed for video {video_id}: {last_err}"
+        print(f"[warn][fb] {warning}", file=sys.stderr)
+        return False, warning
+
     def publish_item(
         self,
         *,
         mode: str,
         media_items: list[tuple[str, str]],
         caption: str = "",
+        cover_url: str | None = None,
+        cover_path: Path | None = None,
     ) -> dict[str, Any]:
         """Publish post, carousel, story, or reel to the Facebook Page."""
         if mode not in VALID_MODES:
@@ -806,7 +874,18 @@ class FacebookPublisher:
         fb_post_id = str(res.get("id") or "")
         if not fb_post_id:
             raise MetaAPIError(f"Missing video id in /{self.page_id}/videos response: {res}")
-        return {"already_exists": False, "fb_post_id": fb_post_id}
+        if self._recent_posts_cache is not None and clean_caption:
+            self._recent_posts_cache.insert(0, {"id": fb_post_id, "message": clean_caption})
+
+        result: dict[str, Any] = {"already_exists": False, "fb_post_id": fb_post_id}
+        if cover_path is not None or cover_url:
+            applied, warning = self.upload_video_thumbnail(
+                fb_post_id, cover_path=cover_path, cover_url=cover_url
+            )
+            result["fb_cover_applied"] = applied
+            if warning:
+                result["fb_cover_warning"] = warning
+        return result
 
 
 def build_media_config(args: argparse.Namespace) -> MediaConfig:
@@ -971,12 +1050,16 @@ def process_queue(
                 for f in files
             ]
             cover_url = None
+            cover_local_path: Path | None = None
             if cover_image:
                 cover_url, cover_kind = resolve_media_url(
                     str(cover_image), media_cfg, http_session, dry_run=dry_run
                 )
                 if cover_kind != "image":
                     raise ValueError(f"cover_image for '{item_id}' must be an image")
+                cover_local_path = resolve_local_image_path(
+                    str(cover_image), media_cfg.media_dir
+                )
         except Exception as exc:
             failures += 1
             err_msg = str(exc)
@@ -1013,10 +1096,11 @@ def process_queue(
 
         if dry_run:
             collab_note = f", collaborators={collaborators}" if collaborators else ""
+            cover_note = f", cover={cover_url}" if cover_url else ""
             if ig_pending:
-                print(f"[dry-run] Would publish to IG '{item_id}' ({mode}{collab_note}): {resolved_media}")
+                print(f"[dry-run] Would publish to IG '{item_id}' ({mode}{collab_note}{cover_note}): {resolved_media}")
             if fb_pending:
-                print(f"[dry-run] Would publish to FB '{item_id}' ({mode}): {resolved_media}")
+                print(f"[dry-run] Would publish to FB '{item_id}' ({mode}{cover_note}): {resolved_media}")
             continue
 
         if ig_pending:
@@ -1096,6 +1180,8 @@ def process_queue(
                     mode=mode,
                     media_items=resolved_media,
                     caption=caption,
+                    cover_url=cover_url,
+                    cover_path=cover_local_path,
                 )
                 fb_ts = now_cairo().isoformat()
                 item["fb_published"] = True
@@ -1111,18 +1197,20 @@ def process_queue(
                 _sync_item_status(item, fb_enabled)
                 atomic_write_json(queue_path, queue)
 
-                append_log_entry(
-                    log_path,
-                    {
-                        "id": item_id,
-                        "type": mode,
-                        "platform": "facebook",
-                        "status": item["fb_status"],
-                        "fb_post_id": fb_result.get("fb_post_id"),
-                        "media_urls": [u for u, _ in resolved_media],
-                        "published_at": item["fb_published_at"],
-                    },
-                )
+                fb_log_entry: dict[str, Any] = {
+                    "id": item_id,
+                    "type": mode,
+                    "platform": "facebook",
+                    "status": item["fb_status"],
+                    "fb_post_id": fb_result.get("fb_post_id"),
+                    "media_urls": [u for u, _ in resolved_media],
+                    "published_at": item["fb_published_at"],
+                }
+                if "fb_cover_applied" in fb_result:
+                    fb_log_entry["fb_cover_applied"] = fb_result["fb_cover_applied"]
+                if fb_result.get("fb_cover_warning"):
+                    fb_log_entry["fb_cover_warning"] = fb_result["fb_cover_warning"]
+                append_log_entry(log_path, fb_log_entry)
                 if fb_result.get("already_exists"):
                     print(
                         f"[ok][fb] Already on Facebook '{item_id}' -> fb_post_id={fb_result.get('fb_post_id')}"
@@ -1223,12 +1311,16 @@ def main(argv: list[str] | None = None) -> int:
             for f in args.files
         ]
         cover_url = None
+        cover_local_path: Path | None = None
         if args.cover_image:
             cover_url, cover_kind = resolve_media_url(
                 args.cover_image, media_cfg, http_session, dry_run=args.dry_run
             )
             if cover_kind != "image":
                 raise ValueError("--cover-image must be an image")
+            cover_local_path = resolve_local_image_path(
+                args.cover_image, media_cfg.media_dir
+            )
 
         if args.dry_run:
             collab_note = f", collaborators={collaborators}" if collaborators else ""
@@ -1269,7 +1361,11 @@ def main(argv: list[str] | None = None) -> int:
             fb_pub = FacebookPublisher(fb_page_id, token, api_version=api_version)
             try:
                 fb_res = fb_pub.publish_item(
-                    mode=args.mode, media_items=resolved, caption=args.caption
+                    mode=args.mode,
+                    media_items=resolved,
+                    caption=args.caption,
+                    cover_url=cover_url,
+                    cover_path=cover_local_path,
                 )
                 log_record["fb_post_id"] = fb_res.get("fb_post_id")
                 append_log_entry(
