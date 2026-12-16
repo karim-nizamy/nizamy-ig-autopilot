@@ -253,5 +253,30 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_curve.jpg"
     ],
     "published_at": "2026-12-16T18:16:23.331944+02:00"
+  },
+  {
+    "id": "reel_03_focus_garden",
+    "type": "reel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18104246090672154",
+    "creation_id": "17931844557260060",
+    "permalink": "https://www.instagram.com/reel/DhBVBqaB8Qs/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_03_Focus_Garden_V6.mp4"
+    ],
+    "published_at": "2026-12-16T21:14:14.720901+02:00"
+  },
+  {
+    "id": "reel_03_focus_garden",
+    "type": "reel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1459673356332686",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_03_Focus_Garden_V6.mp4"
+    ],
+    "published_at": "2026-12-16T21:14:24.294369+02:00",
+    "fb_cover_applied": true
   }
 ]
