@@ -90,9 +90,16 @@
     "caption": "أكبر خدعة بنقع فيها كل مرة: إننا بنستنى الحماس يرجع 📈⚡\n\nالحماس بيجي يومين ويمشي، إنما النظام البسيط اللي بتعمله حتى وإنت مش في المود هو اللي بيغير حياتك فعلًا.\n\nاحفظ الرسمة دي عشان تفتكرها كل ما تحس إنك كسلت 🌿\n#نظامي #الاستمرارية #تطوير_الذات #عادات #انتاجية",
     "publish_at": "2026-12-16T18:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-16T18:16:18.708609+02:00",
+    "ig_media_id": "18121434677041073",
+    "permalink": "https://www.instagram.com/p/DhBAtm_jk0g/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-16T18:16:23.331944+02:00",
+    "fb_post_id": "1491203177416349_122112647841567228"
   },
   {
     "id": "b1_story",

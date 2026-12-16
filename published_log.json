@@ -229,5 +229,29 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_phone_tool.jpg"
     ],
     "published_at": "2026-12-16T14:34:51.979515+02:00"
+  },
+  {
+    "id": "b1_curve",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18121434677041073",
+    "creation_id": "17931810132260060",
+    "permalink": "https://www.instagram.com/p/DhBAtm_jk0g/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_curve.jpg"
+    ],
+    "published_at": "2026-12-16T18:16:18.708609+02:00"
+  },
+  {
+    "id": "b1_curve",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122112647841567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_curve.jpg"
+    ],
+    "published_at": "2026-12-16T18:16:23.331944+02:00"
   }
 ]
