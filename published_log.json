@@ -377,5 +377,29 @@
     "status": "draft_sent",
     "tt_publish_id": "v_inbox_file~v2.7720297142522497044",
     "published_at": "2026-12-17T17:37:13.700482+02:00"
+  },
+  {
+    "id": "b3_3mistakes_carousel",
+    "type": "carousel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720310382765803572",
+    "published_at": "2026-12-17T18:29:36.637797+02:00"
+  },
+  {
+    "id": "b1_typo",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720310683178420245",
+    "published_at": "2026-12-17T18:29:39.975141+02:00"
+  },
+  {
+    "id": "b3_one_percent",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720310720230918164",
+    "published_at": "2026-12-17T18:29:43.307439+02:00"
   }
 ]

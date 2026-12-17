@@ -43,7 +43,9 @@
     "permalink": "https://www.instagram.com/stories/nizamy.app/4051508845066666191",
     "fb_status": "published",
     "fb_published_at": "2026-12-14T12:02:38.331101+02:00",
-    "fb_post_id": "1143974905113239"
+    "fb_post_id": "1143974905113239",
+    "tt_published": false,
+    "tt_status": "skipped_unsupported"
   },
   {
     "id": "b3_3mistakes_carousel",
@@ -67,7 +69,11 @@
     "permalink": "https://www.instagram.com/p/Dg7d7SiD6Fe/",
     "fb_status": "published",
     "fb_published_at": "2026-12-14T14:36:19.081577+02:00",
-    "fb_post_id": "1491203177416349_122111644773567228"
+    "fb_post_id": "1491203177416349_122111644773567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720310382765803572",
+    "tt_sent_at": "2026-12-17T18:29:36.637797+02:00"
   },
   {
     "id": "b1_typo",
@@ -87,7 +93,11 @@
     "permalink": "https://www.instagram.com/p/Dg75EK0l3Q5/",
     "fb_status": "published",
     "fb_published_at": "2026-12-14T18:33:26.022466+02:00",
-    "fb_post_id": "1491203177416349_122111730561567228"
+    "fb_post_id": "1491203177416349_122111730561567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720310683178420245",
+    "tt_sent_at": "2026-12-17T18:29:39.975141+02:00"
   },
   {
     "id": "b3_story_midday",
@@ -107,7 +117,9 @@
     "permalink": "https://www.instagram.com/stories/nizamy.app/4052683116531818894",
     "fb_status": "published",
     "fb_published_at": "2026-12-15T14:25:12.341980+02:00",
-    "fb_post_id": "1149958974505197"
+    "fb_post_id": "1149958974505197",
+    "tt_published": false,
+    "tt_status": "skipped_unsupported"
   },
   {
     "id": "b3_one_percent",
@@ -127,7 +139,11 @@
     "permalink": "https://www.instagram.com/p/Dg-BfNGiU65/",
     "fb_status": "published",
     "fb_published_at": "2026-12-15T14:25:27.548966+02:00",
-    "fb_post_id": "1491203177416349_122112058077567228"
+    "fb_post_id": "1491203177416349_122112058077567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720310720230918164",
+    "tt_sent_at": "2026-12-17T18:29:43.307439+02:00"
   },
   {
     "id": "b1_split",
