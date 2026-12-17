@@ -15,6 +15,7 @@ import argparse
 import base64
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -25,6 +26,8 @@ from typing import Any
 
 import requests
 from PIL import Image, ImageOps
+
+from tiktok_publisher import TikTokPublisher, has_tiktok_credentials
 
 try:
     from dotenv import load_dotenv
@@ -45,6 +48,7 @@ IMAGE_CONVERT_EXTS = {".png", ".webp", ".bmp"}
 IMAGE_JPEG_EXTS = {".jpg", ".jpeg"}
 VIDEO_EXTS = {".mp4", ".mov", ".m4v"}
 VALID_MODES = {"post", "carousel", "story", "reel"}
+TT_DONE_STATUSES = {"draft_sent", "skipped_unsupported", "skipped_video_carousel"}
 MAX_RETRIES = 3
 
 
@@ -113,6 +117,44 @@ def append_log_entry(log_path: Path, entry: dict[str, Any]) -> None:
     records = read_json_list(log_path)
     records.append(entry)
     atomic_write_json(log_path, records)
+
+
+def sync_dashboard_html(
+    queue: list[dict[str, Any]],
+    *,
+    log_records: list[dict[str, Any]] | None = None,
+    repo_root: Path = Path("."),
+) -> None:
+    """Sync FALLBACK_QUEUE (and optional FALLBACK_LOG) in code_artifact.html and schedule.html."""
+    try:
+        code_path = repo_root / "code_artifact.html"
+        sched_path = repo_root / "schedule.html"
+        source_path = code_path if code_path.is_file() else sched_path
+        if not source_path.is_file():
+            return
+
+        html = source_path.read_text(encoding="utf-8-sig")
+        compact_queue = json.dumps(queue, ensure_ascii=False, separators=(",", ":"))
+        queue_pattern = re.compile(r"^([ \t]*const FALLBACK_QUEUE\s*=\s*)\[.*\];(\r?)$", re.MULTILINE)
+        updated, count = queue_pattern.subn(
+            lambda m: f"{m.group(1)}{compact_queue};{m.group(2)}", html, count=1
+        )
+        if count != 1:
+            return
+
+        if log_records is not None:
+            compact_log = json.dumps(log_records, ensure_ascii=False, separators=(",", ":"))
+            log_pattern = re.compile(r"^([ \t]*const FALLBACK_LOG\s*=\s*)\[.*\];(\r?)$", re.MULTILINE)
+            updated, _ = log_pattern.subn(
+                lambda m: f"{m.group(1)}{compact_log};{m.group(2)}", updated, count=1
+            )
+
+        for target in (code_path, sched_path):
+            tmp = target.with_suffix(target.suffix + ".tmp")
+            tmp.write_text(updated, encoding="utf-8")
+            tmp.replace(target)
+    except Exception as exc:
+        print(f"[warn][dashboard] Failed to sync HTML snapshots: {exc}", file=sys.stderr)
 
 
 def convert_to_jpeg(path: Path, quality: int = 92) -> Path:
@@ -963,6 +1005,176 @@ def _sync_item_status(item: dict[str, Any], fb_enabled: bool) -> None:
         item["status"] = "pending"
 
 
+def _is_tt_eligible(item: dict[str, Any]) -> bool:
+    """Return True if an item has not yet been sent or permanently skipped on TikTok."""
+    if item.get("tt_published") is True:
+        return False
+    return item.get("tt_status") not in TT_DONE_STATUSES
+
+
+def _apply_tiktok_result(
+    item: dict[str, Any],
+    result: dict[str, Any],
+    *,
+    queue: list[dict[str, Any]],
+    queue_path: Path,
+    log_path: Path,
+    sync_html: bool = False,
+) -> str:
+    """Persist TikTok draft/skip/error metadata on queue.json, published_log.json, and HTML."""
+    tt_status = str(result.get("tt_status") or "failed")
+    item_id = str(item.get("id") or "<unknown>")
+    mode = str(item.get("type") or "").lower().strip()
+
+    item["tt_published"] = tt_status == "draft_sent"
+    item["tt_status"] = tt_status
+
+    if tt_status == "draft_sent":
+        sent_at = now_cairo().isoformat()
+        item["tt_publish_id"] = str(result.get("tt_publish_id") or "")
+        item["tt_sent_at"] = sent_at
+        item.pop("tt_error", None)
+        append_log_entry(
+            log_path,
+            {
+                "id": item_id,
+                "type": mode,
+                "platform": "tiktok",
+                "status": "draft_sent",
+                "tt_publish_id": item["tt_publish_id"],
+                "published_at": sent_at,
+            },
+        )
+    elif tt_status in ("skipped_unsupported", "skipped_video_carousel"):
+        item.pop("tt_error", None)
+    else:
+        err_msg = str(result.get("tt_error") or "TikTok draft upload failed")[:240]
+        item["tt_error"] = err_msg
+        append_log_entry(
+            log_path,
+            {
+                "id": item_id,
+                "type": mode,
+                "platform": "tiktok",
+                "status": tt_status,
+                "error": err_msg,
+                "timestamp": now_cairo().isoformat(),
+            },
+        )
+
+    atomic_write_json(queue_path, queue)
+    if sync_html:
+        sync_dashboard_html(
+            queue,
+            log_records=read_json_list(log_path),
+            repo_root=queue_path.resolve().parent,
+        )
+    return tt_status
+
+
+def run_tiktok_backfill(
+    *,
+    queue_path: Path,
+    log_path: Path,
+    tiktok_publisher: TikTokPublisher | None,
+    limit: int = 4,
+    dry_run: bool = False,
+) -> int:
+    """Send previously published items (oldest first) to TikTok Inbox/Draft mode."""
+    queue = read_json_list(queue_path)
+    if not queue:
+        print("[tiktok-backfill] queue.json is empty.")
+        return 0
+
+    candidates: list[tuple[datetime, dict[str, Any]]] = []
+    for item in queue:
+        is_published = item.get("status") == "published" or item.get("ig_published") is True
+        if not is_published:
+            continue
+        if not _is_tt_eligible(item):
+            continue
+        publish_at_raw = item.get("publish_at")
+        publish_dt = parse_cairo_dt(str(publish_at_raw)) if publish_at_raw else now_cairo()
+        candidates.append((publish_dt, item))
+
+    candidates.sort(key=lambda entry: entry[0])
+    if not candidates:
+        print("[tiktok-backfill] No remaining published items need TikTok draft upload.")
+        return 0
+
+    sent_count = 0
+    skipped_count = 0
+    failures = 0
+
+    for _, item in candidates:
+        item_id = str(item.get("id") or "<unknown>")
+        mode = str(item.get("type") or "").lower().strip()
+        files = [str(f) for f in (item.get("files") or [])]
+
+        if dry_run:
+            if mode == "story":
+                print(f"[dry-run][tiktok-backfill] Would mark '{item_id}' -> skipped_unsupported (not counted)")
+                continue
+            if mode == "carousel" and any(Path(f).suffix.lower() in VIDEO_EXTS for f in files):
+                print(f"[dry-run][tiktok-backfill] Would mark '{item_id}' -> skipped_video_carousel (not counted)")
+                continue
+            if sent_count >= limit:
+                break
+            sent_count += 1
+            print(f"[dry-run][tiktok-backfill] Would send '{item_id}' ({mode}) [{sent_count}/{limit}]")
+            continue
+
+        if sent_count >= limit and mode != "story" and not (
+            mode == "carousel" and any(Path(f).suffix.lower() in VIDEO_EXTS for f in files)
+        ):
+            break
+
+        assert tiktok_publisher is not None
+        tt_result = tiktok_publisher.publish_item(item)
+        tt_status = _apply_tiktok_result(
+            item,
+            tt_result,
+            queue=queue,
+            queue_path=queue_path,
+            log_path=log_path,
+            sync_html=True,
+        )
+
+        if tt_status in ("skipped_unsupported", "skipped_video_carousel"):
+            skipped_count += 1
+            print(f"[skip][tiktok-backfill] '{item_id}' -> {tt_status} (not counted toward limit)")
+            continue
+
+        if tt_status == "rate_limited":
+            print(
+                f"[stop][tiktok-backfill] Rate-limited on '{item_id}': {item.get('tt_error')}",
+                file=sys.stderr,
+            )
+            break
+
+        if tt_status == "draft_sent":
+            sent_count += 1
+            print(
+                f"[ok][tiktok-backfill] Sent '{item_id}' ({mode}) -> "
+                f"tt_publish_id={item.get('tt_publish_id')} [{sent_count}/{limit}]"
+            )
+            if sent_count >= limit:
+                break
+            time.sleep(3)
+        else:
+            failures += 1
+            print(
+                f"[error][tiktok-backfill] Failed '{item_id}': {item.get('tt_error')}",
+                file=sys.stderr,
+            )
+            time.sleep(3)
+
+    print(
+        f"[tiktok-backfill] Done: sent={sent_count}, skipped={skipped_count}, failures={failures}"
+    )
+    return 1 if failures and sent_count == 0 else 0
+
+
 def process_queue(
     *,
     queue_path: Path,
@@ -971,6 +1183,8 @@ def process_queue(
     ig_publisher: InstagramPublisher | None,
     fb_publisher: FacebookPublisher | None = None,
     fb_enabled: bool = False,
+    tiktok_publisher: TikTokPublisher | None = None,
+    tt_enabled: bool = False,
     dry_run: bool,
     target_id: str | None = None,
 ) -> int:
@@ -1101,6 +1315,8 @@ def process_queue(
                 print(f"[dry-run] Would publish to IG '{item_id}' ({mode}{collab_note}{cover_note}): {resolved_media}")
             if fb_pending:
                 print(f"[dry-run] Would publish to FB '{item_id}' ({mode}{cover_note}): {resolved_media}")
+            if tt_enabled and _is_tt_eligible(item):
+                print(f"[dry-run] Would send to TikTok draft '{item_id}' ({mode}): {files}")
             continue
 
         if ig_pending:
@@ -1250,6 +1466,41 @@ def process_queue(
                     failures += 1
                     print(f"[error][fb] Failed '{item_id}': {err_msg}", file=sys.stderr)
 
+        if tt_enabled and tiktok_publisher is not None and _is_tt_eligible(item):
+            try:
+                tt_result = tiktok_publisher.publish_item(item)
+                tt_status = _apply_tiktok_result(
+                    item,
+                    tt_result,
+                    queue=queue,
+                    queue_path=queue_path,
+                    log_path=log_path,
+                    sync_html=False,
+                )
+                if tt_status == "draft_sent":
+                    print(
+                        f"[ok][tiktok] Draft sent '{item_id}' -> tt_publish_id={item.get('tt_publish_id')}"
+                    )
+                elif tt_status.startswith("skipped_"):
+                    print(f"[skip][tiktok] '{item_id}' -> {tt_status}")
+                else:
+                    print(
+                        f"[warn][tiktok] '{item_id}' -> {tt_status}: {item.get('tt_error')}",
+                        file=sys.stderr,
+                    )
+            except Exception as exc:
+                print(
+                    f"[warn][tiktok] Isolated TikTok error for '{item_id}' (IG/FB unaffected): {exc}",
+                    file=sys.stderr,
+                )
+
+    if not dry_run:
+        sync_dashboard_html(
+            queue,
+            log_records=read_json_list(log_path),
+            repo_root=queue_path.resolve().parent,
+        )
+
     return 1 if failures else 0
 
 
@@ -1258,7 +1509,9 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         description="Nizamy Autopilot publisher for @nizamy.app & Facebook Page (Meta Graph API)"
     )
     parser.add_argument("--run-queue", action="store_true", help="Process due approved items in queue.json")
-    parser.add_argument("--dry-run", action="store_true", help="Validate & convert PNGs without calling Meta POST APIs")
+    parser.add_argument("--tiktok-backfill", action="store_true", help="Send previously published items to TikTok drafts (oldest first)")
+    parser.add_argument("--limit", type=int, default=4, help="Max items to send in --tiktok-backfill mode (default: 4)")
+    parser.add_argument("--dry-run", action="store_true", help="Validate & convert PNGs without calling Meta/TikTok APIs")
     parser.add_argument("--check-auth", action="store_true", help="Read-only IG & Facebook Page auth check")
     parser.add_argument("--id", dest="target_id", help="Publish a specific approved item ID from queue.json")
     parser.add_argument("--mode", choices=sorted(VALID_MODES), help="Direct publish mode (requires --confirm-publish)")
@@ -1296,6 +1549,29 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     media_cfg = build_media_config(args)
+
+    if args.tiktok_backfill:
+        tt_enabled = has_tiktok_credentials(Path(".env"))
+        if not args.dry_run and not tt_enabled:
+            raise RuntimeError(
+                "Missing TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, or TIKTOK_REFRESH_TOKEN for --tiktok-backfill"
+            )
+        tt_pub = (
+            TikTokPublisher(
+                media_dir=media_cfg.media_dir,
+                media_base_url=media_cfg.base_url,
+                env_path=Path(".env"),
+            )
+            if not args.dry_run
+            else None
+        )
+        return run_tiktok_backfill(
+            queue_path=Path(args.queue_file),
+            log_path=Path(args.log_file),
+            tiktok_publisher=tt_pub,
+            limit=max(1, int(args.limit)),
+            dry_run=args.dry_run,
+        )
 
     if args.mode:
         if not args.files:
@@ -1391,12 +1667,20 @@ def main(argv: list[str] | None = None) -> int:
 
     ig_pub: InstagramPublisher | None = None
     fb_pub: FacebookPublisher | None = None
+    tt_pub: TikTokPublisher | None = None
     fb_enabled = bool(fb_page_id)
+    tt_enabled = has_tiktok_credentials(Path(".env"))
     if not args.dry_run:
         ig_user_id, token = require_meta_credentials()
         ig_pub = InstagramPublisher(ig_user_id, token, api_version=api_version)
         if fb_page_id:
             fb_pub = FacebookPublisher(fb_page_id, token, api_version=api_version)
+        if tt_enabled:
+            tt_pub = TikTokPublisher(
+                media_dir=media_cfg.media_dir,
+                media_base_url=media_cfg.base_url,
+                env_path=Path(".env"),
+            )
 
     return process_queue(
         queue_path=Path(args.queue_file),
@@ -1405,6 +1689,8 @@ def main(argv: list[str] | None = None) -> int:
         ig_publisher=ig_pub,
         fb_publisher=fb_pub,
         fb_enabled=fb_enabled,
+        tiktok_publisher=tt_pub,
+        tt_enabled=tt_enabled,
         dry_run=args.dry_run,
         target_id=args.target_id,
     )

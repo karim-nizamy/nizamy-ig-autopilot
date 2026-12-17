@@ -6,10 +6,15 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Validate queue and convert images without publishing to Instagram"
+        description: "Validate queue and convert images without publishing"
         required: false
         default: false
         type: boolean
+      tiktok_backfill_limit:
+        description: "Send previously published items to TikTok Drafts (0 = normal scheduled run)"
+        required: false
+        default: "0"
+        type: string
 
 permissions:
   contents: write
@@ -37,6 +42,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Syntax check Python publishers
+        run: python -m py_compile tiktok_publisher.py publish_ig.py
+
       - name: Verify required GitHub Secrets
         env:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
@@ -55,9 +63,25 @@ jobs:
           FB_PAGE_ID: ${{ vars.FB_PAGE_ID || '1491203177416349' }}
           GITHUB_MEDIA_BASE_URL: ${{ vars.GITHUB_MEDIA_BASE_URL || 'https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
+          TT_BACKFILL_LIMIT: ${{ github.event.inputs.tiktok_backfill_limit || '0' }}
         run: |
+          BACKFILL_LIMIT="${TT_BACKFILL_LIMIT:-0}"
+          if ! printf '%s' "$BACKFILL_LIMIT" | grep -Eq '^[0-9]+$'; then
+            BACKFILL_LIMIT="0"
+          fi
+
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
-            python publish_ig.py --run-queue --dry-run
+            if [ "$BACKFILL_LIMIT" -gt 0 ]; then
+              python publish_ig.py --tiktok-backfill --limit "$BACKFILL_LIMIT" --dry-run
+            else
+              python publish_ig.py --run-queue --dry-run
+            fi
+          elif [ "$BACKFILL_LIMIT" -gt 0 ]; then
+            python publish_ig.py --tiktok-backfill --limit "$BACKFILL_LIMIT"
           else
             python publish_ig.py --run-queue
           fi
@@ -67,7 +91,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add queue.json published_log.json ig_queue/
+          git add queue.json published_log.json ig_queue/ code_artifact.html schedule.html
           if [ -n "$(git status --porcelain)" ]; then
             git commit -m "chore(ig-autopilot): update queue and publish log [skip ci]"
             git push
