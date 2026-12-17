@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline';">
+  <title>ربط تيك توك | نظامي</title>
+  <style>
+    :root {
+      --bg-deep: #0B132B;
+      --bg-card: #131F3D;
+      --bg-box: #091024;
+      --border: #1E2D50;
+      --emerald: #10B981;
+      --emerald-hover: #059669;
+      --gold: #D4AF37;
+      --text-main: #F1F5F9;
+      --text-muted: #94A3B8;
+      --danger: #EF4444;
+      --danger-bg: rgba(239, 68, 68, 0.1);
+      --danger-border: rgba(239, 68, 68, 0.35);
+      --warn-bg: rgba(212, 175, 55, 0.1);
+      --warn-border: rgba(212, 175, 55, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 620px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    .badge {
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: rgba(16, 185, 129, 0.14);
+      color: var(--emerald);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      white-space: nowrap;
+    }
+
+    .badge.error {
+      background-color: var(--danger-bg);
+      color: var(--danger);
+      border-color: var(--danger-border);
+    }
+
+    .title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .code-container {
+      background-color: var(--bg-box);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .code-label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .code-box {
+      direction: ltr;
+      text-align: left;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.95rem;
+      color: var(--emerald);
+      word-break: break-all;
+      user-select: all;
+      line-height: 1.5;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .btn-copy {
+      appearance: none;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 20px;
+      background-color: var(--emerald);
+      color: #06281E;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-copy:hover {
+      background-color: var(--emerald-hover);
+      color: #FFFFFF;
+    }
+
+    .btn-copy:active {
+      transform: scale(0.98);
+    }
+
+    .btn-copy.copied {
+      background-color: var(--gold);
+      color: #0B132B;
+    }
+
+    .notice {
+      background-color: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      color: #FDE68A;
+      margin-bottom: 18px;
+    }
+
+    .error-box {
+      background-color: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .meta-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .meta-item {
+      background-color: var(--bg-box);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+
+    .meta-key {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .meta-val {
+      direction: ltr;
+      text-align: left;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88rem;
+      color: var(--text-main);
+      word-break: break-all;
+    }
+
+    .ready-box {
+      text-align: center;
+      padding: 20px 12px;
+    }
+
+    .ready-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--emerald);
+      margin-bottom: 8px;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="header">
+      <div class="brand">نظامي <span>Nizamy</span></div>
+      <div id="status-badge" class="badge">TikTok OAuth</div>
+    </header>
+
+    <section id="view-code" class="hidden">
+      <h1 class="title">تم استلام كود الربط بنجاح ✓</h1>
+      <p class="subtitle">انسخ الكود التالي واستخدمه في أداة الربط المحلية على جهازك:</p>
+
+      <div class="code-container">
+        <div class="code-label">Authorization Code</div>
+        <div id="code-value" class="code-box"></div>
+      </div>
+
+      <div class="actions">
+        <button id="copy-btn" type="button" class="btn-copy">نسخ الكود</button>
+      </div>
+
+      <div class="notice">
+        ملحوظة أمان: هذا الكود صالح لمرة واحدة فقط ولمدة 5 دقائق فقط، ويُستخدم محليًا فقط — لا تشاركه مع أي شخص.
+      </div>
+
+      <div id="code-meta" class="meta-list"></div>
+    </section>
+
+    <section id="view-error" class="hidden">
+      <h1 class="title">تعذّر إتمام ربط تيك توك</h1>
+      <p class="subtitle">رجع تيك توك رسالة الخطأ التالية:</p>
+
+      <div class="error-box">
+        <div class="meta-key">رمز الخطأ (error)</div>
+        <div id="error-code" class="meta-val"></div>
+        <div class="meta-key" style="margin-top: 10px;">تفاصيل الخطأ (error_description)</div>
+        <div id="error-desc" class="meta-val"></div>
+      </div>
+
+      <div id="error-meta" class="meta-list"></div>
+    </section>
+
+    <section id="view-ready" class="ready-box hidden">
+      <h1 class="ready-title">صفحة استلام ربط تيك توك جاهزة ✓</h1>
+      <p class="subtitle">عند إعادة التوجيه من تيك توك بعد الموافقة على الصلاحيات، سيظهر كود الربط هنا تلقائيًا لنسخه محليًا.</p>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var code = params.get("code");
+      var scopes = params.get("scopes");
+      var state = params.get("state");
+      var error = params.get("error");
+      var errorDescription = params.get("error_description");
+
+      var badge = document.getElementById("status-badge");
+      var viewCode = document.getElementById("view-code");
+      var viewError = document.getElementById("view-error");
+      var viewReady = document.getElementById("view-ready");
+
+      function appendMeta(container, label, value) {
+        if (!value) {
+          return;
+        }
+        var item = document.createElement("div");
+        item.className = "meta-item";
+
+        var keyEl = document.createElement("div");
+        keyEl.className = "meta-key";
+        keyEl.textContent = label;
+
+        var valEl = document.createElement("div");
+        valEl.className = "meta-val";
+        valEl.textContent = value;
+
+        item.appendChild(keyEl);
+        item.appendChild(valEl);
+        container.appendChild(item);
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      if (code) {
+        badge.textContent = "تم الاستلام";
+        viewCode.classList.remove("hidden");
+
+        var codeEl = document.getElementById("code-value");
+        codeEl.textContent = code;
+
+        var metaEl = document.getElementById("code-meta");
+        appendMeta(metaEl, "الصلاحيات (scopes)", scopes);
+        appendMeta(metaEl, "الحالة (state)", state);
+
+        var copyBtn = document.getElementById("copy-btn");
+        copyBtn.addEventListener("click", function () {
+          function markCopied() {
+            copyBtn.textContent = "تم النسخ ✓";
+            copyBtn.classList.add("copied");
+          }
+
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+            navigator.clipboard.writeText(code).then(markCopied, function () {
+              if (fallbackCopy(code)) {
+                markCopied();
+              }
+            });
+          } else if (fallbackCopy(code)) {
+            markCopied();
+          }
+        });
+      } else if (error) {
+        badge.textContent = "خطأ في الربط";
+        badge.classList.add("error");
+        viewError.classList.remove("hidden");
+
+        document.getElementById("error-code").textContent = error;
+        document.getElementById("error-desc").textContent = errorDescription || "لا توجد تفاصيل إضافية.";
+
+        var errMetaEl = document.getElementById("error-meta");
+        appendMeta(errMetaEl, "الحالة (state)", state);
+      } else {
+        badge.textContent = "جاهزة";
+        viewReady.classList.remove("hidden");
+      }
+    })();
+  </script>
+</body>
+</html>
