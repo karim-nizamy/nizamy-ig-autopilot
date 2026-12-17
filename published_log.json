@@ -302,5 +302,39 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b1_story.jpg"
     ],
     "published_at": "2026-12-17T08:47:41.995377+02:00"
+  },
+  {
+    "id": "v52_launch_carousel",
+    "type": "carousel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18144137212724614",
+    "creation_id": "17931981477260060",
+    "permalink": "https://www.instagram.com/p/DhDNAS-DJ6D/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_5.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_6.jpg"
+    ],
+    "published_at": "2026-12-17T14:42:15.073115+02:00"
+  },
+  {
+    "id": "v52_launch_carousel",
+    "type": "carousel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122112951975567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_5.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_launch_6.jpg"
+    ],
+    "published_at": "2026-12-17T14:42:24.558352+02:00"
   }
 ]
