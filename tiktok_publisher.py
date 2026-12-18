@@ -442,7 +442,7 @@ class TikTokPublisher:
     def publish_item(self, item: dict[str, Any]) -> dict[str, Any]:
         """Send a queue item to TikTok Inbox/Draft mode and return a structured result dict."""
         mode = str(item.get("type") or "").lower().strip()
-        files = [str(f) for f in (item.get("files") or [])]
+        files = [str(f) for f in (item.get("tiktok_files") or item.get("files") or [])]
         caption = str(item.get("caption") or "")
 
         if mode == "story":

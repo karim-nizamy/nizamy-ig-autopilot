@@ -1109,13 +1109,13 @@ def run_tiktok_backfill(
     for _, item in candidates:
         item_id = str(item.get("id") or "<unknown>")
         mode = str(item.get("type") or "").lower().strip()
-        files = [str(f) for f in (item.get("files") or [])]
+        tt_files = [str(f) for f in (item.get("tiktok_files") or item.get("files") or [])]
 
         if dry_run:
             if mode == "story":
                 print(f"[dry-run][tiktok-backfill] Would mark '{item_id}' -> skipped_unsupported (not counted)")
                 continue
-            if mode == "carousel" and any(Path(f).suffix.lower() in VIDEO_EXTS for f in files):
+            if mode == "carousel" and any(Path(f).suffix.lower() in VIDEO_EXTS for f in tt_files):
                 print(f"[dry-run][tiktok-backfill] Would mark '{item_id}' -> skipped_video_carousel (not counted)")
                 continue
             if sent_count >= limit:
@@ -1125,7 +1125,7 @@ def run_tiktok_backfill(
             continue
 
         if sent_count >= limit and mode != "story" and not (
-            mode == "carousel" and any(Path(f).suffix.lower() in VIDEO_EXTS for f in files)
+            mode == "carousel" and any(Path(f).suffix.lower() in VIDEO_EXTS for f in tt_files)
         ):
             break
 
