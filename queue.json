@@ -189,7 +189,11 @@
     "permalink": "https://www.instagram.com/reel/Dg-wkzlu1Gz/",
     "fb_status": "published",
     "fb_published_at": "2026-12-15T21:17:23.339427+02:00",
-    "fb_post_id": "1743535290461323"
+    "fb_post_id": "1743535290461323",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7720601947535755282",
+    "tt_sent_at": "2026-12-18T13:19:18.140382+02:00"
   },
   {
     "id": "b3_phone_tool",
