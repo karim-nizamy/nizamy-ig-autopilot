@@ -478,5 +478,45 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_atomic_3.mp4"
     ],
     "published_at": "2026-12-18T14:44:44.786823+02:00"
+  },
+  {
+    "id": "v52_dawrati_guide_carousel",
+    "type": "carousel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18067885817801495",
+    "creation_id": "17932247991260060",
+    "permalink": "https://www.instagram.com/p/DhGMBZZICFR/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_dawrati_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_dawrati_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_dawrati_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_dawrati_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_dawrati_5.jpg"
+    ],
+    "published_at": "2026-12-18T18:31:22.834836+02:00"
+  },
+  {
+    "id": "v52_dawrati_guide_carousel",
+    "type": "carousel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122113327107567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_dawrati_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_dawrati_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_dawrati_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_dawrati_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_dawrati_5.jpg"
+    ],
+    "published_at": "2026-12-18T18:31:33.519574+02:00"
+  },
+  {
+    "id": "v52_dawrati_guide_carousel",
+    "type": "carousel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720682435150940180",
+    "published_at": "2026-12-18T18:31:35.161653+02:00"
   }
 ]
