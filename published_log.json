@@ -518,5 +518,38 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7720682435150940180",
     "published_at": "2026-12-18T18:31:35.161653+02:00"
+  },
+  {
+    "id": "reel_v52_finance",
+    "type": "reel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18137427745707278",
+    "creation_id": "17932282818260060",
+    "permalink": "https://www.instagram.com/reel/DhGfUyah3y3/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_V52_Reel_02_Finance.mp4"
+    ],
+    "published_at": "2026-12-18T21:20:40.161764+02:00"
+  },
+  {
+    "id": "reel_v52_finance",
+    "type": "reel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1704014161366120",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_V52_Reel_02_Finance.mp4"
+    ],
+    "published_at": "2026-12-18T21:20:52.622530+02:00",
+    "fb_cover_applied": true
+  },
+  {
+    "id": "reel_v52_finance",
+    "type": "reel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7720726013067446293",
+    "published_at": "2026-12-18T21:20:58.110306+02:00"
   }
 ]
