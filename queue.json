@@ -365,9 +365,18 @@
     "caption": "أشهر قاعدة في كتاب «العادات الذرية» لجيمس كلير… واللي بتفسر ليه بنبدأ ونقف كل مرة 📖✨\n\nقوة الإرادة بتخلص آخر اليوم، إنما النظام البسيط هو اللي بيشيلك حتى وإنت تعبان.\nاحفظ الكاروسيل ده عشان تفتكرها دايمًا 🌿👇\n\n#نظامي #العادات_الذرية #جيمس_كلير #تطوير_الذات #عادات #انتاجية",
     "publish_at": "2026-12-18T14:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-18T14:44:36.346548+02:00",
+    "ig_media_id": "17990352660131203",
+    "permalink": "https://www.instagram.com/p/DhFyELECU7H/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-18T14:44:44.786823+02:00",
+    "fb_post_id": "2340916199785729",
+    "tt_published": false,
+    "tt_status": "skipped_video_carousel"
   },
   {
     "id": "v52_dawrati_guide_carousel",
