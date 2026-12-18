@@ -163,7 +163,11 @@
     "permalink": "https://www.instagram.com/p/Dg-aY8WF0vx/",
     "fb_status": "published",
     "fb_published_at": "2026-12-15T18:03:04.869146+02:00",
-    "fb_post_id": "1491203177416349_122112118101567228"
+    "fb_post_id": "1491203177416349_122112118101567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720521128531642388",
+    "tt_sent_at": "2026-12-18T08:07:00.222779+02:00"
   },
   {
     "id": "reel_05_streak_shield",

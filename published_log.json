@@ -401,5 +401,13 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7720310720230918164",
     "published_at": "2026-12-17T18:29:43.307439+02:00"
+  },
+  {
+    "id": "b1_split",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720521128531642388",
+    "published_at": "2026-12-18T08:07:00.222779+02:00"
   }
 ]
