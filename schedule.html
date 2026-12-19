@@ -1230,6 +1230,18 @@
     .comment-sub-reply { margin-top: 6px; margin-right: 12px; padding: 6px 9px; border-right: 2px solid #10B981; background: rgba(16,185,129,.08); border-radius: 6px; font-size: 12px; }
     .pat-banner { font-size: 12px; color: var(--text-2); padding: 8px 10px; border-radius: 10px; background: rgba(16,185,129,.08); border: 1px dashed rgba(16,185,129,.4); margin-top: 8px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
 
+  
+    /* === Quick Replies Bank Modal & Comment Chips === */
+    .qr-grid { display: flex; flex-direction: column; gap: 10px; max-height: 62vh; overflow-y: auto; padding-left: 4px; }
+    .qr-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+    .qr-card-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+    .qr-card-title { font-weight: 800; font-size: 13.5px; color: var(--text); }
+    .qr-card-body { font-size: 12.5px; line-height: 1.65; color: var(--text-2); white-space: pre-wrap; background: rgba(15,23,42,.22); padding: 9px 10px; border-radius: 9px; border: 1px solid var(--border); }
+    [data-theme="light"] .qr-card-body { background: rgba(241,245,249,.8); }
+    .qr-chips-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+    .qr-mini-chip { border: 1px solid var(--border); background: rgba(16,185,129,.10); color: var(--text); font-family: inherit; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; cursor: pointer; transition: background .15s ease; }
+    .qr-mini-chip:hover { background: rgba(16,185,129,.25); border-color: rgba(16,185,129,.55); }
+
   </style>
 </head>
 <body>
@@ -1248,6 +1260,7 @@
       </div>
       <div class="top-actions">
         <button id="refreshBtn" class="btn btn-primary" type="button">تحديث الآن</button>
+        <button id="quickRepliesBtn" class="btn" type="button" title="بنك الردود الجاهزة للنسخ السريع">ردود جاهزة 💬</button>
         <button id="patConfigBtn" class="btn" type="button" title="تفعيل الرد على الكومنتات والتحديث الفوري من اللوحة">مفتاح التحكم 🔑</button>
         <button id="themeBtn" class="btn" type="button">المظهر الفاتح</button>
         <a class="btn" href="https://github.com/karim-nizamy/nizamy-ig-autopilot/actions" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">GitHub Actions</a>
@@ -1434,6 +1447,19 @@
         <div id="modalLinks" class="log-links"></div>
         <button id="copyCaptionBtn" class="btn btn-primary" type="button">نسخ الكابشن</button>
       </div>
+    </div>
+  </div>
+
+    <div id="qrBackdrop" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal" style="max-width:680px;">
+      <div class="modal-head">
+        <div>
+          <h3 class="modal-title">بنك الردود الجاهزة للنسخ السريع 💚</h3>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px;">اضغط «نسخ الرد» لأي رسالة خاصة، أو استخدم الأزرار السريعة جوه الكومنتات</div>
+        </div>
+        <button id="closeQrBtn" class="btn" type="button">إغلاق</button>
+      </div>
+      <div id="qrList" class="qr-grid"></div>
     </div>
   </div>
 
@@ -2144,6 +2170,65 @@
         .replace(/"/g, "&quot;");
     }
 
+    const QUICK_REPLIES = [
+      {
+        key: "download",
+        short: "رابط التحميل 💚",
+        title: "1. رابط التحميل + هدية الـ 10 أيام Pro",
+        text: "أهلاً بيك 💚 تقدر تحمّل أحدث نسخة من تطبيق نظامي مباشرة من الموقع الرسمي من هنا:\nhttps://karim-nizamy.github.io/Nizamy/\n\nوليك 7 أيام Pro مجاناً أول ما تسجّل بحساب Google، وكمان 3 أيام زيادة هدية لو كتبت كود NIZAMY3 (يعني 10 أيام كاملة ببلاش) ✨\nولو احتجت أي مساعدة أو عايز تتابع التحديثات أول بأول، انضم لقناة تيليجرام:\nhttps://t.me/nizamyapp"
+      },
+      {
+        key: "install_fix",
+        short: "حل مشكلة التثبيت 🔧",
+        title: "2. التطبيق مش راضي يتثبت / فشل التثبيت",
+        text: "أهلاً بيك 💚 معلش على اللخبطة دي، أغلب أسباب عدم التثبيت بتتحل في ثواني بالخطوات دي:\n1) تأكد إن في مساحة فاضية كافية على الموبايل (على الأقل 500 ميجا فاضية).\n2) فعّل خيار «التثبيت من مصادر غير معروفة» للمتصفح أو تيليجرام اللي بتفتح منه الملف.\n3) لو ظهرت رسالة Google Play Protect، اضغط «مزيد من التفاصيل» ← «التثبيت على أي حال» (التطبيق آمن 100% بس لسه بره المتجر حالياً).\n\nلو لسه ما اشتغلش بعد الخطوات دي، ابعتلي نوع موبايلك وإصدار الأندرويد وهتابع معاك بنفسي، وكمان تقدر تحمّل ملف APK مباشرة من قناة تيليجرام:\nhttps://t.me/nizamyapp 💚"
+      },
+      {
+        key: "ios",
+        short: "نسخة الآيفون 📱",
+        title: "3. هل التطبيق موجود على الآيفون (iOS)؟",
+        text: "حالياً تطبيق نظامي متاح للأندرويد بس 💚 لكن نسخة الآيفون موجودة في خطة التطوير الجاية بإذن الله، وتقدر تتابعنا على قناة تيليجرام عشان أول ما تنزل يوصلك إشعار فوراً:\nhttps://t.me/nizamyapp"
+      },
+      {
+        key: "pricing",
+        short: "مجاني ولا بفلوس؟ ✨",
+        title: "4. هل التطبيق مجاني ولا بفلوس؟",
+        text: "كل العبادات (القرآن، مواقيت الصلاة، الأذان، الأذكار، السبحة، صلاة الضحى والقيام) وقسم «دورتي» والميزات الأساسية مجانية 100% للأبد 💚\nوفيه باقة Pro اختيارية للميزات الإضافية والثيمات، بس أول ما تسجّل بحساب Google بتاخد 7 أيام Pro مجاناً + 3 أيام زيادة بكود NIZAMY3 عشان تجرّب كل حاجة براحتك قبل أي قرار:\nhttps://karim-nizamy.github.io/Nizamy/"
+      },
+      {
+        key: "dawrati",
+        short: "قسم دورتي 🩷",
+        title: "5. استفسار البنات عن قسم «دورتي» والخصوصية",
+        text: "أهلاً بيكي 💚 قسم «دورتي» معمول مخصوص للبنات ومخفي تماماً عن حسابات الشباب، ومجاني 100% للأبد.\nبياناتك كلها بتتحفظ محلياً على موبايلك بس من غير أي إعلانات أو مشاركة، وفيه حماية تلقائية لسلسلة الصلاة في أيام العذر + دليل الغُسل + تقرير PDF للطبيبة.\nتقدري تحمّليه من هنا:\nhttps://karim-nizamy.github.io/Nizamy/"
+      },
+      {
+        key: "bug_or_idea",
+        short: "مشكلة أو اقتراح 🛠️",
+        title: "6. مشكلة تانية أو اقتراح ميزة جديدة",
+        text: "تسلم جداً إنك بلغتني 💚 ممكن بس تبعتلي سكرين شوت أو تقولي إيه اللي حصل بالظبط ونوع موبايلك عشان أراجعها وأحلها في التحديث الجاي على طول؟ وتقدر دايماً تتابع التحديثات من قناة تيليجرام:\nhttps://t.me/nizamyapp"
+      }
+    ];
+
+    function openQrModal() {
+      const list = document.getElementById("qrList");
+      if (list) {
+        list.innerHTML = QUICK_REPLIES.map(q =>
+          '<div class="qr-card">' +
+            '<div class="qr-card-head">' +
+              '<span class="qr-card-title">' + escapeHtml(q.title) + '</span>' +
+              '<button class="btn btn-primary" type="button" style="padding:5px 11px;font-size:12px;" data-copy-qr="' + escapeHtml(q.key) + '">نسخ الرد 📋</button>' +
+            '</div>' +
+            '<div class="qr-card-body">' + escapeHtml(q.text) + '</div>' +
+          '</div>'
+        ).join("");
+      }
+      document.getElementById("qrBackdrop").classList.add("open");
+    }
+
+    function closeQrModal() {
+      document.getElementById("qrBackdrop").classList.remove("open");
+    }
+
     function fmtNum(n) {
       const v = Number(n || 0);
       if (v >= 1000000) return (v / 1000000).toFixed(1) + "M";
@@ -2339,6 +2424,7 @@
             '<div class="comment-head"><span class="comment-author">' + escapeHtml(c.author) + '</span><span>' + platBadge + '</span></div>' +
             '<div>' + escapeHtml(c.text) + '</div>' +
             repliesHtml +
+            '<div class="qr-chips-row">' + QUICK_REPLIES.slice(0, 5).map(q => '<button class="qr-mini-chip" type="button" data-fill-qr="' + escapeHtml(q.key) + '" data-target-cid="' + escapeHtml(c.id) + '">' + escapeHtml(q.short) + '</button>').join("") + '</div>' +
             '<div class="comment-reply-row">' +
               '<input class="comment-reply-input" type="text" placeholder="اكتب ردك هنا..." data-reply-input="' + escapeHtml(c.id) + '" />' +
               '<button class="btn btn-primary" type="button" style="padding:6px 11px;font-size:12px;" data-send-reply-id="' + escapeHtml(c.id) + '" data-send-reply-plat="' + escapeHtml(c.platform) + '">رد ↩</button>' +
@@ -2477,6 +2563,32 @@
     }, true);
 
     updatePatBtnState();
+    const qrBtn = document.getElementById("quickRepliesBtn");
+    if (qrBtn) qrBtn.addEventListener("click", openQrModal);
+    const closeQrBtn = document.getElementById("closeQrBtn");
+    if (closeQrBtn) closeQrBtn.addEventListener("click", closeQrModal);
+    const qrBack = document.getElementById("qrBackdrop");
+    if (qrBack) qrBack.addEventListener("click", e => { if (e.target.id === "qrBackdrop") closeQrModal(); });
+    const qrListEl = document.getElementById("qrList");
+    if (qrListEl) {
+      qrListEl.addEventListener("click", e => {
+        const b = e.target.closest("[data-copy-qr]");
+        if (!b) return;
+        const found = QUICK_REPLIES.find(x => x.key === b.dataset.copyQr);
+        if (found) copyText(found.text);
+      });
+    }
+    document.getElementById("modalCommentsList").addEventListener("click", e => {
+      const chip = e.target.closest("[data-fill-qr]");
+      if (!chip) return;
+      const found = QUICK_REPLIES.find(x => x.key === chip.dataset.fillQr);
+      const inp = document.querySelector('input[data-reply-input="' + chip.dataset.targetCid + '"]');
+      if (found && inp) {
+        inp.value = found.text.replace(/\n+/g, " ");
+        inp.focus();
+        showToast("تم تعبئة الرد الجاهز — اضغط «رد ↩» للإرسال");
+      }
+    });
     const patBtn = document.getElementById("patConfigBtn");
     if (patBtn) patBtn.addEventListener("click", configureAdminPat);
 
