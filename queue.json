@@ -263,7 +263,11 @@
     "permalink": "https://www.instagram.com/reel/DhBVBqaB8Qs/",
     "fb_status": "published",
     "fb_published_at": "2026-12-16T21:14:24.294369+02:00",
-    "fb_post_id": "1459673356332686"
+    "fb_post_id": "1459673356332686",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7721149636186228788",
+    "tt_sent_at": "2026-12-20T00:45:17.192460+02:00"
   },
   {
     "id": "b1_story",

@@ -696,5 +696,13 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_story_book.jpg"
     ],
     "published_at": "2026-12-19T21:29:32.407724+02:00"
+  },
+  {
+    "id": "reel_03_focus_garden",
+    "type": "reel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7721149636186228788",
+    "published_at": "2026-12-20T00:45:17.192460+02:00"
   }
 ]
