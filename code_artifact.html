@@ -1242,6 +1242,277 @@
     .qr-mini-chip { border: 1px solid var(--border); background: rgba(16,185,129,.10); color: var(--text); font-family: inherit; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; cursor: pointer; transition: background .15s ease; }
     .qr-mini-chip:hover { background: rgba(16,185,129,.25); border-color: rgba(16,185,129,.55); }
 
+  
+    /* ===== LIVE DM INBOX TAB ===== */
+    .dm-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+    .dm-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      color: #10B981;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+    .dm-status-pill.offline {
+      background: rgba(148, 163, 184, 0.14);
+      color: var(--muted);
+      border-color: var(--border);
+    }
+    .dm-setup-banner {
+      padding: 20px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px dashed rgba(16, 185, 129, 0.45);
+      text-align: center;
+      margin-bottom: 14px;
+    }
+    .dm-shell {
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      gap: 14px;
+      min-height: 580px;
+      max-height: 74vh;
+    }
+    .dm-sidebar, .dm-chat {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      min-height: 0;
+    }
+    .dm-search-wrap {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .dm-search {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.35);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+    }
+    [data-theme="light"] .dm-search { background: #F8FAFC; }
+    .dm-conv-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px;
+    }
+    .dm-conv-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      padding: 10px 12px;
+      border-radius: 12px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s, border-color 0.15s;
+      margin-bottom: 4px;
+    }
+    .dm-conv-item:hover {
+      background: rgba(16, 185, 129, 0.08);
+    }
+    .dm-conv-item.active {
+      background: rgba(16, 185, 129, 0.16);
+      border-color: rgba(16, 185, 129, 0.45);
+    }
+    .dm-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #10B981, #047857);
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .dm-avatar.fb { background: linear-gradient(135deg, #3B82F6, #1D4ED8); }
+    .dm-avatar.ig { background: linear-gradient(135deg, #EC4899, #8B5CF6); }
+    .dm-conv-meta { flex: 1; min-width: 0; }
+    .dm-conv-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .dm-conv-name {
+      font-weight: 800;
+      font-size: 13.5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .dm-conv-time {
+      font-size: 11px;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .dm-conv-preview {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 3px;
+    }
+    .dm-plat-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 6px;
+      margin-left: 5px;
+    }
+    .dm-plat-tag.ig { background: rgba(236, 72, 153, 0.18); color: #F472B6; }
+    .dm-plat-tag.fb { background: rgba(59, 130, 246, 0.18); color: #60A5FA; }
+    .dm-chat-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.25);
+    }
+    [data-theme="light"] .dm-chat-header { background: #F1F5F9; }
+    .dm-back-btn { display: none; }
+    .dm-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .dm-bubble {
+      max-width: 78%;
+      padding: 10px 14px;
+      border-radius: 16px;
+      font-size: 13.5px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .dm-bubble.them {
+      align-self: flex-start;
+      background: rgba(148, 163, 184, 0.15);
+      border: 1px solid var(--border);
+      border-top-right-radius: 4px;
+    }
+    .dm-bubble.me {
+      align-self: flex-end;
+      background: linear-gradient(135deg, #059669, #047857);
+      color: #fff;
+      border-top-left-radius: 4px;
+    }
+    .dm-bubble-time {
+      font-size: 10.5px;
+      opacity: 0.72;
+      margin-top: 4px;
+      text-align: left;
+    }
+    .dm-qr-bar {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 8px 12px;
+      border-top: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.18);
+    }
+    [data-theme="light"] .dm-qr-bar { background: #F8FAFC; }
+    .dm-qr-chip {
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      background: rgba(16, 185, 129, 0.1);
+      color: var(--text);
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .dm-qr-chip:hover {
+      background: rgba(16, 185, 129, 0.24);
+    }
+    .dm-composer {
+      display: flex;
+      gap: 8px;
+      align-items: flex-end;
+      padding: 10px 12px;
+      border-top: 1px solid var(--border);
+    }
+    .dm-input {
+      flex: 1;
+      min-height: 42px;
+      max-height: 130px;
+      resize: vertical;
+      padding: 9px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.35);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+    [data-theme="light"] .dm-input { background: #FFFFFF; }
+    .dm-empty-state {
+      margin: auto;
+      text-align: center;
+      color: var(--muted);
+      padding: 28px 16px;
+      font-size: 13.5px;
+    }
+    .dm-note-warn {
+      font-size: 11.5px;
+      color: #F59E0B;
+      padding: 6px 12px;
+      background: rgba(245, 158, 11, 0.1);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+    }
+    .dm-config-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 10px;
+      align-items: end;
+      margin-top: 12px;
+      text-align: right;
+    }
+    @media (max-width: 860px) {
+      .dm-shell {
+        grid-template-columns: 1fr;
+        max-height: none;
+        min-height: 520px;
+      }
+      .dm-shell.chat-open .dm-sidebar { display: none; }
+      .dm-shell:not(.chat-open) .dm-chat { display: none; }
+      .dm-back-btn { display: inline-flex; }
+      .dm-config-grid { grid-template-columns: 1fr; }
+    }
+
   </style>
 </head>
 <body>
@@ -1329,6 +1600,7 @@
         <button class="tab-btn" data-view="reels" type="button">الريلز وروتين ManyChat</button>
         <button class="tab-btn" data-view="log" type="button">سجل المنشور (3 منصات)</button>
         <button class="tab-btn" data-view="analytics" type="button">التحليلات والأعلى أداءً 📊</button>
+        <button class="tab-btn" data-view="dms" type="button">الشاتات (DMs) 📩</button>
       </div>
       <div class="filter-group" id="matrixFilters">
         <button class="chip active" data-filter="all" type="button">الكل</button>
@@ -1401,6 +1673,81 @@
       <div class="an-format-grid" id="anFormatGrid"></div>
       <div class="lb-list" id="anLeaderboard"></div>
     </section>
+
+    <section id="viewDms" class="hidden">
+      <div class="dm-topbar">
+        <div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span style="font-weight:800;font-size:15px;">صندوق الشاتات الخاص (إنستجرام + فيسبوك) 📩</span>
+            <span id="dmConnStatus" class="dm-status-pill offline">غير مربوط بعد ⚪</span>
+          </div>
+          <div style="font-size:12px;color:var(--muted);margin-top:3px;">مؤمّن عبر Cloudflare Worker بكلمة سر خاصة — ولا يحفظ أي رسائل على GitHub.</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button class="chip dm-plat-filter active" data-dm-plat="all" type="button">الكل</button>
+          <button class="chip dm-plat-filter" data-dm-plat="instagram" type="button">إنستجرام 📸</button>
+          <button class="chip dm-plat-filter" data-dm-plat="messenger" type="button">فيسبوك 📘</button>
+          <button id="dmRefreshBtn" class="btn btn-primary" type="button" style="padding:7px 13px;font-size:12.5px;">تحديث الشاتات 🔄</button>
+          <button id="dmSettingsToggleBtn" class="btn btn-ghost" type="button" style="padding:7px 12px;font-size:12.5px;">إعدادات الشات ⚙️</button>
+        </div>
+      </div>
+
+      <div id="dmConfigPanel" class="dm-setup-banner hidden">
+        <div style="font-weight:800;font-size:14.5px;margin-bottom:4px;">ربط صندوق الشاتات (مرة واحدة لكل جهاز)</div>
+        <div style="font-size:12.5px;color:var(--muted);">أدخل رابط الـ Cloudflare Worker ورمز الدخول (ADMIN_PIN) — يتم حفظهما محلياً في متصفحك فقط.</div>
+        <div class="dm-config-grid">
+          <div>
+            <label style="display:block;font-size:12px;font-weight:700;margin-bottom:4px;">رابط Cloudflare Worker</label>
+            <input id="dmWorkerUrlInput" class="dm-search" type="url" dir="ltr" placeholder="https://nizamy-dm-inbox.yourname.workers.dev" />
+          </div>
+          <div>
+            <label style="display:block;font-size:12px;font-weight:700;margin-bottom:4px;">رمز الدخول الخاص (ADMIN_PIN)</label>
+            <input id="dmPinInput" class="dm-search" type="password" dir="ltr" placeholder="••••••••" />
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button id="dmSaveConfigBtn" class="btn btn-primary" type="button" style="padding:9px 16px;">حفظ واتصال 🔌</button>
+          </div>
+        </div>
+        <div id="dmConfigFeedback" style="font-size:12px;margin-top:8px;color:var(--muted);"></div>
+      </div>
+
+      <div id="dmShell" class="dm-shell">
+        <div class="dm-sidebar">
+          <div class="dm-search-wrap">
+            <input id="dmSearchInput" class="dm-search" type="search" placeholder="ابحث بالاسم أو نص الرسالة..." />
+          </div>
+          <div id="dmErrorsBar" class="dm-note-warn hidden"></div>
+          <div id="dmConvList" class="dm-conv-list">
+            <div class="dm-empty-state">اضغط «إعدادات الشات ⚙️» لربط Worker وعرض رسائل إنستجرام وفيسبوك لايف.</div>
+          </div>
+        </div>
+
+        <div class="dm-chat">
+          <div class="dm-chat-header">
+            <div style="display:flex;align-items:center;gap:8px;min-width:0;">
+              <button id="dmBackBtn" class="btn btn-ghost dm-back-btn" type="button" style="padding:5px 10px;font-size:12px;">← الشاتات</button>
+              <div style="min-width:0;">
+                <div id="dmChatTitle" style="font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">اختر محادثة من القائمة</div>
+                <div id="dmChatSub" style="font-size:11.5px;color:var(--muted);">—</div>
+              </div>
+            </div>
+            <button id="dmReloadMsgsBtn" class="btn btn-ghost hidden" type="button" style="padding:6px 10px;font-size:12px;">تحديث الرسائل 🔄</button>
+          </div>
+
+          <div id="dmMessagesArea" class="dm-messages">
+            <div class="dm-empty-state">اختر أي محادثة على اليمين لعرض الرسائل والرد فوراً ✨</div>
+          </div>
+
+          <div id="dmQrBar" class="dm-qr-bar hidden"></div>
+
+          <div id="dmComposer" class="dm-composer hidden">
+            <textarea id="dmReplyInput" class="dm-input" rows="2" placeholder="اكتب ردك هنا... (أو اختار رد جاهز من فوق)"></textarea>
+            <button id="dmSendBtn" class="btn btn-primary" type="button" style="padding:10px 18px;font-weight:800;">إرسال ➤</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </div>
 
   <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true">
@@ -2453,6 +2800,8 @@
       document.getElementById("viewReels").classList.toggle("hidden", view !== "reels");
       document.getElementById("viewLog").classList.toggle("hidden", view !== "log");
       document.getElementById("viewAnalytics").classList.toggle("hidden", view !== "analytics");
+      document.getElementById("viewDms").classList.toggle("hidden", view !== "dms");
+      if (view === "dms" && !dmState.loadedOnce) loadDmConversations(false);
       document.getElementById("matrixFilters").classList.toggle("hidden", view !== "matrix");
     }
 
@@ -2633,6 +2982,348 @@
     syncFromGitHub(false);
     setInterval(updateCountdown, 1000);
     setInterval(() => syncFromGitHub(false), 120000);
+  
+
+    // ===== LIVE DM INBOX (CLOUDFLARE WORKER) =====
+    const DM_STORAGE_URL_KEY = "nizamy_dm_worker_url";
+    const DM_STORAGE_PIN_KEY = "nizamy_dm_worker_pin";
+    const dmState = {
+      conversations: [],
+      errors: {},
+      filter: "all",
+      search: "",
+      activeConv: null,
+      messages: [],
+      loadedOnce: false,
+      sending: false,
+    };
+
+    function getDmConfig() {
+      return {
+        url: (localStorage.getItem(DM_STORAGE_URL_KEY) || "").trim().replace(/\/+$/, ""),
+        pin: (localStorage.getItem(DM_STORAGE_PIN_KEY) || "").trim(),
+      };
+    }
+
+    function updateDmStatusPill(connected, label) {
+      const pill = document.getElementById("dmConnStatus");
+      if (!pill) return;
+      pill.classList.toggle("offline", !connected);
+      pill.textContent = label || (connected ? "متصل لايف 🟢" : "غير مربوط بعد ⚪");
+    }
+
+    async function dmApiFetch(path, options = {}) {
+      const cfg = getDmConfig();
+      if (!cfg.url || !cfg.pin) {
+        throw new Error("أدخل رابط الـ Worker ورمز الدخول من «إعدادات الشات ⚙️» أولاً.");
+      }
+      const headers = Object.assign(
+        { "X-Nizamy-Pin": cfg.pin },
+        options.body ? { "Content-Type": "application/json" } : {},
+        options.headers || {}
+      );
+      const res = await fetch(`${cfg.url}${path}`, {
+        method: options.method || "GET",
+        headers,
+        body: options.body ? JSON.stringify(options.body) : undefined,
+      });
+      const data = await res.json().catch(() => ({ ok: false, error: `HTTP ${res.status}` }));
+      if (!res.ok || data.ok === false) {
+        throw new Error(data.error || `خطأ في الاتصال (${res.status})`);
+      }
+      return data;
+    }
+
+    function formatDmTime(isoStr) {
+      if (!isoStr) return "";
+      try {
+        const d = new Date(isoStr);
+        if (isNaN(d.getTime())) return "";
+        const now = new Date();
+        const sameDay = d.toDateString() === now.toDateString();
+        return sameDay
+          ? d.toLocaleTimeString("ar-EG", { hour: "2-digit", minute: "2-digit" })
+          : d.toLocaleDateString("ar-EG", { day: "numeric", month: "short" });
+      } catch (_) {
+        return "";
+      }
+    }
+
+    function renderDmQrBar() {
+      const bar = document.getElementById("dmQrBar");
+      if (!bar || typeof QUICK_REPLIES === "undefined") return;
+      bar.innerHTML = QUICK_REPLIES.map((qr, idx) =>
+        `<button class="dm-qr-chip" type="button" data-dm-qr-idx="${idx}">${escapeHtml(qr.short)}</button>`
+      ).join("");
+      bar.querySelectorAll("[data-dm-qr-idx]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const qr = QUICK_REPLIES[Number(btn.dataset.dmQrIdx)];
+          const inp = document.getElementById("dmReplyInput");
+          if (qr && inp) {
+            inp.value = qr.text;
+            inp.focus();
+          }
+        });
+      });
+    }
+
+    function renderDmConversations() {
+      const listEl = document.getElementById("dmConvList");
+      const errBar = document.getElementById("dmErrorsBar");
+      if (!listEl) return;
+
+      const errNotes = [];
+      if (dmState.errors.instagram) errNotes.push(`إنستجرام: ${dmState.errors.instagram}`);
+      if (dmState.errors.messenger) {
+        errNotes.push(
+          dmState.errors.messenger.includes("pages_messaging")
+            ? "فيسبوك ماسنجر يحتاج إضافة صلاحية pages_messaging في توكن ميتا (إنستجرام شغال طبيعي)."
+            : `فيسبوك: ${dmState.errors.messenger}`
+        );
+      }
+      if (errBar) {
+        errBar.classList.toggle("hidden", !errNotes.length);
+        errBar.textContent = errNotes.join(" • ");
+      }
+
+      const q = dmState.search.trim().toLowerCase();
+      const items = dmState.conversations.filter((c) => {
+        if (dmState.filter !== "all" && c.platform !== dmState.filter) return false;
+        if (!q) return true;
+        return (
+          (c.name || "").toLowerCase().includes(q) ||
+          (c.username || "").toLowerCase().includes(q) ||
+          (c.last_message || "").toLowerCase().includes(q)
+        );
+      });
+
+      if (!items.length) {
+        listEl.innerHTML = `<div class="dm-empty-state">${dmState.loadedOnce ? "لا توجد محادثات مطابقة حالياً." : "اضغط «تحديث الشاتات 🔄» لتحميل المحادثات."}</div>`;
+        return;
+      }
+
+      listEl.innerHTML = items.map((c) => {
+        const isActive = dmState.activeConv && dmState.activeConv.id === c.id;
+        const platClass = c.platform === "messenger" ? "fb" : "ig";
+        const platLabel = c.platform === "messenger" ? "FB" : "IG";
+        const initial = (c.name || c.username || "؟").trim().charAt(0).toUpperCase();
+        const subName = c.username && c.username !== c.name ? ` (@${c.username})` : "";
+        return `
+          <div class="dm-conv-item ${isActive ? "active" : ""}" data-conv-id="${escapeHtml(c.id)}">
+            <div class="dm-avatar ${platClass}">${escapeHtml(initial)}</div>
+            <div class="dm-conv-meta">
+              <div class="dm-conv-top">
+                <div class="dm-conv-name">${escapeHtml(c.name || c.username)}${escapeHtml(subName)}</div>
+                <div class="dm-conv-time">${escapeHtml(formatDmTime(c.updated_time))}</div>
+              </div>
+              <div class="dm-conv-preview">
+                <span class="dm-plat-tag ${platClass}">${platLabel}</span>
+                ${c.last_from_me ? "أنت: " : ""}${escapeHtml(c.last_message || "")}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      listEl.querySelectorAll(".dm-conv-item").forEach((el) => {
+        el.addEventListener("click", () => {
+          const conv = dmState.conversations.find((c) => c.id === el.dataset.convId);
+          if (conv) openDmConversation(conv);
+        });
+      });
+    }
+
+    function renderDmMessages() {
+      const area = document.getElementById("dmMessagesArea");
+      if (!area) return;
+      if (!dmState.messages.length) {
+        area.innerHTML = `<div class="dm-empty-state">لا توجد رسائل معروضة في هذه المحادثة.</div>`;
+        return;
+      }
+      area.innerHTML = dmState.messages.map((m) => {
+        const cls = m.from_me ? "me" : "them";
+        const attHtml = (m.attachments || []).map((a) =>
+          `<div style="margin-top:6px;"><a href="${escapeHtml(a.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;font-size:12px;">📎 فتح المرفق</a></div>`
+        ).join("");
+        const storyHtml = m.story_url
+          ? `<div style="margin-top:4px;font-size:11.5px;opacity:.85;">📖 مرتبط بستوري</div>`
+          : "";
+        return `
+          <div class="dm-bubble ${cls}">
+            <div>${escapeHtml(m.text || (attHtml || storyHtml ? "" : "رسالة وسائط"))}</div>
+            ${attHtml}${storyHtml}
+            <div class="dm-bubble-time">${escapeHtml(formatDmTime(m.created_time))}</div>
+          </div>
+        `;
+      }).join("");
+      area.scrollTop = area.scrollHeight;
+    }
+
+    async function loadDmConversations(silent = false) {
+      const cfg = getDmConfig();
+      if (!cfg.url || !cfg.pin) {
+        document.getElementById("dmConfigPanel")?.classList.remove("hidden");
+        updateDmStatusPill(false, "محتاج ربط Worker ⚪");
+        return;
+      }
+      const listEl = document.getElementById("dmConvList");
+      if (!silent && listEl) {
+        listEl.innerHTML = `<div class="dm-empty-state">جاري سحب الشاتات لايف... ⏳</div>`;
+      }
+      try {
+        const data = await dmApiFetch("/conversations?platform=all&limit=30");
+        dmState.conversations = Array.isArray(data.conversations) ? data.conversations : [];
+        dmState.errors = data.errors || {};
+        dmState.loadedOnce = true;
+        updateDmStatusPill(true, `متصل لايف (${dmState.conversations.length}) 🟢`);
+        renderDmConversations();
+      } catch (err) {
+        updateDmStatusPill(false, "خطأ في الاتصال 🔴");
+        if (listEl) {
+          listEl.innerHTML = `<div class="dm-empty-state" style="color:#F87171;">${escapeHtml(err.message)}</div>`;
+        }
+        if (typeof showToast === "function") showToast(err.message);
+      }
+    }
+
+    async function openDmConversation(conv) {
+      dmState.activeConv = conv;
+      renderDmConversations();
+      document.getElementById("dmShell")?.classList.add("chat-open");
+      const titleEl = document.getElementById("dmChatTitle");
+      const subEl = document.getElementById("dmChatSub");
+      const area = document.getElementById("dmMessagesArea");
+      if (titleEl) titleEl.textContent = conv.name || conv.username || "محادثة";
+      if (subEl) {
+        const platLabel = conv.platform === "messenger" ? "فيسبوك ماسنجر 📘" : "إنستجرام DM 📸";
+        subEl.textContent = `${platLabel}${conv.username ? ` • @${conv.username}` : ""}`;
+      }
+      document.getElementById("dmReloadMsgsBtn")?.classList.remove("hidden");
+      document.getElementById("dmQrBar")?.classList.remove("hidden");
+      document.getElementById("dmComposer")?.classList.remove("hidden");
+      renderDmQrBar();
+
+      if (area) area.innerHTML = `<div class="dm-empty-state">جاري تحميل الرسائل... ⏳</div>`;
+      try {
+        const data = await dmApiFetch(`/messages?conversation_id=${encodeURIComponent(conv.id)}&limit=35`);
+        dmState.messages = Array.isArray(data.messages) ? data.messages : [];
+        renderDmMessages();
+      } catch (err) {
+        if (area) area.innerHTML = `<div class="dm-empty-state" style="color:#F87171;">${escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    async function sendDmReply() {
+      if (dmState.sending || !dmState.activeConv) return;
+      const inp = document.getElementById("dmReplyInput");
+      const btn = document.getElementById("dmSendBtn");
+      const text = (inp?.value || "").trim();
+      if (!text) return;
+      if (!dmState.activeConv.recipient_id) {
+        if (typeof showToast === "function") showToast("تعذّر تحديد معرّف المستلم لهذه المحادثة.");
+        return;
+      }
+
+      dmState.sending = true;
+      if (btn) { btn.disabled = true; btn.textContent = "جاري الإرسال..."; }
+      try {
+        await dmApiFetch("/send", {
+          method: "POST",
+          body: {
+            platform: dmState.activeConv.platform,
+            recipient_id: dmState.activeConv.recipient_id,
+            text,
+          },
+        });
+        dmState.messages.push({
+          id: "local_" + Date.now(),
+          text,
+          from_me: true,
+          created_time: new Date().toISOString(),
+          attachments: [],
+        });
+        dmState.activeConv.last_message = text;
+        dmState.activeConv.last_from_me = true;
+        dmState.activeConv.updated_time = new Date().toISOString();
+        if (inp) inp.value = "";
+        renderDmMessages();
+        renderDmConversations();
+        if (typeof showToast === "function") showToast("تم إرسال الرسالة بنجاح 💚");
+      } catch (err) {
+        if (typeof showToast === "function") showToast(`تعذّر الإرسال: ${err.message}`);
+      } finally {
+        dmState.sending = false;
+        if (btn) { btn.disabled = false; btn.textContent = "إرسال ➤"; }
+      }
+    }
+
+    function initDmInbox() {
+      const cfg = getDmConfig();
+      const urlInp = document.getElementById("dmWorkerUrlInput");
+      const pinInp = document.getElementById("dmPinInput");
+      if (urlInp && cfg.url) urlInp.value = cfg.url;
+      if (pinInp && cfg.pin) pinInp.value = cfg.pin;
+      if (cfg.url && cfg.pin) {
+        updateDmStatusPill(true, "جاهز للاتصال 🟢");
+      }
+
+      document.getElementById("dmSettingsToggleBtn")?.addEventListener("click", () => {
+        document.getElementById("dmConfigPanel")?.classList.toggle("hidden");
+      });
+
+      document.getElementById("dmSaveConfigBtn")?.addEventListener("click", async () => {
+        const u = (urlInp?.value || "").trim().replace(/\/+$/, "");
+        const p = (pinInp?.value || "").trim();
+        const fb = document.getElementById("dmConfigFeedback");
+        if (!u || !p) {
+          if (fb) { fb.style.color = "#F87171"; fb.textContent = "أدخل رابط الـ Worker ورمز الدخول أولاً."; }
+          return;
+        }
+        localStorage.setItem(DM_STORAGE_URL_KEY, u);
+        localStorage.setItem(DM_STORAGE_PIN_KEY, p);
+        if (fb) { fb.style.color = "var(--muted)"; fb.textContent = "جاري اختبار الاتصال... ⏳"; }
+        try {
+          const h = await dmApiFetch("/health");
+          if (fb) {
+            fb.style.color = "#10B981";
+            fb.textContent = `تم الاتصال بنجاح! إنستجرام: ${h.instagram_dm === "ready" ? "شغال ✅" : h.instagram_dm} | فيسبوك: ${h.messenger_dm === "ready" ? "شغال ✅" : "يحتاج pages_messaging"}`;
+          }
+          document.getElementById("dmConfigPanel")?.classList.add("hidden");
+          await loadDmConversations(false);
+        } catch (err) {
+          if (fb) { fb.style.color = "#F87171"; fb.textContent = `فشل الاتصال: ${err.message}`; }
+          updateDmStatusPill(false, "فشل الاتصال 🔴");
+        }
+      });
+
+      document.getElementById("dmRefreshBtn")?.addEventListener("click", () => loadDmConversations(false));
+      document.getElementById("dmReloadMsgsBtn")?.addEventListener("click", () => {
+        if (dmState.activeConv) openDmConversation(dmState.activeConv);
+      });
+      document.getElementById("dmBackBtn")?.addEventListener("click", () => {
+        document.getElementById("dmShell")?.classList.remove("chat-open");
+      });
+      document.getElementById("dmSearchInput")?.addEventListener("input", (e) => {
+        dmState.search = e.target.value || "";
+        renderDmConversations();
+      });
+      document.querySelectorAll(".dm-plat-filter").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          dmState.filter = btn.dataset.dmPlat || "all";
+          document.querySelectorAll(".dm-plat-filter").forEach((b) => b.classList.toggle("active", b === btn));
+          renderDmConversations();
+        });
+      });
+      document.getElementById("dmSendBtn")?.addEventListener("click", sendDmReply);
+      document.getElementById("dmReplyInput")?.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) {
+          e.preventDefault();
+          sendDmReply();
+        }
+      });
+    }
+    initDmInbox();
+
   </script>
 </body>
 </html>
