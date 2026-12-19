@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-19T15:39:20.659450+00:00",
+  "updated_at": "2026-12-19T18:45:29.097402+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 3520,
-    "reach": 2753,
-    "likes": 163,
+    "views": 3533,
+    "reach": 2765,
+    "likes": 166,
     "comments": 19,
     "shares": 32,
-    "saved": 44,
-    "ig_views": 3514,
-    "fb_views": 6,
+    "saved": 45,
+    "ig_views": 3526,
+    "fb_views": 7,
     "tt_views": 0,
-    "tracked_items": 19
+    "tracked_items": 21
   },
   "format_summary": {
     "carousel": {
-      "count": 5,
-      "views": 157,
-      "likes": 21,
+      "count": 6,
+      "views": 158,
+      "likes": 22,
       "comments": 0,
       "saved": 5,
       "shares": 0,
-      "avg_views": 31,
+      "avg_views": 26,
       "avg_comments": 0.0,
-      "avg_saved": 1.0
+      "avg_saved": 0.8
     },
     "story": {
       "count": 3,
@@ -39,25 +39,25 @@
     },
     "post": {
       "count": 6,
-      "views": 126,
+      "views": 133,
       "likes": 20,
       "comments": 0,
       "saved": 7,
       "shares": 1,
-      "avg_views": 21,
+      "avg_views": 22,
       "avg_comments": 0.0,
       "avg_saved": 1.2
     },
     "reel": {
-      "count": 5,
-      "views": 3237,
-      "likes": 122,
+      "count": 6,
+      "views": 3242,
+      "likes": 124,
       "comments": 19,
-      "saved": 32,
+      "saved": 33,
       "shares": 31,
-      "avg_views": 647,
-      "avg_comments": 3.8,
-      "avg_saved": 6.4
+      "avg_views": 540,
+      "avg_comments": 3.2,
+      "avg_saved": 5.5
     }
   },
   "top_ids": [
@@ -68,8 +68,8 @@
     "reel_v52_finance",
     "b1_qa_carousel",
     "v52_dawrati_guide_carousel",
-    "b3_one_percent",
     "b4_deep_work",
+    "b3_one_percent",
     "b4_atomic_motion_carousel",
     "b3_phone_tool",
     "b1_split",
@@ -497,8 +497,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18104246090672154",
-        "views": 1247,
-        "reach": 1010,
+        "views": 1248,
+        "reach": 1011,
         "likes": 20,
         "comments_count": 6,
         "shares": 3,
@@ -569,13 +569,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 1250,
-        "reach": 1013,
+        "views": 1251,
+        "reach": 1014,
         "likes": 21,
         "comments": 6,
         "shares": 3,
         "saved": 16,
-        "score": 2108
+        "score": 2109
       },
       "comments": [
         {
@@ -745,8 +745,8 @@
       "type": "reel",
       "ig": {
         "media_id": "17906903595610197",
-        "views": 1471,
-        "reach": 1254,
+        "views": 1472,
+        "reach": 1256,
         "likes": 80,
         "comments_count": 11,
         "shares": 26,
@@ -855,13 +855,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 1471,
-        "reach": 1254,
+        "views": 1472,
+        "reach": 1256,
         "likes": 80,
         "comments": 11,
         "shares": 26,
         "saved": 9,
-        "score": 3176
+        "score": 3177
       },
       "comments": [
         {
@@ -1045,9 +1045,9 @@
       },
       "fb": {
         "post_id": "1704014161366120",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
+        "views": 1,
+        "reach": 1,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -1056,13 +1056,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 139,
-        "reach": 103,
-        "likes": 5,
+        "views": 140,
+        "reach": 104,
+        "likes": 6,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 239
+        "score": 248
       },
       "comments": []
     },
@@ -1071,8 +1071,8 @@
       "type": "post",
       "ig": {
         "media_id": "18461621641122717",
-        "views": 31,
-        "reach": 11,
+        "views": 38,
+        "reach": 18,
         "likes": 4,
         "comments_count": 0,
         "shares": 1,
@@ -1094,13 +1094,89 @@
       },
       "tt": null,
       "totals": {
-        "views": 31,
-        "reach": 11,
+        "views": 38,
+        "reach": 18,
         "likes": 4,
         "comments": 0,
         "shares": 1,
         "saved": 1,
-        "score": 113
+        "score": 120
+      },
+      "comments": []
+    },
+    "v52_finance_guide_carousel": {
+      "id": "v52_finance_guide_carousel",
+      "type": "carousel",
+      "ig": {
+        "media_id": "18022282601966587",
+        "views": 1,
+        "reach": 1,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/DhI0vulDXnC/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122113650081567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 1,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122113650081567228"
+      },
+      "tt": null,
+      "totals": {
+        "views": 1,
+        "reach": 1,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 9
+      },
+      "comments": []
+    },
+    "reel_02_next_saturday": {
+      "id": "reel_02_next_saturday",
+      "type": "reel",
+      "ig": {
+        "media_id": "17996014265864354",
+        "views": 2,
+        "reach": 0,
+        "likes": 1,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 1,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/reel/DhI-dTKTiBl/"
+      },
+      "fb": {
+        "post_id": "4744594082444398",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "/reel/4744594082444398/"
+      },
+      "tt": null,
+      "totals": {
+        "views": 2,
+        "reach": 0,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "score": 40
       },
       "comments": []
     }
