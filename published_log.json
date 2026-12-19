@@ -567,5 +567,37 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7720930831061174273",
     "published_at": "2026-12-19T10:43:41.710546+02:00"
+  },
+  {
+    "id": "b4_deep_work",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18461621641122717",
+    "creation_id": "17932452324260060",
+    "permalink": "https://www.instagram.com/p/DhIV7g9jj-V/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_deep_work.jpg"
+    ],
+    "published_at": "2026-12-19T14:36:23.408837+02:00"
+  },
+  {
+    "id": "b4_deep_work",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122113593291567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_deep_work.jpg"
+    ],
+    "published_at": "2026-12-19T14:36:28.201592+02:00"
+  },
+  {
+    "id": "b4_deep_work",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720992651293755412",
+    "published_at": "2026-12-19T14:36:30.515729+02:00"
   }
 ]
