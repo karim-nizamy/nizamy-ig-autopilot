@@ -1,20 +1,1061 @@
 {
-  "updated_at": null,
-  "tiktok_status": "pending_first_sync",
+  "updated_at": "2026-12-19T07:10:11.407136+00:00",
+  "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
-    "comments": 0,
+    "views": 6,
+    "reach": 6,
+    "likes": 156,
+    "comments": 19,
     "shares": 0,
     "saved": 0,
     "ig_views": 0,
-    "fb_views": 0,
+    "fb_views": 6,
     "tt_views": 0,
-    "tracked_items": 0
+    "tracked_items": 18
   },
-  "format_summary": {},
-  "top_ids": [],
-  "items": {}
+  "format_summary": {
+    "carousel": {
+      "count": 5,
+      "views": 0,
+      "likes": 19,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "avg_views": 0,
+      "avg_comments": 0.0,
+      "avg_saved": 0.0
+    },
+    "story": {
+      "count": 3,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "avg_views": 0,
+      "avg_comments": 0.0,
+      "avg_saved": 0.0
+    },
+    "post": {
+      "count": 5,
+      "views": 0,
+      "likes": 16,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "avg_views": 0,
+      "avg_comments": 0.0,
+      "avg_saved": 0.0
+    },
+    "reel": {
+      "count": 5,
+      "views": 6,
+      "likes": 121,
+      "comments": 19,
+      "saved": 0,
+      "shares": 0,
+      "avg_views": 1,
+      "avg_comments": 3.8,
+      "avg_saved": 0.0
+    }
+  },
+  "top_ids": [
+    "reel_04_friday_kahf",
+    "reel_03_focus_garden",
+    "reel_05_streak_shield",
+    "reel_v52_dawrati",
+    "b1_qa_carousel",
+    "b3_3mistakes_carousel",
+    "b3_one_percent",
+    "b1_curve",
+    "v52_dawrati_guide_carousel",
+    "reel_v52_finance",
+    "b1_split",
+    "b3_phone_tool",
+    "b4_atomic_motion_carousel",
+    "b1_typo",
+    "v52_launch_carousel"
+  ],
+  "items": {
+    "b1_qa_carousel": {
+      "id": "b1_qa_carousel",
+      "type": "carousel",
+      "ig": {
+        "media_id": "18236531911329312",
+        "views": 0,
+        "reach": 0,
+        "likes": 6,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/Dg5lPvlj-ky/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122111573997567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 48
+      },
+      "comments": []
+    },
+    "b2_story_night": {
+      "id": "b2_story_night",
+      "type": "story",
+      "ig": {
+        "media_id": "17884403109553960",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": "Unsupported get request. Object with ID '17884403109553960' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      "fb": {
+        "post_id": "1143974905113239",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "Unsupported get request. Object with ID '1143974905113239' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 0
+      },
+      "comments": []
+    },
+    "b3_3mistakes_carousel": {
+      "id": "b3_3mistakes_carousel",
+      "type": "carousel",
+      "ig": {
+        "media_id": "18021596249747432",
+        "views": 0,
+        "reach": 0,
+        "likes": 4,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/Dg7d7SiD6Fe/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122111644773567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 32
+      },
+      "comments": []
+    },
+    "b1_typo": {
+      "id": "b1_typo",
+      "type": "post",
+      "ig": {
+        "media_id": "18503794783119315",
+        "views": 0,
+        "reach": 0,
+        "likes": 2,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/Dg75EK0l3Q5/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122111730561567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 16
+      },
+      "comments": []
+    },
+    "b3_story_midday": {
+      "id": "b3_story_midday",
+      "type": "story",
+      "ig": {
+        "media_id": "18017810441988888",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": "Unsupported get request. Object with ID '18017810441988888' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      "fb": {
+        "post_id": "1149958974505197",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#100) Tried accessing nonexisting field (likes)"
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 0
+      },
+      "comments": []
+    },
+    "b3_one_percent": {
+      "id": "b3_one_percent",
+      "type": "post",
+      "ig": {
+        "media_id": "17946707418398860",
+        "views": 0,
+        "reach": 0,
+        "likes": 4,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/Dg-BfNGiU65/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122112058077567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 32
+      },
+      "comments": []
+    },
+    "b1_split": {
+      "id": "b1_split",
+      "type": "post",
+      "ig": {
+        "media_id": "17991208388888714",
+        "views": 0,
+        "reach": 0,
+        "likes": 3,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/Dg-aY8WF0vx/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122112118101567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 24
+      },
+      "comments": []
+    },
+    "reel_05_streak_shield": {
+      "id": "reel_05_streak_shield",
+      "type": "reel",
+      "ig": {
+        "media_id": "17928882339446349",
+        "views": 0,
+        "reach": 0,
+        "likes": 8,
+        "comments_count": 2,
+        "shares": 0,
+        "saved": 0,
+        "comments": [
+          {
+            "id": "18127151267515299",
+            "platform": "ig",
+            "author": "مستخدم",
+            "text": "درع",
+            "timestamp": "2026-12-18T09:06:56+0000",
+            "likes": 0,
+            "replies": []
+          },
+          {
+            "id": "17913360165327866",
+            "platform": "ig",
+            "author": "مستخدم",
+            "text": "ماشاء الله تبارك الله بالتوفيق",
+            "timestamp": "2026-12-18T09:05:30+0000",
+            "likes": 0,
+            "replies": []
+          }
+        ],
+        "error": null,
+        "permalink": "https://www.instagram.com/reel/Dg-wkzlu1Gz/"
+      },
+      "fb": {
+        "post_id": "1743535290461323",
+        "views": 2,
+        "reach": 2,
+        "likes": 1,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "/reel/1743535290461323/"
+      },
+      "tt": null,
+      "totals": {
+        "views": 2,
+        "reach": 2,
+        "likes": 9,
+        "comments": 2,
+        "shares": 0,
+        "saved": 0,
+        "score": 124
+      },
+      "comments": [
+        {
+          "id": "18127151267515299",
+          "platform": "ig",
+          "author": "مستخدم",
+          "text": "درع",
+          "timestamp": "2026-12-18T09:06:56+0000",
+          "likes": 0,
+          "replies": []
+        },
+        {
+          "id": "17913360165327866",
+          "platform": "ig",
+          "author": "مستخدم",
+          "text": "ماشاء الله تبارك الله بالتوفيق",
+          "timestamp": "2026-12-18T09:05:30+0000",
+          "likes": 0,
+          "replies": []
+        }
+      ]
+    },
+    "b3_phone_tool": {
+      "id": "b3_phone_tool",
+      "type": "post",
+      "ig": {
+        "media_id": "17876395083675252",
+        "views": 0,
+        "reach": 0,
+        "likes": 3,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/DhAnWgCDxIU/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122112558777567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 24
+      },
+      "comments": []
+    },
+    "b1_curve": {
+      "id": "b1_curve",
+      "type": "post",
+      "ig": {
+        "media_id": "18121434677041073",
+        "views": 0,
+        "reach": 0,
+        "likes": 4,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/DhBAtm_jk0g/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122112647841567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 32
+      },
+      "comments": []
+    },
+    "reel_03_focus_garden": {
+      "id": "reel_03_focus_garden",
+      "type": "reel",
+      "ig": {
+        "media_id": "18104246090672154",
+        "views": 0,
+        "reach": 0,
+        "likes": 20,
+        "comments_count": 6,
+        "shares": 0,
+        "saved": 0,
+        "comments": [
+          {
+            "id": "18084449696448946",
+            "platform": "ig",
+            "author": "مستخدم",
+            "text": "😍جميل",
+            "timestamp": "2026-12-17T10:52:14+0000",
+            "likes": 0,
+            "replies": [
+              {
+                "id": "18123846416471477",
+                "author": "nizamy.app",
+                "text": "بعتلك الرابط في الخاص 🌿",
+                "timestamp": "2026-12-17T10:52:22+0000"
+              }
+            ]
+          },
+          {
+            "id": "18475767223184247",
+            "platform": "ig",
+            "author": "مستخدم",
+            "text": "تركيز",
+            "timestamp": "2026-12-17T06:06:21+0000",
+            "likes": 0,
+            "replies": [
+              {
+                "id": "18120305651176706",
+                "author": "nizamy.app",
+                "text": "بعتلك الرابط في الخاص 🌿",
+                "timestamp": "2026-12-17T06:06:30+0000"
+              }
+            ]
+          },
+          {
+            "id": "18140162263672760",
+            "platform": "ig",
+            "author": "مستخدم",
+            "text": "❤️❤️❤️😍🔥",
+            "timestamp": "2026-12-16T20:10:56+0000",
+            "likes": 0,
+            "replies": [
+              {
+                "id": "18100282382657115",
+                "author": "nizamy.app",
+                "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
+                "timestamp": "2026-12-16T20:11:00+0000"
+              }
+            ]
+          }
+        ],
+        "error": null,
+        "permalink": "https://www.instagram.com/reel/DhBVBqaB8Qs/"
+      },
+      "fb": {
+        "post_id": "1459673356332686",
+        "views": 3,
+        "reach": 3,
+        "likes": 1,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "/reel/1459673356332686/"
+      },
+      "tt": null,
+      "totals": {
+        "views": 3,
+        "reach": 3,
+        "likes": 21,
+        "comments": 6,
+        "shares": 0,
+        "saved": 0,
+        "score": 321
+      },
+      "comments": [
+        {
+          "id": "18084449696448946",
+          "platform": "ig",
+          "author": "مستخدم",
+          "text": "😍جميل",
+          "timestamp": "2026-12-17T10:52:14+0000",
+          "likes": 0,
+          "replies": [
+            {
+              "id": "18123846416471477",
+              "author": "nizamy.app",
+              "text": "بعتلك الرابط في الخاص 🌿",
+              "timestamp": "2026-12-17T10:52:22+0000"
+            }
+          ]
+        },
+        {
+          "id": "18475767223184247",
+          "platform": "ig",
+          "author": "مستخدم",
+          "text": "تركيز",
+          "timestamp": "2026-12-17T06:06:21+0000",
+          "likes": 0,
+          "replies": [
+            {
+              "id": "18120305651176706",
+              "author": "nizamy.app",
+              "text": "بعتلك الرابط في الخاص 🌿",
+              "timestamp": "2026-12-17T06:06:30+0000"
+            }
+          ]
+        },
+        {
+          "id": "18140162263672760",
+          "platform": "ig",
+          "author": "مستخدم",
+          "text": "❤️❤️❤️😍🔥",
+          "timestamp": "2026-12-16T20:10:56+0000",
+          "likes": 0,
+          "replies": [
+            {
+              "id": "18100282382657115",
+              "author": "nizamy.app",
+              "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
+              "timestamp": "2026-12-16T20:11:00+0000"
+            }
+          ]
+        }
+      ]
+    },
+    "b1_story": {
+      "id": "b1_story",
+      "type": "story",
+      "ig": {
+        "media_id": "18655654045054256",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": "Unsupported get request. Object with ID '18655654045054256' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      "fb": {
+        "post_id": "1169974658727856",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#100) Tried accessing nonexisting field (likes)"
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 0
+      },
+      "comments": []
+    },
+    "v52_launch_carousel": {
+      "id": "v52_launch_carousel",
+      "type": "carousel",
+      "ig": {
+        "media_id": "18144137212724614",
+        "views": 0,
+        "reach": 0,
+        "likes": 2,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/DhDNAS-DJ6D/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122112951975567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 16
+      },
+      "comments": []
+    },
+    "reel_v52_dawrati": {
+      "id": "reel_v52_dawrati",
+      "type": "reel",
+      "ig": {
+        "media_id": "17983997442156587",
+        "views": 0,
+        "reach": 0,
+        "likes": 7,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/reel/DhDg7OMvGVC/"
+      },
+      "fb": {
+        "post_id": "2131395047550967",
+        "views": 1,
+        "reach": 1,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "/reel/2131395047550967/"
+      },
+      "tt": null,
+      "totals": {
+        "views": 1,
+        "reach": 1,
+        "likes": 7,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 57
+      },
+      "comments": []
+    },
+    "reel_04_friday_kahf": {
+      "id": "reel_04_friday_kahf",
+      "type": "reel",
+      "ig": {
+        "media_id": "17906903595610197",
+        "views": 0,
+        "reach": 0,
+        "likes": 80,
+        "comments_count": 11,
+        "shares": 0,
+        "saved": 0,
+        "comments": [
+          {
+            "id": "18104243528435513",
+            "platform": "ig",
+            "author": "مستخدم",
+            "text": "نظامي😍❤",
+            "timestamp": "2026-12-18T10:19:58+0000",
+            "likes": 1,
+            "replies": [
+              {
+                "id": "18114289136337291",
+                "author": "nizamy.app",
+                "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
+                "timestamp": "2026-12-18T10:20:05+0000"
+              }
+            ]
+          },
+          {
+            "id": "17870764578680393",
+            "platform": "ig",
+            "author": "مستخدم",
+            "text": "نظامي",
+            "timestamp": "2026-12-18T10:03:24+0000",
+            "likes": 1,
+            "replies": [
+              {
+                "id": "18396616867225175",
+                "author": "nizamy.app",
+                "text": "بعتلك الرابط في الخاص 🌿",
+                "timestamp": "2026-12-18T10:03:33+0000"
+              }
+            ]
+          },
+          {
+            "id": "18129317494933966",
+            "platform": "ig",
+            "author": "مستخدم",
+            "text": "نظامي",
+            "timestamp": "2026-12-18T09:45:08+0000",
+            "likes": 1,
+            "replies": [
+              {
+                "id": "18151742785571229",
+                "author": "nizamy.app",
+                "text": "شوف الرسايل عندك، بعتلك التحميل 🤍",
+                "timestamp": "2026-12-18T09:45:16+0000"
+              }
+            ]
+          },
+          {
+            "id": "18661120792048658",
+            "platform": "ig",
+            "author": "مستخدم",
+            "text": "نظامي",
+            "timestamp": "2026-12-18T09:39:04+0000",
+            "likes": 1,
+            "replies": [
+              {
+                "id": "17983339044138350",
+                "author": "nizamy.app",
+                "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
+                "timestamp": "2026-12-18T09:39:20+0000"
+              }
+            ]
+          },
+          {
+            "id": "18068990729523316",
+            "platform": "ig",
+            "author": "مستخدم",
+            "text": "نظامي",
+            "timestamp": "2026-12-18T09:14:33+0000",
+            "likes": 2,
+            "replies": [
+              {
+                "id": "17924680926463884",
+                "author": "nizamy.app",
+                "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
+                "timestamp": "2026-12-18T09:14:43+0000"
+              },
+              {
+                "id": "18362882347171805",
+                "author": "nizamy.app",
+                "text": "اتاكدي انك عاملة فولو و فاتحة الرسايل عشان نعرف نبعتلك اللينك😊💚",
+                "timestamp": "2026-12-18T09:33:30+0000"
+              }
+            ]
+          }
+        ],
+        "error": null,
+        "permalink": "https://www.instagram.com/reel/DhFWnbVTzr8/"
+      },
+      "fb": {
+        "post_id": "1367792615399222",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "/reel/1367792615399222/"
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 80,
+        "comments": 11,
+        "shares": 0,
+        "saved": 0,
+        "score": 915
+      },
+      "comments": [
+        {
+          "id": "18104243528435513",
+          "platform": "ig",
+          "author": "مستخدم",
+          "text": "نظامي😍❤",
+          "timestamp": "2026-12-18T10:19:58+0000",
+          "likes": 1,
+          "replies": [
+            {
+              "id": "18114289136337291",
+              "author": "nizamy.app",
+              "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
+              "timestamp": "2026-12-18T10:20:05+0000"
+            }
+          ]
+        },
+        {
+          "id": "17870764578680393",
+          "platform": "ig",
+          "author": "مستخدم",
+          "text": "نظامي",
+          "timestamp": "2026-12-18T10:03:24+0000",
+          "likes": 1,
+          "replies": [
+            {
+              "id": "18396616867225175",
+              "author": "nizamy.app",
+              "text": "بعتلك الرابط في الخاص 🌿",
+              "timestamp": "2026-12-18T10:03:33+0000"
+            }
+          ]
+        },
+        {
+          "id": "18129317494933966",
+          "platform": "ig",
+          "author": "مستخدم",
+          "text": "نظامي",
+          "timestamp": "2026-12-18T09:45:08+0000",
+          "likes": 1,
+          "replies": [
+            {
+              "id": "18151742785571229",
+              "author": "nizamy.app",
+              "text": "شوف الرسايل عندك، بعتلك التحميل 🤍",
+              "timestamp": "2026-12-18T09:45:16+0000"
+            }
+          ]
+        },
+        {
+          "id": "18661120792048658",
+          "platform": "ig",
+          "author": "مستخدم",
+          "text": "نظامي",
+          "timestamp": "2026-12-18T09:39:04+0000",
+          "likes": 1,
+          "replies": [
+            {
+              "id": "17983339044138350",
+              "author": "nizamy.app",
+              "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
+              "timestamp": "2026-12-18T09:39:20+0000"
+            }
+          ]
+        },
+        {
+          "id": "18068990729523316",
+          "platform": "ig",
+          "author": "مستخدم",
+          "text": "نظامي",
+          "timestamp": "2026-12-18T09:14:33+0000",
+          "likes": 2,
+          "replies": [
+            {
+              "id": "17924680926463884",
+              "author": "nizamy.app",
+              "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
+              "timestamp": "2026-12-18T09:14:43+0000"
+            },
+            {
+              "id": "18362882347171805",
+              "author": "nizamy.app",
+              "text": "اتاكدي انك عاملة فولو و فاتحة الرسايل عشان نعرف نبعتلك اللينك😊💚",
+              "timestamp": "2026-12-18T09:33:30+0000"
+            }
+          ]
+        }
+      ]
+    },
+    "b4_atomic_motion_carousel": {
+      "id": "b4_atomic_motion_carousel",
+      "type": "carousel",
+      "ig": {
+        "media_id": "17990352660131203",
+        "views": 0,
+        "reach": 0,
+        "likes": 3,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/DhFyELECU7H/"
+      },
+      "fb": {
+        "post_id": "2340916199785729",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "/reel/2340916199785729/"
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 24
+      },
+      "comments": []
+    },
+    "v52_dawrati_guide_carousel": {
+      "id": "v52_dawrati_guide_carousel",
+      "type": "carousel",
+      "ig": {
+        "media_id": "18067885817801495",
+        "views": 0,
+        "reach": 0,
+        "likes": 4,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/DhGMBZZICFR/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122113327107567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 32
+      },
+      "comments": []
+    },
+    "reel_v52_finance": {
+      "id": "reel_v52_finance",
+      "type": "reel",
+      "ig": {
+        "media_id": "18137427745707278",
+        "views": 0,
+        "reach": 0,
+        "likes": 4,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/reel/DhGfUyah3y3/"
+      },
+      "fb": {
+        "post_id": "1704014161366120",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "/reel/1704014161366120/"
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 32
+      },
+      "comments": []
+    }
+  }
 }
