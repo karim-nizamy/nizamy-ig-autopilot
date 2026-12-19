@@ -1,0 +1,20 @@
+{
+  "updated_at": null,
+  "tiktok_status": "pending_first_sync",
+  "tiktok_unmatched_videos": 0,
+  "totals": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_views": 0,
+    "fb_views": 0,
+    "tt_views": 0,
+    "tracked_items": 0
+  },
+  "format_summary": {},
+  "top_ids": [],
+  "items": {}
+}

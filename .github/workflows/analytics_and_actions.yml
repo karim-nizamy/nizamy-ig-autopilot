@@ -1,0 +1,91 @@
+name: Nizamy Analytics & Actions
+
+on:
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Action to execute (sync_analytics or reply_comment)"
+        required: true
+        default: "sync_analytics"
+        type: choice
+        options:
+          - sync_analytics
+          - reply_comment
+      platform:
+        description: "Platform for reply_comment (ig or fb)"
+        required: false
+        default: "ig"
+        type: string
+      comment_id:
+        description: "Target comment ID (for reply_comment)"
+        required: false
+        default: ""
+        type: string
+      reply_message:
+        description: "Reply text (for reply_comment)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nizamy-analytics-actions
+  cancel-in-progress: false
+
+jobs:
+  analytics_or_action:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Syntax check sync_analytics.py
+        run: python -m py_compile sync_analytics.py
+
+      - name: Run Analytics Sync or Dashboard Action
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID || '1491203177416349' }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
+          INPUT_ACTION: ${{ github.event.inputs.action || 'sync_analytics' }}
+          INPUT_PLATFORM: ${{ github.event.inputs.platform || '' }}
+          INPUT_COMMENT_ID: ${{ github.event.inputs.comment_id || '' }}
+          INPUT_REPLY_MESSAGE: ${{ github.event.inputs.reply_message || '' }}
+        run: |
+          if [ "$INPUT_ACTION" = "reply_comment" ]; then
+            python sync_analytics.py --reply --platform "$INPUT_PLATFORM" --comment-id "$INPUT_COMMENT_ID" --message "$INPUT_REPLY_MESSAGE"
+          else
+            python sync_analytics.py --sync
+          fi
+
+      - name: Commit updated analytics.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add analytics.json
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "chore(analytics): refresh 3-platform metrics & comments [skip ci]"
+            git push
+          else
+            echo "No analytics changes to commit."
+          fi

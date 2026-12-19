@@ -1191,6 +1191,45 @@
       .next-right { align-items: stretch; }
       .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
+  
+    /* === Analytics, Leaderboard & Live Comments Upgrade === */
+    .an-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .an-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; padding: 12px 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--border); }
+    .an-format-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .an-format-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
+    .an-format-card h4 { margin: 0 0 8px; font-size: 14px; color: var(--text); display: flex; justify-content: space-between; align-items: center; }
+    .an-format-stats { display: flex; gap: 12px; flex-wrap: wrap; font-size: 12.5px; color: var(--text-2); }
+    .an-format-stats strong { color: var(--emerald, #10B981); font-weight: 800; }
+    .lb-list { display: flex; flex-direction: column; gap: 10px; }
+    .lb-row { display: grid; grid-template-columns: 38px 54px 1fr auto; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--border); cursor: pointer; transition: transform .15s ease, border-color .15s ease; }
+    .lb-row:hover { transform: translateY(-1px); border-color: rgba(16,185,129,.55); }
+    .lb-rank { width: 34px; height: 34px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 14px; background: rgba(148,163,184,.14); color: var(--text); }
+    .lb-rank.r1 { background: linear-gradient(135deg,#F59E0B,#FBBF24); color: #1C1002; }
+    .lb-rank.r2 { background: linear-gradient(135deg,#94A3B8,#CBD5E1); color: #0F172A; }
+    .lb-rank.r3 { background: linear-gradient(135deg,#B45309,#D97706); color: #FFF; }
+    .lb-thumb { width: 54px; height: 54px; border-radius: 10px; object-fit: cover; background: rgba(15,23,42,.35); }
+    .lb-metrics { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+    .lb-pill { font-size: 12px; font-weight: 700; padding: 5px 9px; border-radius: 9px; background: rgba(148,163,184,.12); color: var(--text); white-space: nowrap; }
+    .lb-pill.em { background: rgba(16,185,129,.15); color: #10B981; }
+    .lb-pill.am { background: rgba(245,158,11,.15); color: #F59E0B; }
+    .modal-analytics-box { margin: 14px 0; padding: 12px 14px; border-radius: 14px; background: rgba(15,23,42,.35); border: 1px solid var(--border); }
+    [data-theme="light"] .modal-analytics-box { background: rgba(241,245,249,.85); }
+    .plat-stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+    @media (max-width: 640px) { .plat-stat-grid { grid-template-columns: 1fr; } .lb-row { grid-template-columns: 32px 46px 1fr; } .lb-metrics { grid-column: 1 / -1; justify-content: flex-start; } }
+    .plat-stat-card { padding: 10px; border-radius: 10px; background: var(--card); border: 1px solid var(--border); font-size: 12px; }
+    .plat-stat-card .ps-head { font-weight: 800; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; }
+    .plat-stat-card .ps-nums { display: flex; flex-wrap: wrap; gap: 8px; color: var(--text-2); }
+    .plat-stat-card .ps-nums b { color: var(--text); }
+    .comments-box { margin: 12px 0; padding: 12px 14px; border-radius: 14px; background: rgba(15,23,42,.28); border: 1px solid var(--border); max-height: 300px; overflow-y: auto; }
+    [data-theme="light"] .comments-box { background: rgba(248,250,252,.9); }
+    .comment-item { padding: 9px 10px; border-radius: 10px; background: var(--card); border: 1px solid var(--border); margin-bottom: 8px; font-size: 13px; }
+    .comment-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; font-size: 12px; color: var(--muted); }
+    .comment-author { font-weight: 800; color: var(--text); }
+    .comment-reply-row { display: flex; gap: 6px; margin-top: 8px; }
+    .comment-reply-input { flex: 1; padding: 7px 10px; border-radius: 9px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-family: inherit; font-size: 12.5px; }
+    .comment-sub-reply { margin-top: 6px; margin-right: 12px; padding: 6px 9px; border-right: 2px solid #10B981; background: rgba(16,185,129,.08); border-radius: 6px; font-size: 12px; }
+    .pat-banner { font-size: 12px; color: var(--text-2); padding: 8px 10px; border-radius: 10px; background: rgba(16,185,129,.08); border: 1px dashed rgba(16,185,129,.4); margin-top: 8px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+
   </style>
 </head>
 <body>
@@ -1209,6 +1248,7 @@
       </div>
       <div class="top-actions">
         <button id="refreshBtn" class="btn btn-primary" type="button">تحديث الآن</button>
+        <button id="patConfigBtn" class="btn" type="button" title="تفعيل الرد على الكومنتات والتحديث الفوري من اللوحة">مفتاح التحكم 🔑</button>
         <button id="themeBtn" class="btn" type="button">المظهر الفاتح</button>
         <a class="btn" href="https://github.com/karim-nizamy/nizamy-ig-autopilot/actions" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">GitHub Actions</a>
       </div>
@@ -1275,6 +1315,7 @@
         <button class="tab-btn active" data-view="matrix" type="button">الجدول اليومي بالساعة</button>
         <button class="tab-btn" data-view="reels" type="button">الريلز وروتين ManyChat</button>
         <button class="tab-btn" data-view="log" type="button">سجل المنشور (3 منصات)</button>
+        <button class="tab-btn" data-view="analytics" type="button">التحليلات والأعلى أداءً 📊</button>
       </div>
       <div class="filter-group" id="matrixFilters">
         <button class="chip active" data-filter="all" type="button">الكل</button>
@@ -1328,6 +1369,25 @@
     <section id="viewLog" class="hidden">
       <div class="log-list" id="logList"></div>
     </section>
+
+    <section id="viewAnalytics" class="hidden">
+      <div class="an-bar">
+        <div>
+          <div style="font-weight:800;font-size:15px;">أداء الـ 3 منصات وترتيب أنجح المحتوى</div>
+          <div id="anUpdatedText" style="font-size:12px;color:var(--muted);margin-top:2px;">جاري تحميل ملف التحليلات...</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button class="chip an-sort active" data-an-sort="score" type="button">الأقوى إجمالاً</button>
+          <button class="chip an-sort" data-an-sort="views" type="button">الأعلى مشاهدات</button>
+          <button class="chip an-sort" data-an-sort="comments" type="button">الأعلى كومنتات</button>
+          <button class="chip an-sort" data-an-sort="saved" type="button">الأعلى حفظاً (Saves)</button>
+          <button id="triggerSyncActionBtn" class="btn btn-primary" type="button" style="padding:7px 12px;font-size:12px;">سحب الأرقام الآن ⚡</button>
+        </div>
+      </div>
+      <div class="an-kpis" id="anKpis"></div>
+      <div class="an-format-grid" id="anFormatGrid"></div>
+      <div class="lb-list" id="anLeaderboard"></div>
+    </section>
   </div>
 
   <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true">
@@ -1342,6 +1402,20 @@
       <img id="modalImg" class="modal-media hidden" alt="معاينة المنشور" src="" />
       <div id="modalMeta" style="font-size:13px;color:var(--text-2);margin-bottom:12px;"></div>
       <div id="modalCaption" class="caption-box"></div>
+      <div id="modalAnalyticsBox" class="modal-analytics-box hidden">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span style="font-weight:800;font-size:13.5px;">إحصائيات المنشور على الـ 3 منصات 📊</span>
+          <span id="modalAnScore" class="lb-pill em"></span>
+        </div>
+        <div id="modalPlatStats" class="plat-stat-grid"></div>
+      </div>
+      <div id="modalCommentsBox" class="comments-box hidden">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+          <span style="font-weight:800;font-size:13.5px;">الكومنتات والرد المباشر 💬</span>
+          <span id="modalCommentsCount" style="font-size:12px;color:var(--muted);"></span>
+        </div>
+        <div id="modalCommentsList"></div>
+      </div>
       <div id="modalTtBox" class="tt-url-box hidden">
         <div class="tt-url-head">
           <span>رابط فيديو تيك توك (للمتابعة المباشرة)</span>
@@ -1368,6 +1442,9 @@
   <script>
     const QUEUE_URL = "https://raw.githubusercontent.com/karim-nizamy/nizamy-ig-autopilot/main/queue.json";
     const LOG_URL = "https://raw.githubusercontent.com/karim-nizamy/nizamy-ig-autopilot/main/published_log.json";
+    const ANALYTICS_URL = "https://raw.githubusercontent.com/karim-nizamy/nizamy-ig-autopilot/main/analytics.json";
+    const GH_REPO = "karim-nizamy/nizamy-ig-autopilot";
+    const GH_ANALYTICS_WORKFLOW = "analytics_and_actions.yml";
     const MEDIA_BASE = "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/";
     const LOGO_FALLBACK = "data:image/webp;base64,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";
 
@@ -1463,7 +1540,9 @@
       nextItem: null,
       selectedItem: null,
       manychatDone: {},
-      customTtLinks: {}
+      customTtLinks: {},
+      analytics: null,
+      anSort: "score"
     };
 
     const TIKTOK_PROFILE_URL = "https://www.tiktok.com/@nizamy.app";
@@ -1686,13 +1765,17 @@
       btn.textContent = "جاري التحديث...";
       try {
         const bust = "?t=" + Date.now();
-        const [qRes, lRes] = await Promise.all([
+        const [qRes, lRes, aRes] = await Promise.all([
           fetch(QUEUE_URL + bust, { cache: "no-store" }),
-          fetch(LOG_URL + bust, { cache: "no-store" })
+          fetch(LOG_URL + bust, { cache: "no-store" }),
+          fetch(ANALYTICS_URL + bust, { cache: "no-store" }).catch(() => ({ ok: false }))
         ]);
         if (!qRes.ok) throw new Error("queue HTTP " + qRes.status);
         const qData = await qRes.json();
         const lData = lRes.ok ? await lRes.json() : state.log;
+        if (aRes && aRes.ok) {
+          try { state.analytics = await aRes.json(); } catch (_) {}
+        }
         if (Array.isArray(qData) && qData.length) {
           state.queue = qData;
           state.log = Array.isArray(lData) ? lData : [];
@@ -2021,6 +2104,7 @@
         ttBox.classList.add("hidden");
       }
 
+      renderModalAnalyticsAndComments(item);
       document.getElementById("modalBackdrop").classList.add("open");
     }
 
@@ -2060,11 +2144,220 @@
         .replace(/"/g, "&quot;");
     }
 
+    function fmtNum(n) {
+      const v = Number(n || 0);
+      if (v >= 1000000) return (v / 1000000).toFixed(1) + "M";
+      if (v >= 1000) return (v / 1000).toFixed(1) + "K";
+      return String(v);
+    }
+
+    function getAdminPat() {
+      return (localStorage.getItem("nizamy_gh_actions_pat") || "").trim();
+    }
+
+    function configureAdminPat() {
+      const cur = getAdminPat();
+      const val = window.prompt(
+        "أدخل GitHub Fine-Grained PAT (بصلاحية Actions: Read and write على nizamy-ig-autopilot) لتفعيل الرد على الكومنتات والتحديث الفوري من اللوحة.\nاتركه فارغاً لمسح المفتاح المحفوظ على هذا الجهاز فقط:",
+        cur
+      );
+      if (val === null) return;
+      const clean = val.trim();
+      if (!clean) {
+        localStorage.removeItem("nizamy_gh_actions_pat");
+        showToast("تم مسح مفتاح التحكم من المتصفح");
+      } else {
+        localStorage.setItem("nizamy_gh_actions_pat", clean);
+        showToast("تم حفظ مفتاح التحكم محلياً في متصفحك ✓");
+      }
+      updatePatBtnState();
+      if (state.selectedItem) renderModalAnalyticsAndComments(state.selectedItem);
+    }
+
+    function updatePatBtnState() {
+      const btn = document.getElementById("patConfigBtn");
+      if (!btn) return;
+      const has = !!getAdminPat();
+      btn.textContent = has ? "التحكم مفعّل 🔑" : "مفتاح التحكم 🔑";
+      btn.style.borderColor = has ? "rgba(16,185,129,.6)" : "";
+    }
+
+    async function dispatchAnalyticsWorkflow(inputs, successMsg) {
+      let pat = getAdminPat();
+      if (!pat) {
+        configureAdminPat();
+        pat = getAdminPat();
+        if (!pat) return false;
+      }
+      try {
+        const res = await fetch(
+          "https://api.github.com/repos/" + GH_REPO + "/actions/workflows/" + GH_ANALYTICS_WORKFLOW + "/dispatches",
+          {
+            method: "POST",
+            headers: {
+              "Authorization": "Bearer " + pat,
+              "Accept": "application/vnd.github+json",
+              "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ ref: "main", inputs })
+          }
+        );
+        if (res.status === 204 || res.ok) {
+          showToast(successMsg || "تم إرسال الأمر إلى GitHub Actions ✓ (يتحدث خلال ~20 ثانية)");
+          setTimeout(() => syncFromGitHub(false), 22000);
+          return true;
+        }
+        const errTxt = await res.text();
+        showToast("فشل تنفيذ الأمر (" + res.status + ") — تأكد من صلاحية Actions في المفتاح");
+        console.error("workflow_dispatch error:", res.status, errTxt);
+        return false;
+      } catch (e) {
+        showToast("تعذّر الاتصال بـ GitHub API");
+        return false;
+      }
+    }
+
+    function renderAnalyticsView() {
+      const kpisEl = document.getElementById("anKpis");
+      const fmtEl = document.getElementById("anFormatGrid");
+      const lbEl = document.getElementById("anLeaderboard");
+      const updEl = document.getElementById("anUpdatedText");
+      if (!kpisEl || !lbEl) return;
+
+      const an = state.analytics;
+      if (!an || !an.items || !Object.keys(an.items).length) {
+        updEl.textContent = "لم يتم تشغيل أول مزامنة للتحليلات بعد — اضغط «سحب الأرقام الآن ⚡» أو شغّل Workflow التحليلات مرة واحدة من GitHub Actions.";
+        kpisEl.innerHTML = "";
+        fmtEl.innerHTML = "";
+        lbEl.innerHTML = '<div class="kpi-card" style="text-align:center;color:var(--muted);padding:24px;">بمجرد تشغيل <b>Nizamy Analytics & Actions</b> ستظهر هنا المشاهدات والريتش والكومنتات وترتيب أنجح الفيديوهات تلقائياً كل 3 ساعات.</div>';
+        return;
+      }
+
+      const updStr = an.updated_at ? new Date(an.updated_at).toLocaleString("ar-EG") : "—";
+      const ttHint = an.tiktok_status && an.tiktok_status !== "ok" ? " · تيك توك: يحتاج صلاحية video.list لإظهار أرقامه" : "";
+      updEl.textContent = "آخر سحب أرقام: " + updStr + ttHint;
+
+      const t = an.totals || {};
+      kpisEl.innerHTML =
+        '<div class="kpi-card"><div class="kpi-top">إجمالي المشاهدات / الريتش</div><div class="kpi-val emerald">' + fmtNum(t.views) + '</div><div class="kpi-foot">IG: ' + fmtNum(t.ig_views) + ' · FB: ' + fmtNum(t.fb_views) + ' · TT: ' + fmtNum(t.tt_views) + '</div></div>' +
+        '<div class="kpi-card"><div class="kpi-top">إجمالي التفاعل (لايكات)</div><div class="kpi-val blue">' + fmtNum(t.likes) + '</div><div class="kpi-foot">على ' + (t.tracked_items || 0) + ' منشور تم تتبعه</div></div>' +
+        '<div class="kpi-card"><div class="kpi-top">إجمالي الكومنتات</div><div class="kpi-val amber">' + fmtNum(t.comments) + '</div><div class="kpi-foot">اضغط على أي منشور للرد المباشر</div></div>' +
+        '<div class="kpi-card"><div class="kpi-top">الحفظ والمشاركات</div><div class="kpi-val emerald">' + fmtNum((t.saved || 0) + (t.shares || 0)) + '</div><div class="kpi-foot">حفظ: ' + fmtNum(t.saved) + ' · شير: ' + fmtNum(t.shares) + '</div></div>';
+
+      const fs = an.format_summary || {};
+      const typeNames = { reel: "الريلز 🎬", carousel: "الكاروسيل 🗂️", post: "البوستات الثابتة 🖼️", story: "الستوري 📱" };
+      fmtEl.innerHTML = Object.keys(fs).map(k => {
+        const b = fs[k];
+        return '<div class="an-format-card"><h4><span>' + (typeNames[k] || k) + '</span><span class="lb-pill">' + b.count + ' منشور</span></h4>' +
+          '<div class="an-format-stats"><span>متوسط المشاهدات: <strong>' + fmtNum(b.avg_views) + '</strong></span>' +
+          '<span>متوسط الكومنتات: <strong>' + b.avg_comments + '</strong></span>' +
+          '<span>متوسط الحفظ: <strong>' + b.avg_saved + '</strong></span></div></div>';
+      }).join("");
+
+      const rows = Object.values(an.items).map(entry => {
+        const qItem = state.queue.find(x => x.id === entry.id) || { id: entry.id, type: entry.type, caption: entry.id };
+        return { entry, qItem };
+      });
+      const sortKey = state.anSort || "score";
+      rows.sort((a, b) => (b.entry.totals?.[sortKey] || 0) - (a.entry.totals?.[sortKey] || 0));
+
+      lbEl.innerHTML = rows.map((r, idx) => {
+        const rk = idx + 1;
+        const rkCls = rk === 1 ? "r1" : rk === 2 ? "r2" : rk === 3 ? "r3" : "";
+        const tt = r.entry.totals || {};
+        const thumb = getThumbUrl(r.qItem);
+        return '<div class="lb-row" data-item-id="' + escapeHtml(r.qItem.id) + '">' +
+          '<div class="lb-rank ' + rkCls + '">#' + rk + '</div>' +
+          '<img class="lb-thumb" src="' + escapeHtml(thumb || LOGO_FALLBACK) + '" alt="" loading="lazy" />' +
+          '<div style="min-width:0;">' +
+            '<div style="font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escapeHtml(getTitle(r.qItem)) + '</div>' +
+            '<div style="font-size:12px;color:var(--muted);margin-top:3px;">' + typeLabel(r.qItem.type) + ' · IG: ' + fmtNum(r.entry.ig?.views || 0) + ' · FB: ' + fmtNum(r.entry.fb?.views || 0) + ' · TT: ' + fmtNum(r.entry.tt?.views || 0) + '</div>' +
+          '</div>' +
+          '<div class="lb-metrics">' +
+            '<span class="lb-pill em">👁️ ' + fmtNum(tt.views) + '</span>' +
+            '<span class="lb-pill">❤️ ' + fmtNum(tt.likes) + '</span>' +
+            '<span class="lb-pill am">💬 ' + fmtNum(tt.comments) + '</span>' +
+            '<span class="lb-pill">🔖 ' + fmtNum(tt.saved) + '</span>' +
+          '</div>' +
+        '</div>';
+      }).join("");
+    }
+
+    function renderModalAnalyticsAndComments(item) {
+      const anBox = document.getElementById("modalAnalyticsBox");
+      const cmBox = document.getElementById("modalCommentsBox");
+      const platGrid = document.getElementById("modalPlatStats");
+      const scoreEl = document.getElementById("modalAnScore");
+      const cmList = document.getElementById("modalCommentsList");
+      const cmCnt = document.getElementById("modalCommentsCount");
+      if (!anBox || !cmBox) return;
+
+      const entry = state.analytics && state.analytics.items ? state.analytics.items[item.id] : null;
+      if (!entry) {
+        anBox.classList.add("hidden");
+        cmBox.classList.add("hidden");
+        return;
+      }
+
+      anBox.classList.remove("hidden");
+      scoreEl.textContent = "الإجمالي: " + fmtNum(entry.totals?.views || 0) + " مشاهدة · " + fmtNum(entry.totals?.comments || 0) + " كومنت";
+
+      const mkCard = (label, data, isTt) => {
+        if (!data) {
+          return '<div class="plat-stat-card"><div class="ps-head"><span>' + label + '</span><span style="color:var(--muted);font-size:11px;">لا توجد أرقام بعد</span></div></div>';
+        }
+        return '<div class="plat-stat-card">' +
+          '<div class="ps-head"><span>' + label + '</span><span>👁️ ' + fmtNum(data.views || data.reach || 0) + '</span></div>' +
+          '<div class="ps-nums">' +
+            (data.reach ? '<span>ريتش: <b>' + fmtNum(data.reach) + '</b></span>' : '') +
+            '<span>لايك: <b>' + fmtNum(data.likes) + '</b></span>' +
+            '<span>كومنت: <b>' + fmtNum(data.comments_count) + '</b></span>' +
+            '<span>شير: <b>' + fmtNum(data.shares) + '</b></span>' +
+            (!isTt && data.saved !== undefined ? '<span>حفظ: <b>' + fmtNum(data.saved) + '</b></span>' : '') +
+          '</div></div>';
+      };
+
+      platGrid.innerHTML =
+        mkCard("Instagram", entry.ig, false) +
+        mkCard("Facebook", entry.fb, false) +
+        mkCard("TikTok", entry.tt, true);
+
+      cmBox.classList.remove("hidden");
+      const comments = Array.isArray(entry.comments) ? entry.comments : [];
+      cmCnt.textContent = comments.length + " كومنت ظاهر";
+      const hasPat = !!getAdminPat();
+
+      if (!comments.length) {
+        cmList.innerHTML = '<div style="font-size:12.5px;color:var(--muted);padding:6px 0;">لا توجد كومنتات مسحوبة على هذا المنشور حتى الآن.</div>';
+      } else {
+        cmList.innerHTML = comments.map(c => {
+          const platBadge = c.platform === "ig" ? "Instagram" : "Facebook";
+          const repliesHtml = (c.replies || []).map(r =>
+            '<div class="comment-sub-reply"><b>' + escapeHtml(r.author) + ':</b> ' + escapeHtml(r.text) + '</div>'
+          ).join("");
+          return '<div class="comment-item">' +
+            '<div class="comment-head"><span class="comment-author">' + escapeHtml(c.author) + '</span><span>' + platBadge + '</span></div>' +
+            '<div>' + escapeHtml(c.text) + '</div>' +
+            repliesHtml +
+            '<div class="comment-reply-row">' +
+              '<input class="comment-reply-input" type="text" placeholder="اكتب ردك هنا..." data-reply-input="' + escapeHtml(c.id) + '" />' +
+              '<button class="btn btn-primary" type="button" style="padding:6px 11px;font-size:12px;" data-send-reply-id="' + escapeHtml(c.id) + '" data-send-reply-plat="' + escapeHtml(c.platform) + '">رد ↩</button>' +
+            '</div>' +
+          '</div>';
+        }).join("");
+      }
+
+      if (!hasPat) {
+        cmList.innerHTML += '<div class="pat-banner"><span>لتفعيل إرسال الردود مباشرة من هنا، اضغط «مفتاح التحكم 🔑» مرة واحدة بس.</span></div>';
+      }
+    }
+
     function renderAll() {
       renderKPIsAndNext();
       renderMatrix();
       renderReels();
       renderLog();
+      renderAnalyticsView();
     }
 
     function switchView(view) {
@@ -2073,6 +2366,7 @@
       document.getElementById("viewMatrix").classList.toggle("hidden", view !== "matrix");
       document.getElementById("viewReels").classList.toggle("hidden", view !== "reels");
       document.getElementById("viewLog").classList.toggle("hidden", view !== "log");
+      document.getElementById("viewAnalytics").classList.toggle("hidden", view !== "analytics");
       document.getElementById("matrixFilters").classList.toggle("hidden", view !== "matrix");
     }
 
@@ -2181,6 +2475,47 @@
         e.target.src = LOGO_FALLBACK;
       }
     }, true);
+
+    updatePatBtnState();
+    const patBtn = document.getElementById("patConfigBtn");
+    if (patBtn) patBtn.addEventListener("click", configureAdminPat);
+
+    const trigSyncBtn = document.getElementById("triggerSyncActionBtn");
+    if (trigSyncBtn) {
+      trigSyncBtn.addEventListener("click", () => {
+        dispatchAnalyticsWorkflow({ action: "sync_analytics" }, "تم تشغيل سحب الأرقام والكومنتات ⚡ (ستتحدث خلال ~25 ثانية)");
+      });
+    }
+
+    document.querySelectorAll(".an-sort").forEach(chip => {
+      chip.addEventListener("click", () => {
+        state.anSort = chip.dataset.anSort || "score";
+        document.querySelectorAll(".an-sort").forEach(c => c.classList.toggle("active", c === chip));
+        renderAnalyticsView();
+      });
+    });
+
+    document.getElementById("modalCommentsList").addEventListener("click", async e => {
+      const btn = e.target.closest("[data-send-reply-id]");
+      if (!btn) return;
+      const cid = btn.dataset.sendReplyId;
+      const plat = btn.dataset.sendReplyPlat;
+      const input = document.querySelector('input[data-reply-input="' + cid + '"]');
+      const msg = input ? input.value.trim() : "";
+      if (!msg) {
+        showToast("اكتب نص الرد الأول");
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "جاري الإرسال...";
+      const ok = await dispatchAnalyticsWorkflow(
+        { action: "reply_comment", platform: plat, comment_id: cid, reply_message: msg },
+        "تم إرسال الرد عبر GitHub Actions ✓"
+      );
+      btn.disabled = false;
+      btn.textContent = "رد ↩";
+      if (ok && input) input.value = "";
+    });
 
     renderAll();
     syncFromGitHub(false);
