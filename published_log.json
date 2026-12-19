@@ -551,5 +551,21 @@
     "status": "draft_sent",
     "tt_publish_id": "v_inbox_file~v2.7720726013067446293",
     "published_at": "2026-12-18T21:20:58.110306+02:00"
+  },
+  {
+    "id": "b3_phone_tool",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720932769475348481",
+    "published_at": "2026-12-19T10:43:38.174494+02:00"
+  },
+  {
+    "id": "b1_curve",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720930831061174273",
+    "published_at": "2026-12-19T10:43:41.710546+02:00"
   }
 ]

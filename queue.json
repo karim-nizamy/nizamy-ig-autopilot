@@ -213,7 +213,11 @@
     "permalink": "https://www.instagram.com/p/DhAnWgCDxIU/",
     "fb_status": "published",
     "fb_published_at": "2026-12-16T14:34:51.979515+02:00",
-    "fb_post_id": "1491203177416349_122112558777567228"
+    "fb_post_id": "1491203177416349_122112558777567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720932769475348481",
+    "tt_sent_at": "2026-12-19T10:43:38.174494+02:00"
   },
   {
     "id": "b1_curve",
@@ -233,7 +237,11 @@
     "permalink": "https://www.instagram.com/p/DhBAtm_jk0g/",
     "fb_status": "published",
     "fb_published_at": "2026-12-16T18:16:23.331944+02:00",
-    "fb_post_id": "1491203177416349_122112647841567228"
+    "fb_post_id": "1491203177416349_122112647841567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7720930831061174273",
+    "tt_sent_at": "2026-12-19T10:43:41.710546+02:00"
   },
   {
     "id": "reel_03_focus_garden",
