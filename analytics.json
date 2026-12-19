@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-19T07:10:11.407136+00:00",
+  "updated_at": "2026-12-19T07:42:01.091483+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 6,
-    "reach": 6,
-    "likes": 156,
+    "views": 3470,
+    "reach": 2729,
+    "likes": 158,
     "comments": 19,
-    "shares": 0,
-    "saved": 0,
-    "ig_views": 0,
+    "shares": 31,
+    "saved": 42,
+    "ig_views": 3464,
     "fb_views": 6,
     "tt_views": 0,
     "tracked_items": 18
@@ -17,14 +17,14 @@
   "format_summary": {
     "carousel": {
       "count": 5,
-      "views": 0,
-      "likes": 19,
+      "views": 153,
+      "likes": 21,
       "comments": 0,
-      "saved": 0,
+      "saved": 5,
       "shares": 0,
-      "avg_views": 0,
+      "avg_views": 31,
       "avg_comments": 0.0,
-      "avg_saved": 0.0
+      "avg_saved": 1.0
     },
     "story": {
       "count": 3,
@@ -39,25 +39,25 @@
     },
     "post": {
       "count": 5,
-      "views": 0,
+      "views": 95,
       "likes": 16,
       "comments": 0,
-      "saved": 0,
+      "saved": 6,
       "shares": 0,
-      "avg_views": 0,
+      "avg_views": 19,
       "avg_comments": 0.0,
-      "avg_saved": 0.0
+      "avg_saved": 1.2
     },
     "reel": {
       "count": 5,
-      "views": 6,
+      "views": 3222,
       "likes": 121,
       "comments": 19,
-      "saved": 0,
-      "shares": 0,
-      "avg_views": 1,
+      "saved": 31,
+      "shares": 31,
+      "avg_views": 644,
       "avg_comments": 3.8,
-      "avg_saved": 0.0
+      "avg_saved": 6.2
     }
   },
   "top_ids": [
@@ -65,17 +65,17 @@
     "reel_03_focus_garden",
     "reel_05_streak_shield",
     "reel_v52_dawrati",
-    "b1_qa_carousel",
-    "b3_3mistakes_carousel",
-    "b3_one_percent",
-    "b1_curve",
-    "v52_dawrati_guide_carousel",
     "reel_v52_finance",
-    "b1_split",
-    "b3_phone_tool",
+    "b1_qa_carousel",
+    "v52_dawrati_guide_carousel",
+    "b3_one_percent",
     "b4_atomic_motion_carousel",
-    "b1_typo",
-    "v52_launch_carousel"
+    "b3_phone_tool",
+    "b1_split",
+    "b3_3mistakes_carousel",
+    "b1_curve",
+    "v52_launch_carousel",
+    "b1_typo"
   ],
   "items": {
     "b1_qa_carousel": {
@@ -83,12 +83,12 @@
       "type": "carousel",
       "ig": {
         "media_id": "18236531911329312",
-        "views": 0,
-        "reach": 0,
+        "views": 50,
+        "reach": 17,
         "likes": 6,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 1,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/Dg5lPvlj-ky/"
@@ -97,21 +97,22 @@
         "post_id": "1491203177416349_122111573997567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
-        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122111573997567228"
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
-        "likes": 6,
+        "views": 50,
+        "reach": 17,
+        "likes": 7,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 48
+        "saved": 1,
+        "score": 136
       },
       "comments": []
     },
@@ -156,8 +157,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "18021596249747432",
-        "views": 0,
-        "reach": 0,
+        "views": 33,
+        "reach": 12,
         "likes": 4,
         "comments_count": 0,
         "shares": 0,
@@ -170,21 +171,22 @@
         "post_id": "1491203177416349_122111644773567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
-        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122111644773567228"
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
-        "likes": 4,
+        "views": 33,
+        "reach": 12,
+        "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 32
+        "score": 73
       },
       "comments": []
     },
@@ -193,8 +195,8 @@
       "type": "post",
       "ig": {
         "media_id": "18503794783119315",
-        "views": 0,
-        "reach": 0,
+        "views": 16,
+        "reach": 5,
         "likes": 2,
         "comments_count": 0,
         "shares": 0,
@@ -211,17 +213,18 @@
         "comments_count": 0,
         "shares": 0,
         "comments": [],
-        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122111730561567228"
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
+        "views": 16,
+        "reach": 5,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 16
+        "score": 32
       },
       "comments": []
     },
@@ -266,12 +269,12 @@
       "type": "post",
       "ig": {
         "media_id": "17946707418398860",
-        "views": 0,
-        "reach": 0,
+        "views": 24,
+        "reach": 9,
         "likes": 4,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 2,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/Dg-BfNGiU65/"
@@ -284,17 +287,18 @@
         "comments_count": 0,
         "shares": 0,
         "comments": [],
-        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122112058077567228"
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
+        "views": 24,
+        "reach": 9,
         "likes": 4,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 32
+        "saved": 2,
+        "score": 116
       },
       "comments": []
     },
@@ -303,12 +307,12 @@
       "type": "post",
       "ig": {
         "media_id": "17991208388888714",
-        "views": 0,
-        "reach": 0,
+        "views": 29,
+        "reach": 10,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 1,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/Dg-aY8WF0vx/"
@@ -321,17 +325,18 @@
         "comments_count": 0,
         "shares": 0,
         "comments": [],
-        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122112118101567228"
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
+        "views": 29,
+        "reach": 10,
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 24
+        "saved": 1,
+        "score": 83
       },
       "comments": []
     },
@@ -340,17 +345,17 @@
       "type": "reel",
       "ig": {
         "media_id": "17928882339446349",
-        "views": 0,
-        "reach": 0,
+        "views": 220,
+        "reach": 164,
         "likes": 8,
         "comments_count": 2,
-        "shares": 0,
-        "saved": 0,
+        "shares": 1,
+        "saved": 3,
         "comments": [
           {
             "id": "18127151267515299",
             "platform": "ig",
-            "author": "مستخدم",
+            "author": "nmtbdlrzqbd",
             "text": "درع",
             "timestamp": "2026-12-18T09:06:56+0000",
             "likes": 0,
@@ -359,7 +364,7 @@
           {
             "id": "17913360165327866",
             "platform": "ig",
-            "author": "مستخدم",
+            "author": "nmtbdlrzqbd",
             "text": "ماشاء الله تبارك الله بالتوفيق",
             "timestamp": "2026-12-18T09:05:30+0000",
             "likes": 0,
@@ -382,19 +387,19 @@
       },
       "tt": null,
       "totals": {
-        "views": 2,
-        "reach": 2,
+        "views": 222,
+        "reach": 166,
         "likes": 9,
         "comments": 2,
-        "shares": 0,
-        "saved": 0,
-        "score": 124
+        "shares": 1,
+        "saved": 3,
+        "score": 454
       },
       "comments": [
         {
           "id": "18127151267515299",
           "platform": "ig",
-          "author": "مستخدم",
+          "author": "nmtbdlrzqbd",
           "text": "درع",
           "timestamp": "2026-12-18T09:06:56+0000",
           "likes": 0,
@@ -403,7 +408,7 @@
         {
           "id": "17913360165327866",
           "platform": "ig",
-          "author": "مستخدم",
+          "author": "nmtbdlrzqbd",
           "text": "ماشاء الله تبارك الله بالتوفيق",
           "timestamp": "2026-12-18T09:05:30+0000",
           "likes": 0,
@@ -416,12 +421,12 @@
       "type": "post",
       "ig": {
         "media_id": "17876395083675252",
-        "views": 0,
-        "reach": 0,
+        "views": 16,
+        "reach": 8,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 2,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhAnWgCDxIU/"
@@ -434,17 +439,18 @@
         "comments_count": 0,
         "shares": 0,
         "comments": [],
-        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122112558777567228"
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
+        "views": 16,
+        "reach": 8,
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 24
+        "saved": 2,
+        "score": 100
       },
       "comments": []
     },
@@ -453,12 +459,12 @@
       "type": "post",
       "ig": {
         "media_id": "18121434677041073",
-        "views": 0,
-        "reach": 0,
+        "views": 10,
+        "reach": 7,
         "likes": 4,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 1,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhBAtm_jk0g/"
@@ -471,17 +477,18 @@
         "comments_count": 0,
         "shares": 0,
         "comments": [],
-        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122112647841567228"
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
+        "views": 10,
+        "reach": 7,
         "likes": 4,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 32
+        "saved": 1,
+        "score": 72
       },
       "comments": []
     },
@@ -490,17 +497,17 @@
       "type": "reel",
       "ig": {
         "media_id": "18104246090672154",
-        "views": 0,
-        "reach": 0,
+        "views": 1247,
+        "reach": 1010,
         "likes": 20,
         "comments_count": 6,
-        "shares": 0,
-        "saved": 0,
+        "shares": 3,
+        "saved": 16,
         "comments": [
           {
             "id": "18084449696448946",
             "platform": "ig",
-            "author": "مستخدم",
+            "author": "hebasaadegy",
             "text": "😍جميل",
             "timestamp": "2026-12-17T10:52:14+0000",
             "likes": 0,
@@ -516,7 +523,7 @@
           {
             "id": "18475767223184247",
             "platform": "ig",
-            "author": "مستخدم",
+            "author": "huss9898ien",
             "text": "تركيز",
             "timestamp": "2026-12-17T06:06:21+0000",
             "likes": 0,
@@ -532,7 +539,7 @@
           {
             "id": "18140162263672760",
             "platform": "ig",
-            "author": "مستخدم",
+            "author": "its_karim_abdelaziz",
             "text": "❤️❤️❤️😍🔥",
             "timestamp": "2026-12-16T20:10:56+0000",
             "likes": 0,
@@ -562,19 +569,19 @@
       },
       "tt": null,
       "totals": {
-        "views": 3,
-        "reach": 3,
+        "views": 1250,
+        "reach": 1013,
         "likes": 21,
         "comments": 6,
-        "shares": 0,
-        "saved": 0,
-        "score": 321
+        "shares": 3,
+        "saved": 16,
+        "score": 2108
       },
       "comments": [
         {
           "id": "18084449696448946",
           "platform": "ig",
-          "author": "مستخدم",
+          "author": "hebasaadegy",
           "text": "😍جميل",
           "timestamp": "2026-12-17T10:52:14+0000",
           "likes": 0,
@@ -590,7 +597,7 @@
         {
           "id": "18475767223184247",
           "platform": "ig",
-          "author": "مستخدم",
+          "author": "huss9898ien",
           "text": "تركيز",
           "timestamp": "2026-12-17T06:06:21+0000",
           "likes": 0,
@@ -606,7 +613,7 @@
         {
           "id": "18140162263672760",
           "platform": "ig",
-          "author": "مستخدم",
+          "author": "its_karim_abdelaziz",
           "text": "❤️❤️❤️😍🔥",
           "timestamp": "2026-12-16T20:10:56+0000",
           "likes": 0,
@@ -662,8 +669,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "18144137212724614",
-        "views": 0,
-        "reach": 0,
+        "views": 26,
+        "reach": 7,
         "likes": 2,
         "comments_count": 0,
         "shares": 0,
@@ -680,17 +687,18 @@
         "comments_count": 0,
         "shares": 0,
         "comments": [],
-        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122112951975567228"
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
+        "views": 26,
+        "reach": 7,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 16
+        "score": 42
       },
       "comments": []
     },
@@ -699,12 +707,12 @@
       "type": "reel",
       "ig": {
         "media_id": "17983997442156587",
-        "views": 0,
-        "reach": 0,
+        "views": 152,
+        "reach": 114,
         "likes": 7,
         "comments_count": 0,
-        "shares": 0,
-        "saved": 0,
+        "shares": 1,
+        "saved": 2,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/reel/DhDg7OMvGVC/"
@@ -722,13 +730,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 1,
-        "reach": 1,
+        "views": 153,
+        "reach": 115,
         "likes": 7,
         "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "score": 57
+        "shares": 1,
+        "saved": 2,
+        "score": 289
       },
       "comments": []
     },
@@ -737,17 +745,17 @@
       "type": "reel",
       "ig": {
         "media_id": "17906903595610197",
-        "views": 0,
-        "reach": 0,
+        "views": 1465,
+        "reach": 1247,
         "likes": 80,
         "comments_count": 11,
-        "shares": 0,
-        "saved": 0,
+        "shares": 26,
+        "saved": 9,
         "comments": [
           {
             "id": "18104243528435513",
             "platform": "ig",
-            "author": "مستخدم",
+            "author": "ahmed_mustafa_449",
             "text": "نظامي😍❤",
             "timestamp": "2026-12-18T10:19:58+0000",
             "likes": 1,
@@ -763,7 +771,7 @@
           {
             "id": "17870764578680393",
             "platform": "ig",
-            "author": "مستخدم",
+            "author": "aaaa_xxv",
             "text": "نظامي",
             "timestamp": "2026-12-18T10:03:24+0000",
             "likes": 1,
@@ -779,7 +787,7 @@
           {
             "id": "18129317494933966",
             "platform": "ig",
-            "author": "مستخدم",
+            "author": "rabah_saleem",
             "text": "نظامي",
             "timestamp": "2026-12-18T09:45:08+0000",
             "likes": 1,
@@ -795,7 +803,7 @@
           {
             "id": "18661120792048658",
             "platform": "ig",
-            "author": "مستخدم",
+            "author": "_imed.m",
             "text": "نظامي",
             "timestamp": "2026-12-18T09:39:04+0000",
             "likes": 1,
@@ -811,7 +819,7 @@
           {
             "id": "18068990729523316",
             "platform": "ig",
-            "author": "مستخدم",
+            "author": "myrmyrldbws",
             "text": "نظامي",
             "timestamp": "2026-12-18T09:14:33+0000",
             "likes": 2,
@@ -847,19 +855,19 @@
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
+        "views": 1465,
+        "reach": 1247,
         "likes": 80,
         "comments": 11,
-        "shares": 0,
-        "saved": 0,
-        "score": 915
+        "shares": 26,
+        "saved": 9,
+        "score": 3170
       },
       "comments": [
         {
           "id": "18104243528435513",
           "platform": "ig",
-          "author": "مستخدم",
+          "author": "ahmed_mustafa_449",
           "text": "نظامي😍❤",
           "timestamp": "2026-12-18T10:19:58+0000",
           "likes": 1,
@@ -875,7 +883,7 @@
         {
           "id": "17870764578680393",
           "platform": "ig",
-          "author": "مستخدم",
+          "author": "aaaa_xxv",
           "text": "نظامي",
           "timestamp": "2026-12-18T10:03:24+0000",
           "likes": 1,
@@ -891,7 +899,7 @@
         {
           "id": "18129317494933966",
           "platform": "ig",
-          "author": "مستخدم",
+          "author": "rabah_saleem",
           "text": "نظامي",
           "timestamp": "2026-12-18T09:45:08+0000",
           "likes": 1,
@@ -907,7 +915,7 @@
         {
           "id": "18661120792048658",
           "platform": "ig",
-          "author": "مستخدم",
+          "author": "_imed.m",
           "text": "نظامي",
           "timestamp": "2026-12-18T09:39:04+0000",
           "likes": 1,
@@ -923,7 +931,7 @@
         {
           "id": "18068990729523316",
           "platform": "ig",
-          "author": "مستخدم",
+          "author": "myrmyrldbws",
           "text": "نظامي",
           "timestamp": "2026-12-18T09:14:33+0000",
           "likes": 2,
@@ -949,12 +957,12 @@
       "type": "carousel",
       "ig": {
         "media_id": "17990352660131203",
-        "views": 0,
-        "reach": 0,
+        "views": 18,
+        "reach": 5,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 2,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhFyELECU7H/"
@@ -972,13 +980,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
+        "views": 18,
+        "reach": 5,
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 24
+        "saved": 2,
+        "score": 102
       },
       "comments": []
     },
@@ -987,12 +995,12 @@
       "type": "carousel",
       "ig": {
         "media_id": "18067885817801495",
-        "views": 0,
-        "reach": 0,
+        "views": 26,
+        "reach": 8,
         "likes": 4,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 2,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhGMBZZICFR/"
@@ -1005,17 +1013,18 @@
         "comments_count": 0,
         "shares": 0,
         "comments": [],
-        "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122113327107567228"
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
+        "views": 26,
+        "reach": 8,
         "likes": 4,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 32
+        "saved": 2,
+        "score": 118
       },
       "comments": []
     },
@@ -1024,12 +1033,12 @@
       "type": "reel",
       "ig": {
         "media_id": "18137427745707278",
-        "views": 0,
-        "reach": 0,
+        "views": 132,
+        "reach": 100,
         "likes": 4,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 1,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/reel/DhGfUyah3y3/"
@@ -1047,13 +1056,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
+        "views": 132,
+        "reach": 100,
         "likes": 4,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 32
+        "saved": 1,
+        "score": 194
       },
       "comments": []
     }
