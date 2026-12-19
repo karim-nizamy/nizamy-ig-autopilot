@@ -599,5 +599,45 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7720992651293755412",
     "published_at": "2026-12-19T14:36:30.515729+02:00"
+  },
+  {
+    "id": "v52_finance_guide_carousel",
+    "type": "carousel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18022282601966587",
+    "creation_id": "17932531548260060",
+    "permalink": "https://www.instagram.com/p/DhI0vulDXnC/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_finance_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_finance_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_finance_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_finance_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_finance_5.jpg"
+    ],
+    "published_at": "2026-12-19T19:05:43.537046+02:00"
+  },
+  {
+    "id": "v52_finance_guide_carousel",
+    "type": "carousel",
+    "platform": "facebook",
+    "status": "already_exists",
+    "fb_post_id": "1491203177416349_122113650081567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_finance_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_finance_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_finance_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_finance_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_finance_5.jpg"
+    ],
+    "published_at": "2026-12-19T16:30:25+0000"
+  },
+  {
+    "id": "v52_finance_guide_carousel",
+    "type": "carousel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7721062347607427092",
+    "published_at": "2026-12-19T19:05:46.880969+02:00"
   }
 ]
