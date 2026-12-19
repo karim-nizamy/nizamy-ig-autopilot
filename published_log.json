@@ -704,5 +704,13 @@
     "status": "draft_sent",
     "tt_publish_id": "v_inbox_file~v2.7721149636186228788",
     "published_at": "2026-12-20T00:45:17.192460+02:00"
+  },
+  {
+    "id": "v52_launch_carousel",
+    "type": "carousel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7721151511648307220",
+    "published_at": "2026-12-20T00:53:19.216291+02:00"
   }
 ]
