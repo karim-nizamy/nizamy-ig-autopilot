@@ -639,5 +639,38 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7721062347607427092",
     "published_at": "2026-12-19T19:05:46.880969+02:00"
+  },
+  {
+    "id": "reel_02_next_saturday",
+    "type": "reel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "17996014265864354",
+    "creation_id": "17932548714260060",
+    "permalink": "https://www.instagram.com/reel/DhI-dTKTiBl/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_02_Next_Saturday_V3.mp4"
+    ],
+    "published_at": "2026-12-19T20:31:04.394167+02:00"
+  },
+  {
+    "id": "reel_02_next_saturday",
+    "type": "reel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "4744594082444398",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_02_Next_Saturday_V3.mp4"
+    ],
+    "published_at": "2026-12-19T20:31:15.393032+02:00",
+    "fb_cover_applied": true
+  },
+  {
+    "id": "reel_02_next_saturday",
+    "type": "reel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7721084274316888065",
+    "published_at": "2026-12-19T20:31:19.851260+02:00"
   }
 ]
