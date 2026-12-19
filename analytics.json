@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-19T09:42:32.914423+00:00",
+  "updated_at": "2026-12-19T12:50:50.694649+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 3479,
-    "reach": 2736,
-    "likes": 158,
+    "views": 3480,
+    "reach": 2738,
+    "likes": 159,
     "comments": 19,
     "shares": 31,
     "saved": 43,
-    "ig_views": 3473,
+    "ig_views": 3474,
     "fb_views": 6,
     "tt_views": 0,
-    "tracked_items": 18
+    "tracked_items": 19
   },
   "format_summary": {
     "carousel": {
@@ -38,19 +38,19 @@
       "avg_saved": 0.0
     },
     "post": {
-      "count": 5,
+      "count": 6,
       "views": 95,
-      "likes": 16,
+      "likes": 17,
       "comments": 0,
       "saved": 6,
       "shares": 0,
-      "avg_views": 19,
+      "avg_views": 16,
       "avg_comments": 0.0,
-      "avg_saved": 1.2
+      "avg_saved": 1.0
     },
     "reel": {
       "count": 5,
-      "views": 3228,
+      "views": 3229,
       "likes": 121,
       "comments": 19,
       "saved": 32,
@@ -708,7 +708,7 @@
       "ig": {
         "media_id": "17983997442156587",
         "views": 154,
-        "reach": 115,
+        "reach": 116,
         "likes": 7,
         "comments_count": 0,
         "shares": 1,
@@ -731,7 +731,7 @@
       "tt": null,
       "totals": {
         "views": 155,
-        "reach": 116,
+        "reach": 117,
         "likes": 7,
         "comments": 0,
         "shares": 1,
@@ -745,7 +745,7 @@
       "type": "reel",
       "ig": {
         "media_id": "17906903595610197",
-        "views": 1467,
+        "views": 1468,
         "reach": 1251,
         "likes": 80,
         "comments_count": 11,
@@ -855,13 +855,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 1467,
+        "views": 1468,
         "reach": 1251,
         "likes": 80,
         "comments": 11,
         "shares": 26,
         "saved": 9,
-        "score": 3172
+        "score": 3173
       },
       "comments": [
         {
@@ -996,7 +996,7 @@
       "ig": {
         "media_id": "18067885817801495",
         "views": 28,
-        "reach": 8,
+        "reach": 9,
         "likes": 4,
         "comments_count": 0,
         "shares": 0,
@@ -1019,7 +1019,7 @@
       "tt": null,
       "totals": {
         "views": 28,
-        "reach": 8,
+        "reach": 9,
         "likes": 4,
         "comments": 0,
         "shares": 0,
@@ -1063,6 +1063,44 @@
         "shares": 0,
         "saved": 2,
         "score": 226
+      },
+      "comments": []
+    },
+    "b4_deep_work": {
+      "id": "b4_deep_work",
+      "type": "post",
+      "ig": {
+        "media_id": "18461621641122717",
+        "views": 0,
+        "reach": 0,
+        "likes": 1,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/DhIV7g9jj-V/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122113593291567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122113593291567228"
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 8
       },
       "comments": []
     }
