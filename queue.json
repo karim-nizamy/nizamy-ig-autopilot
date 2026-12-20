@@ -583,9 +583,20 @@
     "caption": "ورقة صغيرة تخليها قدامك قبل ما تقعد على المكتب 📝🌿\n\nخطوات بسيطة جدًا بس بتفرق في تركيزك وبركة وقتك بشكل مش هتصدقه.\nاحفظها عشان ترجعلها قبل كل جلسة مذاكرة 📌\n\n#نظامي #مذاكرة #امتحانات #تطوير_الذات #عادات_صحية",
     "publish_at": "2026-12-20T18:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-20T18:48:52.812105+02:00",
+    "ig_media_id": "17892485655626032",
+    "permalink": "https://www.instagram.com/p/DhLXnySlJNZ/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-20T18:48:58.148295+02:00",
+    "fb_post_id": "1491203177416349_122113971021567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7721428544399935494",
+    "tt_sent_at": "2026-12-20T18:49:00.705400+02:00"
   },
   {
     "id": "reel_01_three_habits",
