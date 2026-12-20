@@ -776,5 +776,38 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7721428544399935494",
     "published_at": "2026-12-20T18:49:00.705400+02:00"
+  },
+  {
+    "id": "reel_01_three_habits",
+    "type": "reel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18104736077449326",
+    "creation_id": "17932786929260060",
+    "permalink": "https://www.instagram.com/reel/DhLkk7RPuC6/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_01_Three_Habits_V3.mp4"
+    ],
+    "published_at": "2026-12-20T20:42:47.825287+02:00"
+  },
+  {
+    "id": "reel_01_three_habits",
+    "type": "reel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1170512155678341",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_01_Three_Habits_V3.mp4"
+    ],
+    "published_at": "2026-12-20T20:43:00.087811+02:00",
+    "fb_cover_applied": true
+  },
+  {
+    "id": "reel_01_three_habits",
+    "type": "reel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7721458018839365684",
+    "published_at": "2026-12-20T20:43:05.447167+02:00"
   }
 ]

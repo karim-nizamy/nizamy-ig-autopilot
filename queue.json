@@ -609,9 +609,20 @@
     "caption": "أكبر غلطة بنعملها لما نتحمس: نكتب جدول فيه 10 عادات مرة واحدة… وبعد يومين نبطل كله! 😅\n\nالسر مش في الحماس، السر إنك تبدأ بـ 3 عادات صغيرة بس وتثبّتهم صح في يومك.\n\nجوا تطبيق نظامي بتتابع صلاتك وعاداتك اليومية بوضوح ومن غير تعقيد.\n\nاكتب «عادات» في كومنت وهبعتلك رابط التطبيق فوراً 👇\n\n#نظامي #تنظيم_الوقت #بناء_العادات #تطوير_الذات #إنتاجية #العادات_اليومية #تطبيق_نظامي #nizamy",
     "publish_at": "2026-12-20T20:30:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-20T20:42:47.825287+02:00",
+    "ig_media_id": "18104736077449326",
+    "permalink": "https://www.instagram.com/reel/DhLkk7RPuC6/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-20T20:43:00.087811+02:00",
+    "fb_post_id": "1170512155678341",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7721458018839365684",
+    "tt_sent_at": "2026-12-20T20:43:05.447167+02:00"
   },
   {
     "id": "b5_break_trick_carousel",
