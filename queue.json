@@ -559,9 +559,20 @@
     "caption": "الناس الملتزمة مش عندهم قوة إرادة خارقة… هم بس بيشيلوا التشتيت من قدامهم قبل ما يبدأوا! 🎯🌿\n\nجرب النهارده تحط الموبايل بعيد عن إيدك وتشغّل مؤقّت ٢٥ دقيقة بس.\n\n#نظامي #تركيز #العادات_الذرية #مذاكرة #تنظيم_الوقت",
     "publish_at": "2026-12-20T14:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-20T14:39:18.747478+02:00",
+    "ig_media_id": "18185612233449461",
+    "permalink": "https://www.instagram.com/p/DhK7D5RDYkh/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-20T14:39:24.184473+02:00",
+    "fb_post_id": "1491203177416349_122113905795567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7721364699652032518",
+    "tt_sent_at": "2026-12-20T14:39:25.706286+02:00"
   },
   {
     "id": "b2_notes",
