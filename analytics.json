@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-20T18:53:09.187202+00:00",
+  "updated_at": "2026-12-20T21:53:47.411004+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 3762,
-    "reach": 2914,
-    "likes": 179,
+    "views": 3874,
+    "reach": 3026,
+    "likes": 180,
     "comments": 23,
     "shares": 36,
-    "saved": 50,
-    "ig_views": 3754,
+    "saved": 52,
+    "ig_views": 3866,
     "fb_views": 8,
     "tt_views": 0,
     "tracked_items": 25
@@ -28,36 +28,36 @@
     },
     "story": {
       "count": 4,
-      "views": 16,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "avg_views": 4,
+      "avg_views": 0,
       "avg_comments": 0.0,
       "avg_saved": 0.0
     },
     "post": {
       "count": 8,
-      "views": 163,
+      "views": 169,
       "likes": 25,
       "comments": 0,
       "saved": 9,
       "shares": 1,
-      "avg_views": 20,
+      "avg_views": 21,
       "avg_comments": 0.0,
       "avg_saved": 1.1
     },
     "reel": {
       "count": 7,
-      "views": 3397,
-      "likes": 130,
+      "views": 3519,
+      "likes": 131,
       "comments": 23,
-      "saved": 35,
+      "saved": 37,
       "shares": 35,
-      "avg_views": 485,
+      "avg_views": 503,
       "avg_comments": 3.3,
-      "avg_saved": 5.0
+      "avg_saved": 5.3
     }
   },
   "top_ids": [
@@ -67,6 +67,7 @@
     "reel_02_next_saturday",
     "reel_v52_dawrati",
     "reel_v52_finance",
+    "reel_01_three_habits",
     "b4_deep_work",
     "b1_qa_carousel",
     "v52_dawrati_guide_carousel",
@@ -74,8 +75,7 @@
     "b4_atomic_motion_carousel",
     "b3_phone_tool",
     "b4_env_flow",
-    "b1_split",
-    "v52_finance_guide_carousel"
+    "b1_split"
   ],
   "items": {
     "b1_qa_carousel": {
@@ -1135,8 +1135,8 @@
       "type": "post",
       "ig": {
         "media_id": "18461621641122717",
-        "views": 57,
-        "reach": 27,
+        "views": 58,
+        "reach": 28,
         "likes": 6,
         "comments_count": 0,
         "shares": 1,
@@ -1158,13 +1158,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 57,
-        "reach": 27,
+        "views": 58,
+        "reach": 28,
         "likes": 6,
         "comments": 0,
         "shares": 1,
         "saved": 1,
-        "score": 155
+        "score": 156
       },
       "comments": []
     },
@@ -1211,8 +1211,8 @@
       "type": "reel",
       "ig": {
         "media_id": "17996014265864354",
-        "views": 132,
-        "reach": 112,
+        "views": 133,
+        "reach": 113,
         "likes": 4,
         "comments_count": 0,
         "shares": 4,
@@ -1234,13 +1234,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 133,
-        "reach": 113,
+        "views": 134,
+        "reach": 114,
         "likes": 5,
         "comments": 0,
         "shares": 4,
         "saved": 3,
-        "score": 343
+        "score": 344
       },
       "comments": []
     },
@@ -1249,15 +1249,14 @@
       "type": "story",
       "ig": {
         "media_id": "18110035022359168",
-        "views": 16,
-        "reach": 10,
+        "views": 0,
+        "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/stories/nizamy.app/4055795766672347062"
+        "error": "Unsupported get request. Object with ID '18110035022359168' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       },
       "fb": {
         "post_id": "1478696357712260",
@@ -1271,13 +1270,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 16,
-        "reach": 10,
+        "views": 0,
+        "reach": 0,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 16
+        "score": 0
       },
       "comments": []
     },
@@ -1286,8 +1285,8 @@
       "type": "post",
       "ig": {
         "media_id": "18185612233449461",
-        "views": 10,
-        "reach": 3,
+        "views": 12,
+        "reach": 4,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
@@ -1309,13 +1308,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 10,
-        "reach": 3,
+        "views": 12,
+        "reach": 4,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 94
+        "score": 96
       },
       "comments": []
     },
@@ -1324,8 +1323,8 @@
       "type": "post",
       "ig": {
         "media_id": "17892485655626032",
-        "views": 1,
-        "reach": 1,
+        "views": 4,
+        "reach": 2,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
@@ -1347,13 +1346,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 1,
-        "reach": 1,
+        "views": 4,
+        "reach": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 1
+        "score": 4
       },
       "comments": []
     },
@@ -1362,12 +1361,12 @@
       "type": "reel",
       "ig": {
         "media_id": "18104736077449326",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
+        "views": 121,
+        "reach": 118,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 2,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/reel/DhLkk7RPuC6/"
@@ -1385,13 +1384,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
+        "views": 121,
+        "reach": 118,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 0
+        "saved": 2,
+        "score": 189
       },
       "comments": []
     }
