@@ -636,12 +636,23 @@
     "caption": "أكبر غلطة بنعملها في «البريك»: إننا بنريح من الشغل أو المذاكرة… على شاشة الموبايل! 📱🔋\n\nجرب النهارده في البريك الجاي تسيب الموبايل ٥ دقايق وتاخد راحة حقيقية، وهتحس بفرق غريب أول ما ترجع.\n\nبتعمل إيه في البريك عادةً؟ 😅👇\n#نظامي #راحة_الذهن #تركيز #مذاكرة #تطوير_الذات",
     "publish_at": "2026-12-21T14:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false,
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
     "collaborators": [
       "its_karim_abdelaziz"
-    ]
+    ],
+    "ig_status": "published",
+    "published_at": "2026-12-21T14:50:32.867077+02:00",
+    "ig_media_id": "17890520172625877",
+    "permalink": "https://www.instagram.com/p/DhNhIQzGlEH/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-21T14:50:42.793867+02:00",
+    "fb_post_id": "1491203177416349_122114212161567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7721738791161088006",
+    "tt_sent_at": "2026-12-21T14:50:44.615089+02:00"
   },
   {
     "id": "b2_typo_dark",
