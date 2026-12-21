@@ -663,9 +663,20 @@
     "caption": "حقيقة كلنا عارفينها بس بننساها أول ما نمسك الموبايل 📵⚡\n\nجرب تحط موبايلك في أوضة تانية ساعة واحدة بس النهارده، وارجع قولي أنجزت قد إيه.\nابعتها لصاحبك اللي «بيذاكر» والموبايل في إيده 😅👇\n\n#نظامي #تركيز #مذاكرة #انتاجية #تنظيم_الوقت",
     "publish_at": "2026-12-21T18:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-21T18:41:57.380938+02:00",
+    "ig_media_id": "18086730308353745",
+    "permalink": "https://www.instagram.com/p/DhN7nwrH5bd/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-21T18:42:01.246704+02:00",
+    "fb_post_id": "1491203177416349_122114278059567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7721798077954394133",
+    "tt_sent_at": "2026-12-21T18:42:05.155415+02:00"
   },
   {
     "id": "reel_08_water_focus",
