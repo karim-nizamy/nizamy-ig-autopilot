@@ -883,5 +883,38 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7721798077954394133",
     "published_at": "2026-12-21T18:42:05.155415+02:00"
+  },
+  {
+    "id": "reel_08_water_focus",
+    "type": "reel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18358442062264275",
+    "creation_id": "17932998840260060",
+    "permalink": "https://www.instagram.com/reel/DhOJHU1Saaf/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_08_Water_Focus_V4.mp4"
+    ],
+    "published_at": "2026-12-21T20:40:17.439133+02:00"
+  },
+  {
+    "id": "reel_08_water_focus",
+    "type": "reel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1473782434382090",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_08_Water_Focus_V4.mp4"
+    ],
+    "published_at": "2026-12-21T20:40:29.097453+02:00",
+    "fb_cover_applied": true
+  },
+  {
+    "id": "reel_08_water_focus",
+    "type": "reel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7721828556817319957",
+    "published_at": "2026-12-21T20:40:35.190072+02:00"
   }
 ]
