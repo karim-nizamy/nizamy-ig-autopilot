@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-21T21:46:39.383102+00:00",
+  "updated_at": "2026-12-21T21:53:18.096726+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4149,
-    "reach": 3222,
+    "views": 4151,
+    "reach": 3224,
     "likes": 191,
     "comments": 23,
     "shares": 38,
     "saved": 62,
-    "ig_views": 4138,
+    "ig_views": 4140,
     "fb_views": 11,
     "tt_views": 0,
     "tracked_items": 28
@@ -50,7 +50,7 @@
     },
     "reel": {
       "count": 8,
-      "views": 3713,
+      "views": 3715,
       "likes": 137,
       "comments": 23,
       "saved": 43,
@@ -66,8 +66,8 @@
     "reel_05_streak_shield",
     "reel_02_next_saturday",
     "reel_01_three_habits",
-    "reel_v52_dawrati",
     "reel_08_water_focus",
+    "reel_v52_dawrati",
     "reel_v52_finance",
     "b4_deep_work",
     "b5_break_trick_carousel",
@@ -1475,8 +1475,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18358442062264275",
-        "views": 131,
-        "reach": 117,
+        "views": 133,
+        "reach": 119,
         "likes": 4,
         "comments_count": 0,
         "shares": 2,
@@ -1498,13 +1498,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 132,
-        "reach": 118,
+        "views": 134,
+        "reach": 120,
         "likes": 4,
         "comments": 0,
         "shares": 2,
         "saved": 3,
-        "score": 294
+        "score": 296
       },
       "comments": []
     }
