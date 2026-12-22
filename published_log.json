@@ -940,5 +940,37 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b5_story_dua.jpg"
     ],
     "published_at": "2026-12-22T09:59:15.493920+02:00"
+  },
+  {
+    "id": "b5_flex_schedule",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "17948547894402709",
+    "creation_id": "17933153487260060",
+    "permalink": "https://www.instagram.com/p/DhQFf7uodcY/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b5_flex_schedule.jpg"
+    ],
+    "published_at": "2026-12-22T14:46:45.108045+02:00"
+  },
+  {
+    "id": "b5_flex_schedule",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122114539053567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b5_flex_schedule.jpg"
+    ],
+    "published_at": "2026-12-22T14:46:51.150053+02:00"
+  },
+  {
+    "id": "b5_flex_schedule",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7722108708393814034",
+    "published_at": "2026-12-22T14:46:54.414990+02:00"
   }
 ]

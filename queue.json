@@ -735,9 +735,20 @@
     "caption": "الجدول العسكري اللي بنكتبه يوم الجمعة بالليل بحماس… ونرميه يوم السبت الضهر! 😅📋\n\nالسّر إنك دايمًا تعمل لنفسك «حد أدنى» للأيام اللي طاقتك فيها قليلة، بدل ما الجدول كله يقع منك.\n\nمكتوبلك كام ساعة النهارده في جدولك؟ 👇\n#نظامي #تنظيم_الوقت #جداول #مذاكرة #انتاجية",
     "publish_at": "2026-12-22T14:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-22T14:46:45.108045+02:00",
+    "ig_media_id": "17948547894402709",
+    "permalink": "https://www.instagram.com/p/DhQFf7uodcY/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-22T14:46:51.150053+02:00",
+    "fb_post_id": "1491203177416349_122114539053567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7722108708393814034",
+    "tt_sent_at": "2026-12-22T14:46:54.414990+02:00"
   },
   {
     "id": "b5_23min_tax",
