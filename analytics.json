@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-21T21:53:18.096726+00:00",
+  "updated_at": "2026-12-22T01:04:23.680569+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4151,
-    "reach": 3224,
-    "likes": 191,
+    "views": 4190,
+    "reach": 3249,
+    "likes": 193,
     "comments": 23,
     "shares": 38,
     "saved": 62,
-    "ig_views": 4140,
+    "ig_views": 4179,
     "fb_views": 11,
     "tt_views": 0,
     "tracked_items": 28
@@ -17,12 +17,12 @@
   "format_summary": {
     "carousel": {
       "count": 7,
-      "views": 252,
-      "likes": 27,
+      "views": 270,
+      "likes": 29,
       "comments": 0,
       "saved": 8,
       "shares": 0,
-      "avg_views": 36,
+      "avg_views": 39,
       "avg_comments": 0.0,
       "avg_saved": 1.1
     },
@@ -39,23 +39,23 @@
     },
     "post": {
       "count": 9,
-      "views": 184,
+      "views": 185,
       "likes": 27,
       "comments": 0,
       "saved": 11,
       "shares": 1,
-      "avg_views": 20,
+      "avg_views": 21,
       "avg_comments": 0.0,
       "avg_saved": 1.2
     },
     "reel": {
       "count": 8,
-      "views": 3715,
+      "views": 3735,
       "likes": 137,
       "comments": 23,
       "saved": 43,
       "shares": 37,
-      "avg_views": 464,
+      "avg_views": 467,
       "avg_comments": 2.9,
       "avg_saved": 5.4
     }
@@ -69,8 +69,8 @@
     "reel_08_water_focus",
     "reel_v52_dawrati",
     "reel_v52_finance",
-    "b4_deep_work",
     "b5_break_trick_carousel",
+    "b4_deep_work",
     "b1_qa_carousel",
     "v52_dawrati_guide_carousel",
     "b3_one_percent",
@@ -1361,8 +1361,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18104736077449326",
-        "views": 170,
-        "reach": 161,
+        "views": 171,
+        "reach": 162,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
@@ -1384,13 +1384,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 171,
-        "reach": 162,
+        "views": 172,
+        "reach": 163,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 5,
-        "score": 345
+        "score": 346
       },
       "comments": []
     },
@@ -1399,9 +1399,9 @@
       "type": "carousel",
       "ig": {
         "media_id": "17890520172625877",
-        "views": 61,
-        "reach": 23,
-        "likes": 3,
+        "views": 79,
+        "reach": 28,
+        "likes": 5,
         "comments_count": 0,
         "shares": 0,
         "saved": 2,
@@ -1422,13 +1422,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 61,
-        "reach": 23,
-        "likes": 3,
+        "views": 79,
+        "reach": 28,
+        "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 145
+        "score": 179
       },
       "comments": []
     },
@@ -1437,8 +1437,8 @@
       "type": "post",
       "ig": {
         "media_id": "18086730308353745",
-        "views": 9,
-        "reach": 3,
+        "views": 10,
+        "reach": 4,
         "likes": 1,
         "comments_count": 0,
         "shares": 0,
@@ -1460,13 +1460,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 9,
-        "reach": 3,
+        "views": 10,
+        "reach": 4,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 47
+        "score": 48
       },
       "comments": []
     },
@@ -1475,8 +1475,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18358442062264275",
-        "views": 133,
-        "reach": 119,
+        "views": 152,
+        "reach": 137,
         "likes": 4,
         "comments_count": 0,
         "shares": 2,
@@ -1498,13 +1498,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 134,
-        "reach": 120,
+        "views": 153,
+        "reach": 138,
         "likes": 4,
         "comments": 0,
         "shares": 2,
         "saved": 3,
-        "score": 296
+        "score": 315
       },
       "comments": []
     }
