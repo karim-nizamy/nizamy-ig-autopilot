@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-22T15:54:20.652260+00:00",
+  "updated_at": "2026-12-22T18:57:12.941615+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4288,
-    "reach": 3317,
-    "likes": 196,
+    "views": 4317,
+    "reach": 3329,
+    "likes": 198,
     "comments": 25,
     "shares": 38,
-    "saved": 64,
-    "ig_views": 4277,
+    "saved": 65,
+    "ig_views": 4306,
     "fb_views": 11,
     "tt_views": 0,
-    "tracked_items": 30
+    "tracked_items": 32
   },
   "format_summary": {
     "carousel": {
       "count": 7,
-      "views": 286,
+      "views": 287,
       "likes": 29,
       "comments": 0,
       "saved": 8,
@@ -38,26 +38,26 @@
       "avg_saved": 0.0
     },
     "post": {
-      "count": 10,
-      "views": 196,
-      "likes": 28,
+      "count": 11,
+      "views": 212,
+      "likes": 30,
       "comments": 0,
-      "saved": 12,
+      "saved": 13,
       "shares": 1,
-      "avg_views": 20,
+      "avg_views": 19,
       "avg_comments": 0.0,
       "avg_saved": 1.2
     },
     "reel": {
-      "count": 8,
-      "views": 3806,
+      "count": 9,
+      "views": 3818,
       "likes": 139,
       "comments": 25,
       "saved": 44,
       "shares": 37,
-      "avg_views": 476,
-      "avg_comments": 3.1,
-      "avg_saved": 5.5
+      "avg_views": 424,
+      "avg_comments": 2.8,
+      "avg_saved": 4.9
     }
   },
   "top_ids": [
@@ -1431,8 +1431,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "17890520172625877",
-        "views": 95,
-        "reach": 31,
+        "views": 96,
+        "reach": 32,
         "likes": 5,
         "comments_count": 0,
         "shares": 0,
@@ -1454,13 +1454,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 95,
-        "reach": 31,
+        "views": 96,
+        "reach": 32,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 195
+        "score": 196
       },
       "comments": []
     },
@@ -1507,8 +1507,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18358442062264275",
-        "views": 219,
-        "reach": 197,
+        "views": 228,
+        "reach": 205,
         "likes": 5,
         "comments_count": 0,
         "shares": 2,
@@ -1530,13 +1530,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 220,
-        "reach": 198,
+        "views": 229,
+        "reach": 206,
         "likes": 5,
         "comments": 0,
         "shares": 2,
         "saved": 4,
-        "score": 420
+        "score": 429
       },
       "comments": []
     },
@@ -1582,7 +1582,7 @@
       "type": "post",
       "ig": {
         "media_id": "17948547894402709",
-        "views": 11,
+        "views": 12,
         "reach": 2,
         "likes": 1,
         "comments_count": 0,
@@ -1605,13 +1605,89 @@
       },
       "tt": null,
       "totals": {
-        "views": 11,
+        "views": 12,
         "reach": 2,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 49
+        "score": 50
+      },
+      "comments": []
+    },
+    "b5_23min_tax": {
+      "id": "b5_23min_tax",
+      "type": "post",
+      "ig": {
+        "media_id": "18156851626579249",
+        "views": 15,
+        "reach": 3,
+        "likes": 2,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 1,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/DhQgfUTjqZH/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122114623203567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122114623203567228"
+      },
+      "tt": null,
+      "totals": {
+        "views": 15,
+        "reach": 3,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "score": 61
+      },
+      "comments": []
+    },
+    "reel_10_monthly_report": {
+      "id": "reel_10_monthly_report",
+      "type": "reel",
+      "ig": {
+        "media_id": "17964086094270907",
+        "views": 3,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/reel/DhQuD3QOCet/"
+      },
+      "fb": {
+        "post_id": "1037662135434776",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "/reel/1037662135434776/"
+      },
+      "tt": null,
+      "totals": {
+        "views": 3,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 3
       },
       "comments": []
     }
