@@ -759,9 +759,20 @@
     "caption": "النظرة السريعة «أشوف مين بعتلي في ١٠ ثواني» طلعت بتضيع ٢٣ دقيقة تركيز كاملة! ⏱️🧠\n\nاقلب موبايلك على وشه أو فعّل «عدم الإزعاج» وقت الشغل والمذاكرة… وهتخلص في ساعة اللي كان بياخد ٤ ساعات.\n\n#نظامي #تركيز #علم_النفس #مذاكرة #انتاجية",
     "publish_at": "2026-12-22T18:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-22T18:42:36.054842+02:00",
+    "ig_media_id": "18156851626579249",
+    "permalink": "https://www.instagram.com/p/DhQgfUTjqZH/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-22T18:42:40.541312+02:00",
+    "fb_post_id": "1491203177416349_122114623203567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7722169463542499334",
+    "tt_sent_at": "2026-12-22T18:42:42.108951+02:00"
   },
   {
     "id": "reel_10_monthly_report",
