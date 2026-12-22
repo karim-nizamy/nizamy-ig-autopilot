@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T13:55:55.702086+00:00",
+  "updated_at": "2026-12-22T15:54:20.652260+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4279,
-    "reach": 3313,
+    "views": 4288,
+    "reach": 3317,
     "likes": 196,
     "comments": 25,
     "shares": 38,
-    "saved": 63,
-    "ig_views": 4268,
+    "saved": 64,
+    "ig_views": 4277,
     "fb_views": 11,
     "tt_views": 0,
     "tracked_items": 30
@@ -39,25 +39,25 @@
     },
     "post": {
       "count": 10,
-      "views": 194,
+      "views": 196,
       "likes": 28,
       "comments": 0,
       "saved": 12,
       "shares": 1,
-      "avg_views": 19,
+      "avg_views": 20,
       "avg_comments": 0.0,
       "avg_saved": 1.2
     },
     "reel": {
       "count": 8,
-      "views": 3799,
+      "views": 3806,
       "likes": 139,
       "comments": 25,
-      "saved": 43,
+      "saved": 44,
       "shares": 37,
-      "avg_views": 475,
+      "avg_views": 476,
       "avg_comments": 3.1,
-      "avg_saved": 5.4
+      "avg_saved": 5.5
     }
   },
   "top_ids": [
@@ -1507,12 +1507,12 @@
       "type": "reel",
       "ig": {
         "media_id": "18358442062264275",
-        "views": 212,
-        "reach": 193,
+        "views": 219,
+        "reach": 197,
         "likes": 5,
         "comments_count": 0,
         "shares": 2,
-        "saved": 3,
+        "saved": 4,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/reel/DhOJHU1Saaf/"
@@ -1530,13 +1530,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 213,
-        "reach": 194,
+        "views": 220,
+        "reach": 198,
         "likes": 5,
         "comments": 0,
         "shares": 2,
-        "saved": 3,
-        "score": 383
+        "saved": 4,
+        "score": 420
       },
       "comments": []
     },
@@ -1582,7 +1582,7 @@
       "type": "post",
       "ig": {
         "media_id": "17948547894402709",
-        "views": 9,
+        "views": 11,
         "reach": 2,
         "likes": 1,
         "comments_count": 0,
@@ -1605,13 +1605,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 9,
+        "views": 11,
         "reach": 2,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 47
+        "score": 49
       },
       "comments": []
     }
