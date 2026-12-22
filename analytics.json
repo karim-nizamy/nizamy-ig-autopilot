@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T13:01:10.554974+00:00",
+  "updated_at": "2026-12-22T13:55:55.702086+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4266,
-    "reach": 3308,
-    "likes": 194,
-    "comments": 23,
+    "views": 4279,
+    "reach": 3313,
+    "likes": 196,
+    "comments": 25,
     "shares": 38,
-    "saved": 62,
-    "ig_views": 4255,
+    "saved": 63,
+    "ig_views": 4268,
     "fb_views": 11,
     "tt_views": 0,
     "tracked_items": 30
@@ -17,7 +17,7 @@
   "format_summary": {
     "carousel": {
       "count": 7,
-      "views": 285,
+      "views": 286,
       "likes": 29,
       "comments": 0,
       "saved": 8,
@@ -39,24 +39,24 @@
     },
     "post": {
       "count": 10,
-      "views": 185,
-      "likes": 27,
+      "views": 194,
+      "likes": 28,
       "comments": 0,
-      "saved": 11,
+      "saved": 12,
       "shares": 1,
-      "avg_views": 18,
+      "avg_views": 19,
       "avg_comments": 0.0,
-      "avg_saved": 1.1
+      "avg_saved": 1.2
     },
     "reel": {
       "count": 8,
-      "views": 3796,
-      "likes": 138,
-      "comments": 23,
+      "views": 3799,
+      "likes": 139,
+      "comments": 25,
       "saved": 43,
       "shares": 37,
-      "avg_views": 474,
-      "avg_comments": 2.9,
+      "avg_views": 475,
+      "avg_comments": 3.1,
       "avg_saved": 5.4
     }
   },
@@ -777,13 +777,29 @@
       "type": "reel",
       "ig": {
         "media_id": "17906903595610197",
-        "views": 1483,
-        "reach": 1258,
-        "likes": 80,
-        "comments_count": 13,
+        "views": 1485,
+        "reach": 1260,
+        "likes": 81,
+        "comments_count": 15,
         "shares": 26,
         "saved": 9,
         "comments": [
+          {
+            "id": "18124847986752999",
+            "platform": "ig",
+            "author": "mohamed_samy203",
+            "text": "نظامي",
+            "timestamp": "2026-12-22T13:09:28+0000",
+            "likes": 0,
+            "replies": [
+              {
+                "id": "17891138082624532",
+                "author": "nizamy.app",
+                "text": "بعتلك الرابط في الخاص 🌿",
+                "timestamp": "2026-12-22T13:09:38+0000"
+              }
+            ]
+          },
           {
             "id": "18137490148747242",
             "platform": "ig",
@@ -903,15 +919,31 @@
       },
       "tt": null,
       "totals": {
-        "views": 1484,
-        "reach": 1259,
-        "likes": 80,
-        "comments": 13,
+        "views": 1486,
+        "reach": 1261,
+        "likes": 81,
+        "comments": 15,
         "shares": 26,
         "saved": 9,
-        "score": 3239
+        "score": 3299
       },
       "comments": [
+        {
+          "id": "18124847986752999",
+          "platform": "ig",
+          "author": "mohamed_samy203",
+          "text": "نظامي",
+          "timestamp": "2026-12-22T13:09:28+0000",
+          "likes": 0,
+          "replies": [
+            {
+              "id": "17891138082624532",
+              "author": "nizamy.app",
+              "text": "بعتلك الرابط في الخاص 🌿",
+              "timestamp": "2026-12-22T13:09:38+0000"
+            }
+          ]
+        },
         {
           "id": "18137490148747242",
           "platform": "ig",
@@ -1399,8 +1431,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "17890520172625877",
-        "views": 94,
-        "reach": 30,
+        "views": 95,
+        "reach": 31,
         "likes": 5,
         "comments_count": 0,
         "shares": 0,
@@ -1422,13 +1454,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 94,
-        "reach": 30,
+        "views": 95,
+        "reach": 31,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 194
+        "score": 195
       },
       "comments": []
     },
@@ -1475,7 +1507,7 @@
       "type": "reel",
       "ig": {
         "media_id": "18358442062264275",
-        "views": 211,
+        "views": 212,
         "reach": 193,
         "likes": 5,
         "comments_count": 0,
@@ -1498,13 +1530,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 212,
+        "views": 213,
         "reach": 194,
         "likes": 5,
         "comments": 0,
         "shares": 2,
         "saved": 3,
-        "score": 382
+        "score": 383
       },
       "comments": []
     },
@@ -1550,12 +1582,12 @@
       "type": "post",
       "ig": {
         "media_id": "17948547894402709",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
+        "views": 9,
+        "reach": 2,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 1,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhQFf7uodcY/"
@@ -1573,13 +1605,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
+        "views": 9,
+        "reach": 2,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 0
+        "saved": 1,
+        "score": 47
       },
       "comments": []
     }
