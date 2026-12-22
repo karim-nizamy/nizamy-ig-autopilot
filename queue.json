@@ -713,9 +713,18 @@
     "caption": "",
     "publish_at": "2026-12-22T09:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-22T09:59:07.088937+02:00",
+    "ig_media_id": "18206486422376172",
+    "permalink": "https://www.instagram.com/stories/nizamy.app/4057622646925938283",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-22T09:59:15.493920+02:00",
+    "fb_post_id": "3054103271614221",
+    "tt_published": false,
+    "tt_status": "skipped_unsupported"
   },
   {
     "id": "b5_flex_schedule",
