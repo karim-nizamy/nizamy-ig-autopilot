@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T01:04:23.680569+00:00",
+  "updated_at": "2026-12-22T03:55:30.248085+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4190,
-    "reach": 3249,
+    "views": 4206,
+    "reach": 3258,
     "likes": 193,
     "comments": 23,
     "shares": 38,
     "saved": 62,
-    "ig_views": 4179,
+    "ig_views": 4195,
     "fb_views": 11,
     "tt_views": 0,
     "tracked_items": 28
@@ -17,12 +17,12 @@
   "format_summary": {
     "carousel": {
       "count": 7,
-      "views": 270,
+      "views": 277,
       "likes": 29,
       "comments": 0,
       "saved": 8,
       "shares": 0,
-      "avg_views": 39,
+      "avg_views": 40,
       "avg_comments": 0.0,
       "avg_saved": 1.1
     },
@@ -50,12 +50,12 @@
     },
     "reel": {
       "count": 8,
-      "views": 3735,
+      "views": 3744,
       "likes": 137,
       "comments": 23,
       "saved": 43,
       "shares": 37,
-      "avg_views": 467,
+      "avg_views": 468,
       "avg_comments": 2.9,
       "avg_saved": 5.4
     }
@@ -1399,7 +1399,7 @@
       "type": "carousel",
       "ig": {
         "media_id": "17890520172625877",
-        "views": 79,
+        "views": 86,
         "reach": 28,
         "likes": 5,
         "comments_count": 0,
@@ -1422,13 +1422,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 79,
+        "views": 86,
         "reach": 28,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 179
+        "score": 186
       },
       "comments": []
     },
@@ -1475,8 +1475,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18358442062264275",
-        "views": 152,
-        "reach": 137,
+        "views": 161,
+        "reach": 146,
         "likes": 4,
         "comments_count": 0,
         "shares": 2,
@@ -1498,13 +1498,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 153,
-        "reach": 138,
+        "views": 162,
+        "reach": 147,
         "likes": 4,
         "comments": 0,
         "shares": 2,
         "saved": 3,
-        "score": 315
+        "score": 324
       },
       "comments": []
     }
