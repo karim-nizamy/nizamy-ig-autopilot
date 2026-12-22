@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T07:08:30.761673+00:00",
+  "updated_at": "2026-12-22T09:55:35.427576+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4221,
-    "reach": 3269,
+    "views": 4250,
+    "reach": 3298,
     "likes": 194,
     "comments": 23,
     "shares": 38,
     "saved": 62,
-    "ig_views": 4210,
+    "ig_views": 4239,
     "fb_views": 11,
     "tt_views": 0,
-    "tracked_items": 28
+    "tracked_items": 29
   },
   "format_summary": {
     "carousel": {
@@ -27,7 +27,7 @@
       "avg_saved": 1.1
     },
     "story": {
-      "count": 4,
+      "count": 5,
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -50,12 +50,12 @@
     },
     "reel": {
       "count": 8,
-      "views": 3756,
+      "views": 3785,
       "likes": 138,
       "comments": 23,
       "saved": 43,
       "shares": 37,
-      "avg_views": 470,
+      "avg_views": 473,
       "avg_comments": 2.9,
       "avg_saved": 5.4
     }
@@ -64,9 +64,9 @@
     "reel_04_friday_kahf",
     "reel_03_focus_garden",
     "reel_05_streak_shield",
+    "reel_08_water_focus",
     "reel_02_next_saturday",
     "reel_01_three_habits",
-    "reel_08_water_focus",
     "reel_v52_dawrati",
     "reel_v52_finance",
     "b5_break_trick_carousel",
@@ -1475,8 +1475,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18358442062264275",
-        "views": 171,
-        "reach": 155,
+        "views": 200,
+        "reach": 184,
         "likes": 5,
         "comments_count": 0,
         "shares": 2,
@@ -1498,13 +1498,50 @@
       },
       "tt": null,
       "totals": {
-        "views": 172,
-        "reach": 156,
+        "views": 201,
+        "reach": 185,
         "likes": 5,
         "comments": 0,
         "shares": 2,
         "saved": 3,
-        "score": 342
+        "score": 371
+      },
+      "comments": []
+    },
+    "b5_story_dua": {
+      "id": "b5_story_dua",
+      "type": "story",
+      "ig": {
+        "media_id": "18206486422376172",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/stories/nizamy.app/4057622646925938283"
+      },
+      "fb": {
+        "post_id": "3054103271614221",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#100) Tried accessing nonexisting field (likes)"
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     }
