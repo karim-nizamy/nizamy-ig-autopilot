@@ -865,9 +865,20 @@
     "caption": "أغلبنا بيبدأ بحماس ناري… وبعد أسبوعين بننسى كتبنا إيه أصلاً! 🎯\n\nفي نظامي تقدر تبدأ تحدي شخصي لمدة 30 أو 60 أو 90 يوم (جيم، قراءة، مذاكرة، أو عبادة) مع لوحة أيام واضحة وتذكير يومي ودرع يحمي استمراريتك.\n\nابدأ تحدي الـ 90 يوم بتاعك صح!\nاكتب «تحدي» في كومنت وهبعتلك رابط نظامي فوراً 👇\n\n#تحدي_90_يوم #نظامي #التزام #بناء_العادات #تطوير_الذات #إنتاجية #تطبيق_نظامي #nizamy",
     "publish_at": "2026-12-23T20:30:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-23T20:42:25.829425+02:00",
+    "ig_media_id": "18085921559759151",
+    "permalink": "https://www.instagram.com/reel/DhTS87XP2Eu/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-23T20:42:37.388924+02:00",
+    "fb_post_id": "1180621461603564",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7722571364180199431",
+    "tt_sent_at": "2026-12-23T20:42:42.861668+02:00"
   },
   {
     "id": "b6_story_parkinson",
