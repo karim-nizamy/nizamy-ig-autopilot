@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T03:55:57.739889+00:00",
+  "updated_at": "2026-12-23T07:09:30.980660+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4370,
-    "reach": 3363,
+    "views": 4372,
+    "reach": 3364,
     "likes": 225,
     "comments": 25,
     "shares": 38,
     "saved": 66,
-    "ig_views": 4359,
+    "ig_views": 4361,
     "fb_views": 11,
     "tt_views": 0,
     "tracked_items": 32
@@ -17,12 +17,12 @@
   "format_summary": {
     "carousel": {
       "count": 7,
-      "views": 303,
+      "views": 305,
       "likes": 34,
       "comments": 0,
       "saved": 8,
       "shares": 0,
-      "avg_views": 43,
+      "avg_views": 44,
       "avg_comments": 0.0,
       "avg_saved": 1.1
     },
@@ -1431,8 +1431,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "17890520172625877",
-        "views": 106,
-        "reach": 33,
+        "views": 108,
+        "reach": 34,
         "likes": 6,
         "comments_count": 0,
         "shares": 0,
@@ -1454,13 +1454,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 106,
-        "reach": 33,
+        "views": 108,
+        "reach": 34,
         "likes": 6,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 214
+        "score": 216
       },
       "comments": []
     },
