@@ -809,9 +809,20 @@
     "caption": "خلينا صرحاء مع نفسنا النهارده… أكتر واحدة في الـ ٤ بتضيع وقتك إيه؟ 🤔👇\n\nاكتب رقمها في الكومنتات، وهرد عليك بالحل العملي بتاعها في بوست جاي! 🌿\n#نظامي #تطوير_الذات #تنظيم_الوقت #عادات #انتاجية",
     "publish_at": "2026-12-23T14:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-23T14:48:00.894369+02:00",
+    "ig_media_id": "18347294809261295",
+    "permalink": "https://www.instagram.com/p/DhSqcFyDeOx/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-23T14:48:05.397083+02:00",
+    "fb_post_id": "1491203177416349_122114883645567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7722480217045911553",
+    "tt_sent_at": "2026-12-23T14:48:07.510168+02:00"
   },
   {
     "id": "b6_morning_barakah_carousel",
