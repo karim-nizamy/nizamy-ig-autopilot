@@ -836,12 +836,23 @@
     "caption": "السر مش إن يومك محتاج ساعات أكتر… السر إنك تحمي «أول ساعة» في يومك! 🌅🌿\n\nالبركة في البكور مع صفاء ذهنك قبل زحمة الإشعارات بتخليك تخلّص في ساعة اللي بياخد منك ٣ ساعات بالليل.\n\nأنت من فريق الصبح بدري ولا لسه بتحاول تظبطها؟ 😅👇\n#نظامي #بركة_البكور #الفجر #تنظيم_الوقت #تركيز",
     "publish_at": "2026-12-23T18:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false,
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
     "collaborators": [
       "its_karim_abdelaziz"
-    ]
+    ],
+    "ig_status": "published",
+    "published_at": "2026-12-23T18:43:20.326734+02:00",
+    "ig_media_id": "18111859301204926",
+    "permalink": "https://www.instagram.com/p/DhTFXAJj9qe/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-23T18:43:31.516925+02:00",
+    "fb_post_id": "1491203177416349_122114980965567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7722540690245126150",
+    "tt_sent_at": "2026-12-23T18:43:34.817039+02:00"
   },
   {
     "id": "reel_07_90_days",
