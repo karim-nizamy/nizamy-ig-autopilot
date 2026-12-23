@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T13:01:29.369072+00:00",
+  "updated_at": "2026-12-23T15:55:07.997973+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4384,
-    "reach": 3368,
-    "likes": 225,
+    "views": 4390,
+    "reach": 3370,
+    "likes": 228,
     "comments": 25,
     "shares": 38,
-    "saved": 66,
-    "ig_views": 4373,
+    "saved": 68,
+    "ig_views": 4379,
     "fb_views": 11,
     "tt_views": 0,
     "tracked_items": 33
@@ -17,12 +17,12 @@
   "format_summary": {
     "carousel": {
       "count": 7,
-      "views": 310,
+      "views": 314,
       "likes": 34,
       "comments": 0,
       "saved": 8,
       "shares": 0,
-      "avg_views": 44,
+      "avg_views": 45,
       "avg_comments": 0.0,
       "avg_saved": 1.1
     },
@@ -39,14 +39,14 @@
     },
     "post": {
       "count": 12,
-      "views": 229,
-      "likes": 41,
+      "views": 231,
+      "likes": 44,
       "comments": 0,
-      "saved": 13,
+      "saved": 15,
       "shares": 1,
       "avg_views": 19,
       "avg_comments": 0.0,
-      "avg_saved": 1.1
+      "avg_saved": 1.2
     },
     "reel": {
       "count": 9,
@@ -1169,7 +1169,7 @@
         "media_id": "18461621641122717",
         "views": 63,
         "reach": 31,
-        "likes": 7,
+        "likes": 8,
         "comments_count": 0,
         "shares": 1,
         "saved": 1,
@@ -1192,11 +1192,11 @@
       "totals": {
         "views": 63,
         "reach": 31,
-        "likes": 7,
+        "likes": 8,
         "comments": 0,
         "shares": 1,
         "saved": 1,
-        "score": 169
+        "score": 177
       },
       "comments": []
     },
@@ -1431,7 +1431,7 @@
       "type": "carousel",
       "ig": {
         "media_id": "17890520172625877",
-        "views": 113,
+        "views": 117,
         "reach": 36,
         "likes": 6,
         "comments_count": 0,
@@ -1454,13 +1454,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 113,
+        "views": 117,
         "reach": 36,
         "likes": 6,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 221
+        "score": 225
       },
       "comments": []
     },
@@ -1695,12 +1695,12 @@
       "type": "post",
       "ig": {
         "media_id": "18347294809261295",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
+        "views": 2,
+        "reach": 2,
+        "likes": 2,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 2,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhSqcFyDeOx/"
@@ -1718,13 +1718,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
+        "views": 2,
+        "reach": 2,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 0
+        "saved": 2,
+        "score": 78
       },
       "comments": []
     }
