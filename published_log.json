@@ -1168,5 +1168,73 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b6_story_parkinson.jpg"
     ],
     "published_at": "2026-12-24T12:49:45.031129+02:00"
+  },
+  {
+    "id": "b6_huberman_morning_light",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18125031562751222",
+    "creation_id": "17933668650260060",
+    "permalink": "https://www.instagram.com/p/DhVwJjuFNGt/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b6_huberman.jpg"
+    ],
+    "published_at": "2026-12-24T19:35:35.651350+02:00",
+    "collaborators": [
+      "its_karim_abdelaziz"
+    ],
+    "collaborators_applied": true
+  },
+  {
+    "id": "b6_huberman_morning_light",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122115284805567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b6_huberman.jpg"
+    ],
+    "published_at": "2026-12-24T19:35:39.178750+02:00"
+  },
+  {
+    "id": "b6_huberman_morning_light",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7722925385587066898",
+    "published_at": "2026-12-24T19:35:40.806292+02:00"
+  },
+  {
+    "id": "b6_multitasking_myth",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18022617548748871",
+    "creation_id": "17933668680260060",
+    "permalink": "https://www.instagram.com/p/DhVwLCamsSc/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b6_multitasking.jpg"
+    ],
+    "published_at": "2026-12-24T19:35:48.624434+02:00"
+  },
+  {
+    "id": "b6_multitasking_myth",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122115284973567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b6_multitasking.jpg"
+    ],
+    "published_at": "2026-12-24T19:35:51.598696+02:00"
+  },
+  {
+    "id": "b6_multitasking_myth",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7722925486476773384",
+    "published_at": "2026-12-24T19:35:52.054501+02:00"
   }
 ]

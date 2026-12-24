@@ -911,12 +911,23 @@
     "caption": "قبل ما تجري على كوباية القهوة وأنت لسه قايم… افتح البلكونة أو الشباك ١٠ دقايق لضوء النهار الطبيعي! ☀️🧠\n\nد. أندرو هوبرمان (أستاذ الأعصاب بجامعة ستانفورد) بيأكد إن ضوء الصبح هو اللي بيشغّل «مؤقت التركيز» في مخّك الصبح و«مؤقت النوم العميق» بالليل.\n\nجربها ٣ أيام ولاحظ الفرق في نومك وطاقتك! 🌿\n#نظامي #أندرو_هوبرمان #نوم_صحي #تركيز #عادات_صحية",
     "publish_at": "2026-12-24T14:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false,
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
     "collaborators": [
       "its_karim_abdelaziz"
-    ]
+    ],
+    "ig_status": "published",
+    "published_at": "2026-12-24T19:35:35.651350+02:00",
+    "ig_media_id": "18125031562751222",
+    "permalink": "https://www.instagram.com/p/DhVwJjuFNGt/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-24T19:35:39.178750+02:00",
+    "fb_post_id": "1491203177416349_122115284805567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7722925385587066898",
+    "tt_sent_at": "2026-12-24T19:35:40.806292+02:00"
   },
   {
     "id": "b6_multitasking_myth",
@@ -927,9 +938,20 @@
     "caption": "لما تفتح ٣ حاجات مع بعض وتحس إنك «منجز»… وبعد ساعتين تلاقي نفسك ما خلصتش ولا واحدة منهم! 😅📉\n\nأبحاث علم النفس المعرفي بتوضح إن التنقّل السريع بين المهام بيقلّل إنتاجيتك بنسبة توصل لـ ٤٠٪ ويزوّد الأخطاء.\n\nاقفل كل حاجة وامسك مهمة واحدة بس لمدة ٤٥ دقيقة… وهتشوف الفرق بنفسك! 🌿\n#نظامي #تعدد_المهام #تركيز #مذاكرة #انتاجية",
     "publish_at": "2026-12-24T18:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-24T19:35:48.624434+02:00",
+    "ig_media_id": "18022617548748871",
+    "permalink": "https://www.instagram.com/p/DhVwLCamsSc/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-24T19:35:51.598696+02:00",
+    "fb_post_id": "1491203177416349_122115284973567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7722925486476773384",
+    "tt_sent_at": "2026-12-24T19:35:52.054501+02:00"
   },
   {
     "id": "reel_09_all_in_one",
