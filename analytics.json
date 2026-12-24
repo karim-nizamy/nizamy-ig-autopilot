@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-24T10:12:23.931290+00:00",
+  "updated_at": "2026-12-24T18:43:14.626684+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4626,
-    "reach": 3508,
-    "likes": 234,
+    "views": 4652,
+    "reach": 3525,
+    "likes": 236,
     "comments": 25,
     "shares": 39,
     "saved": 71,
-    "ig_views": 4615,
+    "ig_views": 4641,
     "fb_views": 11,
     "tt_views": 0,
-    "tracked_items": 35
+    "tracked_items": 38
   },
   "format_summary": {
     "carousel": {
       "count": 8,
-      "views": 421,
-      "likes": 37,
+      "views": 433,
+      "likes": 38,
       "comments": 0,
       "saved": 9,
       "shares": 0,
-      "avg_views": 53,
+      "avg_views": 54,
       "avg_comments": 0.0,
       "avg_saved": 1.1
     },
     "story": {
-      "count": 5,
+      "count": 6,
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -38,24 +38,24 @@
       "avg_saved": 0.0
     },
     "post": {
-      "count": 12,
-      "views": 240,
-      "likes": 44,
+      "count": 14,
+      "views": 245,
+      "likes": 45,
       "comments": 0,
       "saved": 15,
       "shares": 1,
-      "avg_views": 20,
+      "avg_views": 18,
       "avg_comments": 0.0,
-      "avg_saved": 1.2
+      "avg_saved": 1.1
     },
     "reel": {
       "count": 10,
-      "views": 3965,
+      "views": 3974,
       "likes": 153,
       "comments": 25,
       "saved": 47,
       "shares": 38,
-      "avg_views": 396,
+      "avg_views": 397,
       "avg_comments": 2.5,
       "avg_saved": 4.7
     }
@@ -497,8 +497,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18104246090672154",
-        "views": 1260,
-        "reach": 1018,
+        "views": 1262,
+        "reach": 1019,
         "likes": 22,
         "comments_count": 8,
         "shares": 3,
@@ -585,13 +585,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 1263,
-        "reach": 1021,
+        "views": 1265,
+        "reach": 1022,
         "likes": 23,
         "comments": 8,
         "shares": 3,
         "saved": 16,
-        "score": 2187
+        "score": 2189
       },
       "comments": [
         {
@@ -778,7 +778,7 @@
       "ig": {
         "media_id": "17906903595610197",
         "views": 1489,
-        "reach": 1262,
+        "reach": 1264,
         "likes": 82,
         "comments_count": 15,
         "shares": 26,
@@ -920,7 +920,7 @@
       "tt": null,
       "totals": {
         "views": 1490,
-        "reach": 1263,
+        "reach": 1265,
         "likes": 82,
         "comments": 15,
         "shares": 26,
@@ -1431,9 +1431,9 @@
       "type": "carousel",
       "ig": {
         "media_id": "17890520172625877",
-        "views": 125,
-        "reach": 40,
-        "likes": 7,
+        "views": 129,
+        "reach": 42,
+        "likes": 8,
         "comments_count": 0,
         "shares": 0,
         "saved": 2,
@@ -1454,13 +1454,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 125,
-        "reach": 40,
-        "likes": 7,
+        "views": 129,
+        "reach": 42,
+        "likes": 8,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 241
+        "score": 253
       },
       "comments": []
     },
@@ -1507,8 +1507,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18358442062264275",
-        "views": 234,
-        "reach": 210,
+        "views": 235,
+        "reach": 211,
         "likes": 7,
         "comments_count": 0,
         "shares": 2,
@@ -1530,13 +1530,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 235,
-        "reach": 211,
+        "views": 236,
+        "reach": 212,
         "likes": 7,
         "comments": 0,
         "shares": 2,
         "saved": 4,
-        "score": 451
+        "score": 452
       },
       "comments": []
     },
@@ -1733,8 +1733,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "18111859301204926",
-        "views": 99,
-        "reach": 22,
+        "views": 107,
+        "reach": 25,
         "likes": 2,
         "comments_count": 0,
         "shares": 0,
@@ -1756,13 +1756,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 99,
-        "reach": 22,
+        "views": 107,
+        "reach": 25,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 145
+        "score": 153
       },
       "comments": []
     },
@@ -1771,8 +1771,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18085921559759151",
-        "views": 112,
-        "reach": 104,
+        "views": 118,
+        "reach": 108,
         "likes": 3,
         "comments_count": 0,
         "shares": 1,
@@ -1794,13 +1794,126 @@
       },
       "tt": null,
       "totals": {
-        "views": 112,
-        "reach": 104,
+        "views": 118,
+        "reach": 108,
         "likes": 3,
         "comments": 0,
         "shares": 1,
         "saved": 2,
-        "score": 216
+        "score": 222
+      },
+      "comments": []
+    },
+    "b6_story_parkinson": {
+      "id": "b6_story_parkinson",
+      "type": "story",
+      "ig": {
+        "media_id": "17899006200434480",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/stories/nizamy.app/4059158034474719166"
+      },
+      "fb": {
+        "post_id": "1928048665288363",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#100) Tried accessing nonexisting field (likes)"
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 0
+      },
+      "comments": []
+    },
+    "b6_huberman_morning_light": {
+      "id": "b6_huberman_morning_light",
+      "type": "post",
+      "ig": {
+        "media_id": "18125031562751222",
+        "views": 4,
+        "reach": 3,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/DhVwJjuFNGt/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122115284805567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122115284805567228"
+      },
+      "tt": null,
+      "totals": {
+        "views": 4,
+        "reach": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 4
+      },
+      "comments": []
+    },
+    "b6_multitasking_myth": {
+      "id": "b6_multitasking_myth",
+      "type": "post",
+      "ig": {
+        "media_id": "18022617548748871",
+        "views": 1,
+        "reach": 1,
+        "likes": 1,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/p/DhVwLCamsSc/"
+      },
+      "fb": {
+        "post_id": "1491203177416349_122115284973567228",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.facebook.com/122113515279567228/posts/122115284973567228"
+      },
+      "tt": null,
+      "totals": {
+        "views": 1,
+        "reach": 1,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 9
       },
       "comments": []
     }
