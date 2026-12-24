@@ -889,9 +889,18 @@
     "caption": "",
     "publish_at": "2026-12-24T10:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-24T12:49:37.416555+02:00",
+    "ig_media_id": "17899006200434480",
+    "permalink": "https://www.instagram.com/stories/nizamy.app/4059158034474719166",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-24T12:49:45.031129+02:00",
+    "fb_post_id": "1928048665288363",
+    "tt_published": false,
+    "tt_status": "skipped_unsupported"
   },
   {
     "id": "b6_huberman_morning_light",

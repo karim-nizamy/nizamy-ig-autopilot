@@ -1144,5 +1144,29 @@
     "status": "draft_sent",
     "tt_publish_id": "v_inbox_file~v2.7722571364180199431",
     "published_at": "2026-12-23T20:42:42.861668+02:00"
+  },
+  {
+    "id": "b6_story_parkinson",
+    "type": "story",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "17899006200434480",
+    "creation_id": "17933588019260060",
+    "permalink": "https://www.instagram.com/stories/nizamy.app/4059158034474719166",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b6_story_parkinson.jpg"
+    ],
+    "published_at": "2026-12-24T12:49:37.416555+02:00"
+  },
+  {
+    "id": "b6_story_parkinson",
+    "type": "story",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1928048665288363",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b6_story_parkinson.jpg"
+    ],
+    "published_at": "2026-12-24T12:49:45.031129+02:00"
   }
 ]
