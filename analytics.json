@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-24T18:43:14.626684+00:00",
+  "updated_at": "2026-12-25T01:18:47.709745+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4652,
-    "reach": 3525,
-    "likes": 236,
+    "views": 4695,
+    "reach": 3535,
+    "likes": 240,
     "comments": 25,
     "shares": 39,
-    "saved": 71,
-    "ig_views": 4641,
+    "saved": 73,
+    "ig_views": 4684,
     "fb_views": 11,
     "tt_views": 0,
-    "tracked_items": 38
+    "tracked_items": 39
   },
   "format_summary": {
     "carousel": {
       "count": 8,
-      "views": 433,
-      "likes": 38,
+      "views": 463,
+      "likes": 39,
       "comments": 0,
       "saved": 9,
       "shares": 0,
-      "avg_views": 54,
+      "avg_views": 58,
       "avg_comments": 0.0,
       "avg_saved": 1.1
     },
@@ -39,25 +39,25 @@
     },
     "post": {
       "count": 14,
-      "views": 245,
-      "likes": 45,
+      "views": 250,
+      "likes": 48,
       "comments": 0,
-      "saved": 15,
+      "saved": 16,
       "shares": 1,
       "avg_views": 18,
       "avg_comments": 0.0,
       "avg_saved": 1.1
     },
     "reel": {
-      "count": 10,
-      "views": 3974,
+      "count": 11,
+      "views": 3982,
       "likes": 153,
       "comments": 25,
-      "saved": 47,
+      "saved": 48,
       "shares": 38,
-      "avg_views": 397,
-      "avg_comments": 2.5,
-      "avg_saved": 4.7
+      "avg_views": 362,
+      "avg_comments": 2.3,
+      "avg_saved": 4.4
     }
   },
   "top_ids": [
@@ -779,7 +779,7 @@
         "media_id": "17906903595610197",
         "views": 1489,
         "reach": 1264,
-        "likes": 82,
+        "likes": 81,
         "comments_count": 15,
         "shares": 26,
         "saved": 9,
@@ -921,11 +921,11 @@
       "totals": {
         "views": 1490,
         "reach": 1265,
-        "likes": 82,
+        "likes": 81,
         "comments": 15,
         "shares": 26,
         "saved": 9,
-        "score": 3311
+        "score": 3303
       },
       "comments": [
         {
@@ -1129,8 +1129,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18137427745707278",
-        "views": 145,
-        "reach": 108,
+        "views": 146,
+        "reach": 109,
         "likes": 7,
         "comments_count": 0,
         "shares": 0,
@@ -1152,13 +1152,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 146,
-        "reach": 109,
+        "views": 147,
+        "reach": 110,
         "likes": 8,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 270
+        "score": 271
       },
       "comments": []
     },
@@ -1243,8 +1243,8 @@
       "type": "reel",
       "ig": {
         "media_id": "17996014265864354",
-        "views": 143,
-        "reach": 117,
+        "views": 144,
+        "reach": 118,
         "likes": 5,
         "comments_count": 0,
         "shares": 4,
@@ -1266,13 +1266,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 144,
-        "reach": 118,
+        "views": 145,
+        "reach": 119,
         "likes": 6,
         "comments": 0,
         "shares": 4,
         "saved": 3,
-        "score": 362
+        "score": 363
       },
       "comments": []
     },
@@ -1431,8 +1431,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "17890520172625877",
-        "views": 129,
-        "reach": 42,
+        "views": 135,
+        "reach": 44,
         "likes": 8,
         "comments_count": 0,
         "shares": 0,
@@ -1454,13 +1454,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 129,
-        "reach": 42,
+        "views": 135,
+        "reach": 44,
         "likes": 8,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 253
+        "score": 259
       },
       "comments": []
     },
@@ -1469,7 +1469,7 @@
       "type": "post",
       "ig": {
         "media_id": "18086730308353745",
-        "views": 11,
+        "views": 13,
         "reach": 5,
         "likes": 2,
         "comments_count": 0,
@@ -1492,13 +1492,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 11,
+        "views": 13,
         "reach": 5,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 57
+        "score": 59
       },
       "comments": []
     },
@@ -1507,8 +1507,8 @@
       "type": "reel",
       "ig": {
         "media_id": "18358442062264275",
-        "views": 235,
-        "reach": 211,
+        "views": 237,
+        "reach": 212,
         "likes": 7,
         "comments_count": 0,
         "shares": 2,
@@ -1530,13 +1530,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 236,
-        "reach": 212,
+        "views": 238,
+        "reach": 213,
         "likes": 7,
         "comments": 0,
         "shares": 2,
         "saved": 4,
-        "score": 452
+        "score": 454
       },
       "comments": []
     },
@@ -1733,9 +1733,9 @@
       "type": "carousel",
       "ig": {
         "media_id": "18111859301204926",
-        "views": 107,
-        "reach": 25,
-        "likes": 2,
+        "views": 131,
+        "reach": 28,
+        "likes": 3,
         "comments_count": 0,
         "shares": 0,
         "saved": 1,
@@ -1756,13 +1756,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 107,
-        "reach": 25,
-        "likes": 2,
+        "views": 131,
+        "reach": 28,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 153
+        "score": 185
       },
       "comments": []
     },
@@ -1771,7 +1771,7 @@
       "type": "reel",
       "ig": {
         "media_id": "18085921559759151",
-        "views": 118,
+        "views": 119,
         "reach": 108,
         "likes": 3,
         "comments_count": 0,
@@ -1794,13 +1794,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 118,
+        "views": 119,
         "reach": 108,
         "likes": 3,
         "comments": 0,
         "shares": 1,
         "saved": 2,
-        "score": 222
+        "score": 223
       },
       "comments": []
     },
@@ -1846,12 +1846,12 @@
       "type": "post",
       "ig": {
         "media_id": "18125031562751222",
-        "views": 4,
-        "reach": 3,
-        "likes": 0,
+        "views": 6,
+        "reach": 4,
+        "likes": 2,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 1,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhVwJjuFNGt/"
@@ -1869,13 +1869,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 4,
-        "reach": 3,
-        "likes": 0,
+        "views": 6,
+        "reach": 4,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 4
+        "saved": 1,
+        "score": 52
       },
       "comments": []
     },
@@ -1884,9 +1884,9 @@
       "type": "post",
       "ig": {
         "media_id": "18022617548748871",
-        "views": 1,
+        "views": 2,
         "reach": 1,
-        "likes": 1,
+        "likes": 2,
         "comments_count": 0,
         "shares": 0,
         "saved": 0,
@@ -1907,13 +1907,51 @@
       },
       "tt": null,
       "totals": {
-        "views": 1,
+        "views": 2,
+        "reach": 1,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 18
+      },
+      "comments": []
+    },
+    "reel_09_all_in_one": {
+      "id": "reel_09_all_in_one",
+      "type": "reel",
+      "ig": {
+        "media_id": "17966991989998914",
+        "views": 3,
+        "reach": 1,
+        "likes": 1,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 1,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/reel/DhWSbg8hpc6/"
+      },
+      "fb": {
+        "post_id": "1890267961996438",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "/reel/1890267961996438/"
+      },
+      "tt": null,
+      "totals": {
+        "views": 3,
         "reach": 1,
         "likes": 1,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 9
+        "saved": 1,
+        "score": 41
       },
       "comments": []
     }
