@@ -1343,5 +1343,38 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7723290382813104146",
     "published_at": "2026-12-25T19:12:17.662114+02:00"
+  },
+  {
+    "id": "reel_06_ghiras_adhkar",
+    "type": "reel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18143071456651531",
+    "creation_id": "17933942154260060",
+    "permalink": "https://www.instagram.com/reel/DhYzzMQht9N/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_06_Ghiras_Adhkar_V5.mp4"
+    ],
+    "published_at": "2026-12-26T00:05:41.722138+02:00"
+  },
+  {
+    "id": "reel_06_ghiras_adhkar",
+    "type": "reel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1507481411471086",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Reel_06_Ghiras_Adhkar_V5.mp4"
+    ],
+    "published_at": "2026-12-26T00:05:52.838931+02:00",
+    "fb_cover_applied": true
+  },
+  {
+    "id": "reel_06_ghiras_adhkar",
+    "type": "reel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7723366140696807431",
+    "published_at": "2026-12-26T00:05:56.595635+02:00"
   }
 ]
