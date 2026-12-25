@@ -988,9 +988,20 @@
     "caption": "كلمة تستاهل نقف قدامها كل يوم قبل ما نضيّع ساعاتنا من غير ما نحس… 🌿⏳\n\n«إضاعة الوقت أشد من الموت؛ لأن إضاعة الوقت تقطعك عن الله والدار الآخرة، والموت يقطعك عن الدنيا وأهلها.» — الإمام ابن القيم رحمه الله.\n\nاللهم بارك لنا في أوقاتنا وأعمارنا وأعنّا على استغلالها فيما يرضيك. 🤲\n#نظامي #ابن_القيم #قيمة_الوقت #تنظيم_الوقت #تطوير_الذات",
     "publish_at": "2026-12-25T14:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-25T19:11:24.259739+02:00",
+    "ig_media_id": "18134546087485758",
+    "permalink": "https://www.instagram.com/p/DhYSK2NlBwY/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-25T19:11:28.885379+02:00",
+    "fb_post_id": "1491203177416349_122115577227567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7723289627951400968",
+    "tt_sent_at": "2026-12-25T19:11:30.414244+02:00"
   },
   {
     "id": "b7_perfectionism_trap_carousel",
@@ -1004,12 +1015,23 @@
     "caption": "أغلب الوقت اللي بتأجّل فيه مش عشان أنت «كسلان»… عشان مخّك خايف يبدأ في مهمة شكلها ضخم! 🧠⚡\n\nصغّر أول خطوة، اقبل إن البداية تبقى بسيطة، وهتلاقي نفسك ماشي أسرع مما تتخيل.\n\nإيه أكتر مهمة مأجّلها من أول الأسبوع؟ اكتبها في كومنت وابدأ فيها ١٠ دقايق دلوقتي! 👇🌿\n#نظامي #التسويف #المثالية #مذاكرة #تطوير_الذات",
     "publish_at": "2026-12-25T18:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false,
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
     "collaborators": [
       "its_karim_abdelaziz"
-    ]
+    ],
+    "ig_status": "published",
+    "published_at": "2026-12-25T19:12:09.289538+02:00",
+    "ig_media_id": "18142784947730182",
+    "permalink": "https://www.instagram.com/p/DhYSQCDlON3/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-25T19:12:17.314219+02:00",
+    "fb_post_id": "1491203177416349_122115577737567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7723290382813104146",
+    "tt_sent_at": "2026-12-25T19:12:17.662114+02:00"
   },
   {
     "id": "reel_06_ghiras_adhkar",

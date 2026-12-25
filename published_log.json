@@ -1269,5 +1269,79 @@
     "status": "draft_sent",
     "tt_publish_id": "v_inbox_file~v2.7723002751352834066",
     "published_at": "2026-12-25T00:35:55.222116+02:00"
+  },
+  {
+    "id": "b6_ibn_alqayyim_time",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18134546087485758",
+    "creation_id": "17933908413260060",
+    "permalink": "https://www.instagram.com/p/DhYSK2NlBwY/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b6_ibn_alqayyim.jpg"
+    ],
+    "published_at": "2026-12-25T19:11:24.259739+02:00"
+  },
+  {
+    "id": "b6_ibn_alqayyim_time",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122115577227567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b6_ibn_alqayyim.jpg"
+    ],
+    "published_at": "2026-12-25T19:11:28.885379+02:00"
+  },
+  {
+    "id": "b6_ibn_alqayyim_time",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7723289627951400968",
+    "published_at": "2026-12-25T19:11:30.414244+02:00"
+  },
+  {
+    "id": "b7_perfectionism_trap_carousel",
+    "type": "carousel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18142784947730182",
+    "creation_id": "17933908752260060",
+    "permalink": "https://www.instagram.com/p/DhYSQCDlON3/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_perfectionism_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_perfectionism_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_perfectionism_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_perfectionism_4.jpg"
+    ],
+    "published_at": "2026-12-25T19:12:09.289538+02:00",
+    "collaborators": [
+      "its_karim_abdelaziz"
+    ],
+    "collaborators_applied": true
+  },
+  {
+    "id": "b7_perfectionism_trap_carousel",
+    "type": "carousel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122115577737567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_perfectionism_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_perfectionism_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_perfectionism_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_perfectionism_4.jpg"
+    ],
+    "published_at": "2026-12-25T19:12:17.314219+02:00"
+  },
+  {
+    "id": "b7_perfectionism_trap_carousel",
+    "type": "carousel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7723290382813104146",
+    "published_at": "2026-12-25T19:12:17.662114+02:00"
   }
 ]
