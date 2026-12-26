@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-26T01:08:47.688993+00:00",
+  "updated_at": "2026-12-26T09:49:48.844239+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4859,
-    "reach": 3596,
-    "likes": 254,
-    "comments": 25,
+    "views": 4868,
+    "reach": 3599,
+    "likes": 262,
+    "comments": 27,
     "shares": 39,
-    "saved": 76,
-    "ig_views": 4848,
+    "saved": 83,
+    "ig_views": 4857,
     "fb_views": 11,
     "tt_views": 0,
-    "tracked_items": 42
+    "tracked_items": 43
   },
   "format_summary": {
     "carousel": {
       "count": 9,
-      "views": 561,
-      "likes": 44,
+      "views": 565,
+      "likes": 45,
       "comments": 0,
-      "saved": 10,
+      "saved": 11,
       "shares": 0,
-      "avg_views": 62,
+      "avg_views": 63,
       "avg_comments": 0.0,
-      "avg_saved": 1.1
+      "avg_saved": 1.2
     },
     "story": {
-      "count": 6,
+      "count": 7,
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -39,25 +39,25 @@
     },
     "post": {
       "count": 15,
-      "views": 301,
-      "likes": 53,
+      "views": 302,
+      "likes": 55,
       "comments": 0,
-      "saved": 17,
+      "saved": 19,
       "shares": 1,
       "avg_views": 20,
       "avg_comments": 0.0,
-      "avg_saved": 1.1
+      "avg_saved": 1.3
     },
     "reel": {
       "count": 12,
-      "views": 3997,
-      "likes": 157,
-      "comments": 25,
-      "saved": 49,
+      "views": 4001,
+      "likes": 162,
+      "comments": 27,
+      "saved": 53,
       "shares": 38,
       "avg_views": 333,
-      "avg_comments": 2.1,
-      "avg_saved": 4.1
+      "avg_comments": 2.2,
+      "avg_saved": 4.4
     }
   },
   "top_ids": [
@@ -69,13 +69,13 @@
     "reel_01_three_habits",
     "reel_v52_dawrati",
     "reel_v52_finance",
-    "b5_break_trick_carousel",
     "reel_07_90_days",
+    "b5_break_trick_carousel",
     "b6_morning_barakah_carousel",
     "b4_deep_work",
+    "reel_10_monthly_report",
     "b7_perfectionism_trap_carousel",
-    "b1_qa_carousel",
-    "v52_dawrati_guide_carousel"
+    "b1_qa_carousel"
   ],
   "items": {
     "b1_qa_carousel": {
@@ -1657,13 +1657,30 @@
       "type": "reel",
       "ig": {
         "media_id": "17964086094270907",
-        "views": 10,
-        "reach": 5,
-        "likes": 2,
-        "comments_count": 0,
+        "views": 13,
+        "reach": 6,
+        "likes": 4,
+        "comments_count": 2,
         "shares": 0,
-        "saved": 1,
-        "comments": [],
+        "saved": 2,
+        "comments": [
+          {
+            "id": "18109226447041012",
+            "platform": "ig",
+            "author": "nmtbdlrzqbd",
+            "text": "تطبيق ممتاز ماشاء الله تبارك الله ربنا يحفظك ياكيموا",
+            "timestamp": "2026-12-26T06:58:12+0000",
+            "likes": 1,
+            "replies": [
+              {
+                "id": "18121740827604800",
+                "author": "nizamy.app",
+                "text": "@nmtbdlrzqbd ❤️❤️❤️❤️❤️",
+                "timestamp": "2026-12-26T09:13:08+0000"
+              }
+            ]
+          }
+        ],
         "error": null,
         "permalink": "https://www.instagram.com/reel/DhQuD3QOCet/"
       },
@@ -1680,15 +1697,32 @@
       },
       "tt": null,
       "totals": {
-        "views": 10,
-        "reach": 5,
-        "likes": 2,
-        "comments": 0,
+        "views": 13,
+        "reach": 6,
+        "likes": 4,
+        "comments": 2,
         "shares": 0,
-        "saved": 1,
-        "score": 56
+        "saved": 2,
+        "score": 155
       },
-      "comments": []
+      "comments": [
+        {
+          "id": "18109226447041012",
+          "platform": "ig",
+          "author": "nmtbdlrzqbd",
+          "text": "تطبيق ممتاز ماشاء الله تبارك الله ربنا يحفظك ياكيموا",
+          "timestamp": "2026-12-26T06:58:12+0000",
+          "likes": 1,
+          "replies": [
+            {
+              "id": "18121740827604800",
+              "author": "nizamy.app",
+              "text": "@nmtbdlrzqbd ❤️❤️❤️❤️❤️",
+              "timestamp": "2026-12-26T09:13:08+0000"
+            }
+          ]
+        }
+      ]
     },
     "b5_time_thief": {
       "id": "b5_time_thief",
@@ -1735,10 +1769,10 @@
         "media_id": "18111859301204926",
         "views": 144,
         "reach": 34,
-        "likes": 4,
+        "likes": 5,
         "comments_count": 0,
         "shares": 0,
-        "saved": 1,
+        "saved": 2,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhTFXAJj9qe/"
@@ -1758,11 +1792,11 @@
       "totals": {
         "views": 144,
         "reach": 34,
-        "likes": 4,
+        "likes": 5,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 206
+        "saved": 2,
+        "score": 244
       },
       "comments": []
     },
@@ -1773,10 +1807,10 @@
         "media_id": "18085921559759151",
         "views": 121,
         "reach": 109,
-        "likes": 4,
+        "likes": 5,
         "comments_count": 0,
         "shares": 1,
-        "saved": 2,
+        "saved": 3,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/reel/DhTS87XP2Eu/"
@@ -1796,11 +1830,11 @@
       "totals": {
         "views": 121,
         "reach": 109,
-        "likes": 4,
+        "likes": 5,
         "comments": 0,
         "shares": 1,
-        "saved": 2,
-        "score": 233
+        "saved": 3,
+        "score": 271
       },
       "comments": []
     },
@@ -1845,8 +1879,8 @@
       "type": "post",
       "ig": {
         "media_id": "18125031562751222",
-        "views": 39,
-        "reach": 20,
+        "views": 40,
+        "reach": 21,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
@@ -1868,13 +1902,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 39,
-        "reach": 20,
+        "views": 40,
+        "reach": 21,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 93
+        "score": 94
       },
       "comments": []
     },
@@ -1885,10 +1919,10 @@
         "media_id": "18022617548748871",
         "views": 6,
         "reach": 3,
-        "likes": 3,
+        "likes": 4,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 1,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhVwLCamsSc/"
@@ -1908,11 +1942,11 @@
       "totals": {
         "views": 6,
         "reach": 3,
-        "likes": 3,
+        "likes": 4,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 30
+        "saved": 1,
+        "score": 68
       },
       "comments": []
     },
@@ -1960,11 +1994,11 @@
       "ig": {
         "media_id": "18134546087485758",
         "views": 11,
-        "reach": 3,
-        "likes": 2,
+        "reach": 4,
+        "likes": 3,
         "comments_count": 0,
         "shares": 0,
-        "saved": 1,
+        "saved": 2,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhYSK2NlBwY/"
@@ -1983,12 +2017,12 @@
       "tt": null,
       "totals": {
         "views": 11,
-        "reach": 3,
-        "likes": 2,
+        "reach": 4,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 57
+        "saved": 2,
+        "score": 95
       },
       "comments": []
     },
@@ -1997,7 +2031,7 @@
       "type": "carousel",
       "ig": {
         "media_id": "18142784947730182",
-        "views": 77,
+        "views": 81,
         "reach": 22,
         "likes": 4,
         "comments_count": 0,
@@ -2020,13 +2054,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 77,
+        "views": 81,
         "reach": 22,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 139
+        "score": 143
       },
       "comments": []
     },
@@ -2035,12 +2069,12 @@
       "type": "reel",
       "ig": {
         "media_id": "18143071456651531",
-        "views": 5,
+        "views": 6,
         "reach": 5,
-        "likes": 1,
+        "likes": 3,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 2,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/reel/DhYzzMQht9N/"
@@ -2058,13 +2092,50 @@
       },
       "tt": null,
       "totals": {
-        "views": 5,
+        "views": 6,
         "reach": 5,
-        "likes": 1,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 2,
+        "score": 90
+      },
+      "comments": []
+    },
+    "b7_story_10min": {
+      "id": "b7_story_10min",
+      "type": "story",
+      "ig": {
+        "media_id": "18091466309713895",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": null,
+        "permalink": "https://www.instagram.com/stories/nizamy.app/4060568303714062855"
+      },
+      "fb": {
+        "post_id": "4540405239555491",
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "comments": [],
+        "error": "(#100) Tried accessing nonexisting field (likes)"
+      },
+      "tt": null,
+      "totals": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 13
+        "score": 0
       },
       "comments": []
     }
