@@ -1464,5 +1464,38 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7723644153049860148",
     "published_at": "2026-12-26T18:04:16.737675+02:00"
+  },
+  {
+    "id": "v52_reel_03_egyptian_calories",
+    "type": "reel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "17989682465962108",
+    "creation_id": "17934138552260060",
+    "permalink": "https://www.instagram.com/reel/DhbMHdBv7pe/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/reel_06_egyptian_calories_v2.mp4"
+    ],
+    "published_at": "2026-12-26T22:16:58.965590+02:00"
+  },
+  {
+    "id": "v52_reel_03_egyptian_calories",
+    "type": "reel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "29821873027444007",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/reel_06_egyptian_calories_v2.mp4"
+    ],
+    "published_at": "2026-12-26T22:17:11.242406+02:00",
+    "fb_cover_applied": true
+  },
+  {
+    "id": "v52_reel_03_egyptian_calories",
+    "type": "reel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "v_inbox_file~v2.7723708985513330695",
+    "published_at": "2026-12-26T22:17:17.836327+02:00"
   }
 ]
