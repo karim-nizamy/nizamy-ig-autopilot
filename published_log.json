@@ -1400,5 +1400,69 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_story_10min.jpg"
     ],
     "published_at": "2026-12-26T11:31:38.461023+02:00"
+  },
+  {
+    "id": "b7_essentialism",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18221368807361994",
+    "creation_id": "17934097479260060",
+    "permalink": "https://www.instagram.com/p/DhavQFgjXHp/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_essentialism.jpg"
+    ],
+    "published_at": "2026-12-26T18:03:58.351621+02:00"
+  },
+  {
+    "id": "b7_essentialism",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122115864243567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_essentialism.jpg"
+    ],
+    "published_at": "2026-12-26T18:04:02.694801+02:00"
+  },
+  {
+    "id": "b7_essentialism",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7723644055754754068",
+    "published_at": "2026-12-26T18:04:04.315726+02:00"
+  },
+  {
+    "id": "b7_pareto_8020",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18139624444774200",
+    "creation_id": "17934097614260060",
+    "permalink": "https://www.instagram.com/p/DhavRz2DPot/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_pareto_8020.jpg"
+    ],
+    "published_at": "2026-12-26T18:04:12.607779+02:00"
+  },
+  {
+    "id": "b7_pareto_8020",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122115864447567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_pareto_8020.jpg"
+    ],
+    "published_at": "2026-12-26T18:04:16.287038+02:00"
+  },
+  {
+    "id": "b7_pareto_8020",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7723644153049860148",
+    "published_at": "2026-12-26T18:04:16.737675+02:00"
   }
 ]
