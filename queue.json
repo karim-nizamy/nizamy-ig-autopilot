@@ -1068,9 +1068,18 @@
     "caption": "",
     "publish_at": "2026-12-26T10:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-26T11:31:31.459235+02:00",
+    "ig_media_id": "18091466309713895",
+    "permalink": "https://www.instagram.com/stories/nizamy.app/4060568303714062855",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-26T11:31:38.461023+02:00",
+    "fb_post_id": "4540405239555491",
+    "tt_published": false,
+    "tt_status": "skipped_unsupported"
   },
   {
     "id": "b7_essentialism",
