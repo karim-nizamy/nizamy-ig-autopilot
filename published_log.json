@@ -1497,5 +1497,79 @@
     "status": "draft_sent",
     "tt_publish_id": "v_inbox_file~v2.7723708985513330695",
     "published_at": "2026-12-26T22:17:17.836327+02:00"
+  },
+  {
+    "id": "b7_ibn_aljawzi_time",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18394758811232494",
+    "creation_id": "17934352449260060",
+    "permalink": "https://www.instagram.com/p/Dhdgd_Pj2x7/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_ibn_aljawzi.jpg"
+    ],
+    "published_at": "2026-12-27T19:52:36.475365+02:00"
+  },
+  {
+    "id": "b7_ibn_aljawzi_time",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122116212363567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b7_ibn_aljawzi.jpg"
+    ],
+    "published_at": "2026-12-27T19:52:42.219760+02:00"
+  },
+  {
+    "id": "b7_ibn_aljawzi_time",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7724042813389883398",
+    "published_at": "2026-12-27T19:52:45.541707+02:00"
+  },
+  {
+    "id": "b8_brain_dump_carousel",
+    "type": "carousel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18117588383242971",
+    "creation_id": "17934352728260060",
+    "permalink": "https://www.instagram.com/p/Dhdglf6j9L7/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_brain_dump_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_brain_dump_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_brain_dump_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_brain_dump_4.jpg"
+    ],
+    "published_at": "2026-12-27T19:53:38.606179+02:00",
+    "collaborators": [
+      "its_karim_abdelaziz"
+    ],
+    "collaborators_applied": true
+  },
+  {
+    "id": "b8_brain_dump_carousel",
+    "type": "carousel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122116212885567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_brain_dump_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_brain_dump_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_brain_dump_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_brain_dump_4.jpg"
+    ],
+    "published_at": "2026-12-27T19:53:51.325534+02:00"
+  },
+  {
+    "id": "b8_brain_dump_carousel",
+    "type": "carousel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7724042804414105621",
+    "published_at": "2026-12-27T19:53:51.682019+02:00"
   }
 ]
