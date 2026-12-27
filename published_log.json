@@ -1571,5 +1571,45 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7724042804414105621",
     "published_at": "2026-12-27T19:53:51.682019+02:00"
+  },
+  {
+    "id": "v52_carousel_04_egyptian_calories_animated",
+    "type": "carousel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18118843349177812",
+    "creation_id": "17934385401260060",
+    "permalink": "https://www.instagram.com/p/Dhd81ienDcV/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_calories_slide_01.mp4",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_calories_slide_02.mp4",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_calories_slide_03.mp4",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_calories_slide_04.mp4",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_calories_slide_05.mp4"
+    ],
+    "published_at": "2026-12-28T00:00:26.529514+02:00"
+  },
+  {
+    "id": "v52_carousel_04_egyptian_calories_animated",
+    "type": "carousel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "3871563489648601",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_calories_slide_01.mp4",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_calories_slide_02.mp4",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_calories_slide_03.mp4",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_calories_slide_04.mp4",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/v52_calories_slide_05.mp4"
+    ],
+    "published_at": "2026-12-28T00:00:32.006610+02:00"
+  },
+  {
+    "id": "v52_carousel_04_egyptian_calories_animated",
+    "type": "carousel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7724107082672195605",
+    "published_at": "2026-12-28T00:00:33.624030+02:00"
   }
 ]
