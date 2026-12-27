@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-27T05:37:28.822247+00:00",
+  "updated_at": "2026-12-27T13:05:32.643483+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 4948,
-    "reach": 3635,
+    "views": 4955,
+    "reach": 3637,
     "likes": 270,
     "comments": 29,
     "shares": 39,
     "saved": 87,
-    "ig_views": 4937,
+    "ig_views": 4944,
     "fb_views": 11,
     "tt_views": 0,
     "tracked_items": 46
@@ -17,23 +17,23 @@
   "format_summary": {
     "carousel": {
       "count": 9,
-      "views": 596,
+      "views": 608,
       "likes": 46,
       "comments": 0,
       "saved": 11,
       "shares": 0,
-      "avg_views": 66,
+      "avg_views": 68,
       "avg_comments": 0.0,
       "avg_saved": 1.2
     },
     "story": {
       "count": 7,
-      "views": 5,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "avg_views": 1,
+      "avg_views": 0,
       "avg_comments": 0.0,
       "avg_saved": 0.0
     },
@@ -73,8 +73,8 @@
     "b5_break_trick_carousel",
     "b6_morning_barakah_carousel",
     "b4_deep_work",
-    "b6_huberman_morning_light",
     "b7_perfectionism_trap_carousel",
+    "b6_huberman_morning_light",
     "reel_10_monthly_report"
   ],
   "items": {
@@ -1431,8 +1431,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "17890520172625877",
-        "views": 143,
-        "reach": 45,
+        "views": 145,
+        "reach": 46,
         "likes": 8,
         "comments_count": 0,
         "shares": 0,
@@ -1454,13 +1454,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 143,
-        "reach": 45,
+        "views": 145,
+        "reach": 46,
         "likes": 8,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 267
+        "score": 269
       },
       "comments": []
     },
@@ -1767,8 +1767,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "18111859301204926",
-        "views": 150,
-        "reach": 35,
+        "views": 156,
+        "reach": 37,
         "likes": 5,
         "comments_count": 0,
         "shares": 0,
@@ -1790,13 +1790,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 150,
-        "reach": 35,
+        "views": 156,
+        "reach": 37,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 250
+        "score": 256
       },
       "comments": []
     },
@@ -2014,7 +2014,7 @@
       "ig": {
         "media_id": "18134546087485758",
         "views": 13,
-        "reach": 5,
+        "reach": 6,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
@@ -2037,7 +2037,7 @@
       "tt": null,
       "totals": {
         "views": 13,
-        "reach": 5,
+        "reach": 6,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -2051,8 +2051,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "18142784947730182",
-        "views": 106,
-        "reach": 30,
+        "views": 110,
+        "reach": 32,
         "likes": 5,
         "comments_count": 0,
         "shares": 0,
@@ -2074,13 +2074,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 106,
-        "reach": 30,
+        "views": 110,
+        "reach": 32,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 176
+        "score": 180
       },
       "comments": []
     },
@@ -2127,15 +2127,14 @@
       "type": "story",
       "ig": {
         "media_id": "18091466309713895",
-        "views": 5,
-        "reach": 5,
+        "views": 0,
+        "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/stories/nizamy.app/4060568303714062855"
+        "error": "Unsupported get request. Object with ID '18091466309713895' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       },
       "fb": {
         "post_id": "4540405239555491",
@@ -2149,13 +2148,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 5,
-        "reach": 5,
+        "views": 0,
+        "reach": 0,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 5
+        "score": 0
       },
       "comments": []
     },
@@ -2203,7 +2202,7 @@
       "ig": {
         "media_id": "18139624444774200",
         "views": 8,
-        "reach": 2,
+        "reach": 3,
         "likes": 1,
         "comments_count": 0,
         "shares": 0,
@@ -2226,7 +2225,7 @@
       "tt": null,
       "totals": {
         "views": 8,
-        "reach": 2,
+        "reach": 3,
         "likes": 1,
         "comments": 0,
         "shares": 0,
