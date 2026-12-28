@@ -1254,9 +1254,18 @@
     "caption": "",
     "publish_at": "2026-12-28T10:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-28T11:40:10.356529+02:00",
+    "ig_media_id": "18121285216837647",
+    "permalink": "https://www.instagram.com/stories/nizamy.app/4062022215725969329",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-28T11:40:16.981932+02:00",
+    "fb_post_id": "1531752842178264",
+    "tt_published": false,
+    "tt_status": "skipped_unsupported"
   },
   {
     "id": "b8_feynman_technique",
