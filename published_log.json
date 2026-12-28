@@ -1635,5 +1635,73 @@
       "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_story_offline.jpg"
     ],
     "published_at": "2026-12-28T11:40:16.981932+02:00"
+  },
+  {
+    "id": "b8_feynman_technique",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18174047539489496",
+    "creation_id": "17934566931260060",
+    "permalink": "https://www.instagram.com/p/DhgYZUoiaD-/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_feynman.jpg"
+    ],
+    "published_at": "2026-12-28T22:39:47.083343+02:00",
+    "collaborators": [
+      "its_karim_abdelaziz"
+    ],
+    "collaborators_applied": true
+  },
+  {
+    "id": "b8_feynman_technique",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122116567197567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_feynman.jpg"
+    ],
+    "published_at": "2026-12-28T22:39:52.302104+02:00"
+  },
+  {
+    "id": "b8_feynman_technique",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7724457051916699666",
+    "published_at": "2026-12-28T22:39:54.657326+02:00"
+  },
+  {
+    "id": "b8_consistency_30min",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "17924245101523494",
+    "creation_id": "17934567012260060",
+    "permalink": "https://www.instagram.com/p/DhgYb9tiUD7/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_consistency.jpg"
+    ],
+    "published_at": "2026-12-28T22:40:05.459091+02:00"
+  },
+  {
+    "id": "b8_consistency_30min",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122116567323567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_consistency.jpg"
+    ],
+    "published_at": "2026-12-28T22:40:09.148745+02:00"
+  },
+  {
+    "id": "b8_consistency_30min",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7724457041663445000",
+    "published_at": "2026-12-28T22:40:09.983995+02:00"
   }
 ]
