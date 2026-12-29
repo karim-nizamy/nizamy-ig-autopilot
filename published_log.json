@@ -1703,5 +1703,37 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7724457041663445000",
     "published_at": "2026-12-28T22:40:09.983995+02:00"
+  },
+  {
+    "id": "b8_imam_shafii_momentum",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18129022046061121",
+    "creation_id": "17934670779260060",
+    "permalink": "https://www.instagram.com/p/DhiCVs9HdQH/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_shafii.jpg"
+    ],
+    "published_at": "2026-12-29T14:05:30.534360+02:00"
+  },
+  {
+    "id": "b8_imam_shafii_momentum",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122116735761567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b8_shafii.jpg"
+    ],
+    "published_at": "2026-12-29T14:05:35.932689+02:00"
+  },
+  {
+    "id": "b8_imam_shafii_momentum",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7724695612851144711",
+    "published_at": "2026-12-29T14:05:37.984384+02:00"
   }
 ]
