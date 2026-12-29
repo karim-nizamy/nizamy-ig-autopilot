@@ -1005,8 +1005,19 @@ def _sync_item_status(item: dict[str, Any], fb_enabled: bool) -> None:
         item["status"] = "pending"
 
 
+def _platform_allowed(item: dict[str, Any], platform: str) -> bool:
+    """Respect optional item['platforms'] list (e.g. ['instagram']) — defaults to all platforms."""
+    plats = item.get("platforms")
+    if not isinstance(plats, list) or not plats:
+        return True
+    allowed = {str(p).strip().lower() for p in plats}
+    return platform.strip().lower() in allowed
+
+
 def _is_tt_eligible(item: dict[str, Any]) -> bool:
     """Return True if an item has not yet been sent or permanently skipped on TikTok."""
+    if not _platform_allowed(item, "tiktok"):
+        return False
     if item.get("tt_published") is True:
         return False
     return item.get("tt_status") not in TT_DONE_STATUSES
@@ -1206,8 +1217,8 @@ def process_queue(
 
         ig_done = _is_ig_done(item)
         fb_done = _is_fb_done(item)
-        ig_pending = (not ig_done) and (not _is_ig_exhausted(item, ig_done))
-        fb_pending = fb_enabled and (not fb_done) and (not _is_fb_exhausted(item))
+        ig_pending = _platform_allowed(item, "instagram") and (not ig_done) and (not _is_ig_exhausted(item, ig_done))
+        fb_pending = fb_enabled and _platform_allowed(item, "facebook") and (not fb_done) and (not _is_fb_exhausted(item))
 
         if not ig_pending and not fb_pending:
             continue

@@ -1401,5 +1401,25 @@
     "status": "pending",
     "ig_published": false,
     "fb_published": false
+  },
+  {
+    "id": "nizamy_island_ep0_launch",
+    "type": "reel",
+    "platforms": [
+      "instagram"
+    ],
+    "files": [
+      "Nizamy_Island_Ep0_V4_Final.mp4"
+    ],
+    "cover_image": "cover_nizamy_island_ep0_v4.jpg",
+    "share_to_feed": true,
+    "caption": "جزيرة واحدة فضلت بعد ما النيزك ضرب الكوكب… والموجة الكبيرة فاضلها 7 ليالي وتغرقها. 🌊🏝️\n\nاللي يتابع الحساب ويكتب كومنت هنا، هيتبنيله بيت باسمه جوه الجزيرة في الحلقة الجاية.\n• أول كومنت: هياخد بيت رقم #1 ويختار اسم أول مسجد في قلب الجزيرة 🕌\n• أول 125 شخص: هما المؤسسين في الصفوف الأولى، وتصويتهم هيحدد مصير الجزيرة كل حلقة 👑\n\nاكتب اسمك (واقتراحك لاسم المسجد لو لحقت أول كومنت) 👇\n\n#جزيرة_نظامي #نظامي #قصص_تفاعلية #عالم_تفاعلي",
+    "publish_at": "2027-01-01T19:30:00+02:00",
+    "approved": true,
+    "status": "pending",
+    "ig_published": false,
+    "fb_published": false,
+    "fb_status": "skipped_ig_only",
+    "tt_status": "skipped_unsupported"
   }
 ]
