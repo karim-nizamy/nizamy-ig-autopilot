@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-28T22:23:18.375842+00:00",
+  "updated_at": "2026-12-29T07:00:48.191877+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 5131,
-    "reach": 3697,
-    "likes": 291,
+    "views": 5141,
+    "reach": 3710,
+    "likes": 308,
     "comments": 31,
     "shares": 39,
-    "saved": 88,
-    "ig_views": 5120,
+    "saved": 89,
+    "ig_views": 5130,
     "fb_views": 11,
     "tt_views": 0,
     "tracked_items": 52
@@ -17,7 +17,7 @@
   "format_summary": {
     "carousel": {
       "count": 11,
-      "views": 736,
+      "views": 739,
       "likes": 50,
       "comments": 0,
       "saved": 11,
@@ -39,14 +39,14 @@
     },
     "post": {
       "count": 20,
-      "views": 361,
-      "likes": 73,
+      "views": 368,
+      "likes": 90,
       "comments": 3,
-      "saved": 23,
+      "saved": 24,
       "shares": 1,
       "avg_views": 18,
       "avg_comments": 0.1,
-      "avg_saved": 1.1
+      "avg_saved": 1.2
     },
     "reel": {
       "count": 13,
@@ -209,7 +209,7 @@
         "post_id": "1491203177416349_122111730561567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -220,11 +220,11 @@
       "totals": {
         "views": 17,
         "reach": 6,
-        "likes": 3,
+        "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 41
+        "score": 49
       },
       "comments": []
     },
@@ -283,7 +283,7 @@
         "post_id": "1491203177416349_122112058077567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -294,11 +294,11 @@
       "totals": {
         "views": 25,
         "reach": 10,
-        "likes": 5,
+        "likes": 6,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 125
+        "score": 133
       },
       "comments": []
     },
@@ -321,7 +321,7 @@
         "post_id": "1491203177416349_122112118101567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -332,11 +332,11 @@
       "totals": {
         "views": 30,
         "reach": 11,
-        "likes": 4,
+        "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 92
+        "score": 100
       },
       "comments": []
     },
@@ -435,7 +435,7 @@
         "post_id": "1491203177416349_122112558777567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -446,11 +446,11 @@
       "totals": {
         "views": 17,
         "reach": 9,
-        "likes": 4,
+        "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 109
+        "score": 117
       },
       "comments": []
     },
@@ -473,7 +473,7 @@
         "post_id": "1491203177416349_122112647841567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -484,11 +484,11 @@
       "totals": {
         "views": 11,
         "reach": 8,
-        "likes": 5,
+        "likes": 6,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 81
+        "score": 89
       },
       "comments": []
     },
@@ -1181,7 +1181,7 @@
         "post_id": "1491203177416349_122113593291567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -1192,11 +1192,11 @@
       "totals": {
         "views": 73,
         "reach": 33,
-        "likes": 8,
+        "likes": 9,
         "comments": 0,
         "shares": 1,
         "saved": 1,
-        "score": 187
+        "score": 195
       },
       "comments": []
     },
@@ -1331,7 +1331,7 @@
         "post_id": "1491203177416349_122113905795567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -1342,11 +1342,11 @@
       "totals": {
         "views": 15,
         "reach": 5,
-        "likes": 4,
+        "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 107
+        "score": 115
       },
       "comments": []
     },
@@ -1369,7 +1369,7 @@
         "post_id": "1491203177416349_122113971021567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -1380,11 +1380,11 @@
       "totals": {
         "views": 9,
         "reach": 5,
-        "likes": 2,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 55
+        "score": 63
       },
       "comments": []
     },
@@ -1483,7 +1483,7 @@
         "post_id": "1491203177416349_122114278059567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -1494,11 +1494,11 @@
       "totals": {
         "views": 13,
         "reach": 5,
-        "likes": 2,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 59
+        "score": 67
       },
       "comments": []
     },
@@ -1595,7 +1595,7 @@
         "post_id": "1491203177416349_122114539053567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -1606,11 +1606,11 @@
       "totals": {
         "views": 17,
         "reach": 5,
-        "likes": 2,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 63
+        "score": 71
       },
       "comments": []
     },
@@ -1633,7 +1633,7 @@
         "post_id": "1491203177416349_122114623203567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -1644,11 +1644,11 @@
       "totals": {
         "views": 19,
         "reach": 5,
-        "likes": 3,
+        "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 73
+        "score": 81
       },
       "comments": []
     },
@@ -1743,7 +1743,7 @@
         "post_id": "1491203177416349_122114883645567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -1754,11 +1754,11 @@
       "totals": {
         "views": 4,
         "reach": 3,
-        "likes": 3,
+        "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 88
+        "score": 96
       },
       "comments": []
     },
@@ -1767,8 +1767,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "18111859301204926",
-        "views": 167,
-        "reach": 39,
+        "views": 168,
+        "reach": 40,
         "likes": 5,
         "comments_count": 0,
         "shares": 0,
@@ -1790,13 +1790,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 167,
-        "reach": 39,
+        "views": 168,
+        "reach": 40,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "score": 267
+        "score": 268
       },
       "comments": []
     },
@@ -1879,8 +1879,8 @@
       "type": "post",
       "ig": {
         "media_id": "18125031562751222",
-        "views": 55,
-        "reach": 29,
+        "views": 56,
+        "reach": 30,
         "likes": 5,
         "comments_count": 1,
         "shares": 0,
@@ -1903,7 +1903,7 @@
         "post_id": "1491203177416349_122115284805567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -1912,13 +1912,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 55,
-        "reach": 29,
-        "likes": 5,
+        "views": 56,
+        "reach": 30,
+        "likes": 6,
         "comments": 1,
         "shares": 0,
         "saved": 2,
-        "score": 180
+        "score": 189
       },
       "comments": [
         {
@@ -1951,7 +1951,7 @@
         "post_id": "1491203177416349_122115284973567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -1962,11 +1962,11 @@
       "totals": {
         "views": 7,
         "reach": 4,
-        "likes": 4,
+        "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 69
+        "score": 77
       },
       "comments": []
     },
@@ -2037,7 +2037,7 @@
         "post_id": "1491203177416349_122115577227567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -2048,11 +2048,11 @@
       "totals": {
         "views": 14,
         "reach": 7,
-        "likes": 4,
+        "likes": 5,
         "comments": 1,
         "shares": 0,
         "saved": 2,
-        "score": 131
+        "score": 139
       },
       "comments": [
         {
@@ -2071,8 +2071,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "18142784947730182",
-        "views": 124,
-        "reach": 33,
+        "views": 126,
+        "reach": 34,
         "likes": 5,
         "comments_count": 0,
         "shares": 0,
@@ -2094,13 +2094,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 124,
-        "reach": 33,
+        "views": 126,
+        "reach": 34,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 194
+        "score": 196
       },
       "comments": []
     },
@@ -2184,7 +2184,7 @@
       "ig": {
         "media_id": "18221368807361994",
         "views": 8,
-        "reach": 5,
+        "reach": 6,
         "likes": 2,
         "comments_count": 0,
         "shares": 0,
@@ -2197,7 +2197,7 @@
         "post_id": "1491203177416349_122115864243567228",
         "views": 0,
         "reach": 0,
-        "likes": 0,
+        "likes": 1,
         "comments_count": 0,
         "shares": 0,
         "comments": [],
@@ -2207,12 +2207,12 @@
       "tt": null,
       "totals": {
         "views": 8,
-        "reach": 5,
-        "likes": 2,
+        "reach": 6,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 54
+        "score": 62
       },
       "comments": []
     },
@@ -2222,7 +2222,7 @@
       "ig": {
         "media_id": "18139624444774200",
         "views": 14,
-        "reach": 6,
+        "reach": 7,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
@@ -2245,7 +2245,7 @@
       "tt": null,
       "totals": {
         "views": 14,
-        "reach": 6,
+        "reach": 7,
         "likes": 4,
         "comments": 0,
         "shares": 0,
@@ -2260,7 +2260,7 @@
       "ig": {
         "media_id": "17989682465962108",
         "views": 18,
-        "reach": 8,
+        "reach": 9,
         "likes": 3,
         "comments_count": 1,
         "shares": 0,
@@ -2293,7 +2293,7 @@
       "tt": null,
       "totals": {
         "views": 18,
-        "reach": 8,
+        "reach": 9,
         "likes": 3,
         "comments": 1,
         "shares": 0,
@@ -2318,7 +2318,7 @@
       "ig": {
         "media_id": "18394758811232494",
         "views": 9,
-        "reach": 5,
+        "reach": 6,
         "likes": 4,
         "comments_count": 1,
         "shares": 0,
@@ -2351,7 +2351,7 @@
       "tt": null,
       "totals": {
         "views": 9,
-        "reach": 5,
+        "reach": 6,
         "likes": 5,
         "comments": 1,
         "shares": 0,
@@ -2376,7 +2376,7 @@
       "ig": {
         "media_id": "18117588383242971",
         "views": 82,
-        "reach": 23,
+        "reach": 24,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
@@ -2399,7 +2399,7 @@
       "tt": null,
       "totals": {
         "views": 82,
-        "reach": 23,
+        "reach": 24,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -2414,7 +2414,7 @@
       "ig": {
         "media_id": "18118843349177812",
         "views": 10,
-        "reach": 4,
+        "reach": 5,
         "likes": 1,
         "comments_count": 0,
         "shares": 0,
@@ -2437,7 +2437,7 @@
       "tt": null,
       "totals": {
         "views": 10,
-        "reach": 4,
+        "reach": 5,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -2488,12 +2488,12 @@
       "type": "post",
       "ig": {
         "media_id": "18174047539489496",
-        "views": 3,
-        "reach": 1,
+        "views": 7,
+        "reach": 3,
         "likes": 1,
         "comments_count": 0,
         "shares": 0,
-        "saved": 0,
+        "saved": 1,
         "comments": [],
         "error": null,
         "permalink": "https://www.instagram.com/p/DhgYZUoiaD-/"
@@ -2511,13 +2511,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 3,
-        "reach": 1,
+        "views": 7,
+        "reach": 3,
         "likes": 2,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "score": 19
+        "saved": 1,
+        "score": 53
       },
       "comments": []
     },
@@ -2526,9 +2526,9 @@
       "type": "post",
       "ig": {
         "media_id": "17924245101523494",
-        "views": 1,
-        "reach": 0,
-        "likes": 1,
+        "views": 3,
+        "reach": 2,
+        "likes": 2,
         "comments_count": 0,
         "shares": 0,
         "saved": 0,
@@ -2549,13 +2549,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 1,
-        "reach": 0,
-        "likes": 2,
+        "views": 3,
+        "reach": 2,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 17
+        "score": 27
       },
       "comments": []
     }
