@@ -1735,5 +1735,45 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7724695612851144711",
     "published_at": "2026-12-29T14:05:37.984384+02:00"
+  },
+  {
+    "id": "b4_dopamine_carousel",
+    "type": "carousel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "17992702011094726",
+    "creation_id": "17934750630260060",
+    "permalink": "https://www.instagram.com/p/Dhi61AVmMt6/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_dopamine_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_dopamine_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_dopamine_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_dopamine_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_dopamine_5.jpg"
+    ],
+    "published_at": "2026-12-29T22:19:04.360055+02:00"
+  },
+  {
+    "id": "b4_dopamine_carousel",
+    "type": "carousel",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122116858197567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_dopamine_1.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_dopamine_2.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_dopamine_3.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_dopamine_4.jpg",
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b4_dopamine_5.jpg"
+    ],
+    "published_at": "2026-12-29T22:19:14.159506+02:00"
+  },
+  {
+    "id": "b4_dopamine_carousel",
+    "type": "carousel",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7724822816813582343",
+    "published_at": "2026-12-29T22:19:16.070993+02:00"
   }
 ]
