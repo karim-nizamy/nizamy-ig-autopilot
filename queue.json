@@ -1379,9 +1379,20 @@
     "caption": "الفرق مش في عدد الساعات اللي بتقعدها على المكتب… الفرق في الطريقة ⚖️📚\n\nساعتين بتركيز صافي ومن غير موبايل بيجيبوا نتيجة أحسن من يوم كامل وإنت مشتّت.\nابعت البوست ده لصاحبك اللي فاتح ١٠ ملازم ومش بيذاكر ولا واحدة 😅👇\n\n#نظامي #مذاكرة #امتحانات #تنظيم_الوقت #تركيز",
     "publish_at": "2026-12-30T14:00:00+02:00",
     "approved": true,
-    "status": "pending",
-    "ig_published": false,
-    "fb_published": false
+    "status": "published",
+    "ig_published": true,
+    "fb_published": true,
+    "ig_status": "published",
+    "published_at": "2026-12-30T16:55:20.163338+02:00",
+    "ig_media_id": "18127840757087779",
+    "permalink": "https://www.instagram.com/p/Dhk6k2YoYtb/",
+    "fb_status": "published",
+    "fb_published_at": "2026-12-30T16:55:24.045423+02:00",
+    "fb_post_id": "1491203177416349_122117043615567228",
+    "tt_published": true,
+    "tt_status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7725110461884385281",
+    "tt_sent_at": "2026-12-30T16:55:25.120477+02:00"
   },
   {
     "id": "b2_qa_carousel",
