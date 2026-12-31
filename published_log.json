@@ -1847,5 +1847,37 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7725134442561374226",
     "published_at": "2026-12-30T18:28:19.520610+02:00"
+  },
+  {
+    "id": "b3_7day_challenge",
+    "type": "post",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "17926339269495278",
+    "creation_id": "17935187193260060",
+    "permalink": "https://www.instagram.com/p/Dhn08XlGruL/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_7day_challenge.jpg"
+    ],
+    "published_at": "2026-12-31T20:03:53.066684+02:00"
+  },
+  {
+    "id": "b3_7day_challenge",
+    "type": "post",
+    "platform": "facebook",
+    "status": "published",
+    "fb_post_id": "1491203177416349_122117424183567228",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/b3_7day_challenge.jpg"
+    ],
+    "published_at": "2026-12-31T20:03:58.329095+02:00"
+  },
+  {
+    "id": "b3_7day_challenge",
+    "type": "post",
+    "platform": "tiktok",
+    "status": "draft_sent",
+    "tt_publish_id": "p_inbox_url~v2.7725530450684299272",
+    "published_at": "2026-12-31T20:04:00.604150+02:00"
   }
 ]
