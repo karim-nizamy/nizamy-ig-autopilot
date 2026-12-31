@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31T06:08:44.313461+00:00",
+  "updated_at": "2026-12-31T14:24:55.426802+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 5287,
-    "reach": 3770,
+    "views": 5292,
+    "reach": 3774,
     "likes": 321,
     "comments": 33,
     "shares": 39,
     "saved": 94,
-    "ig_views": 5274,
+    "ig_views": 5279,
     "fb_views": 13,
     "tt_views": 0,
     "tracked_items": 56
@@ -17,12 +17,12 @@
   "format_summary": {
     "carousel": {
       "count": 13,
-      "views": 798,
+      "views": 800,
       "likes": 54,
       "comments": 0,
       "saved": 12,
       "shares": 0,
-      "avg_views": 61,
+      "avg_views": 62,
       "avg_comments": 0.0,
       "avg_saved": 0.9
     },
@@ -39,7 +39,7 @@
     },
     "post": {
       "count": 22,
-      "views": 441,
+      "views": 444,
       "likes": 99,
       "comments": 3,
       "saved": 28,
@@ -1911,8 +1911,8 @@
       "type": "post",
       "ig": {
         "media_id": "18125031562751222",
-        "views": 59,
-        "reach": 31,
+        "views": 60,
+        "reach": 32,
         "likes": 5,
         "comments_count": 1,
         "shares": 0,
@@ -1944,13 +1944,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 59,
-        "reach": 31,
+        "views": 60,
+        "reach": 32,
         "likes": 6,
         "comments": 1,
         "shares": 0,
         "saved": 2,
-        "score": 192
+        "score": 193
       },
       "comments": [
         {
@@ -2407,8 +2407,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "18117588383242971",
-        "views": 95,
-        "reach": 27,
+        "views": 97,
+        "reach": 28,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
@@ -2430,13 +2430,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 95,
-        "reach": 27,
+        "views": 97,
+        "reach": 28,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 119
+        "score": 121
       },
       "comments": []
     },
@@ -2671,8 +2671,8 @@
       "type": "post",
       "ig": {
         "media_id": "18127840757087779",
-        "views": 9,
-        "reach": 7,
+        "views": 11,
+        "reach": 9,
         "likes": 2,
         "comments_count": 0,
         "shares": 0,
@@ -2694,13 +2694,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 9,
-        "reach": 7,
+        "views": 11,
+        "reach": 9,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 55
+        "score": 57
       },
       "comments": []
     },
