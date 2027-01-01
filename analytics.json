@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31T21:24:27.459234+00:00",
+  "updated_at": "2027-01-01T06:45:09.614269+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 5302,
-    "reach": 3780,
+    "views": 5313,
+    "reach": 3782,
     "likes": 321,
     "comments": 33,
     "shares": 39,
     "saved": 94,
-    "ig_views": 5289,
+    "ig_views": 5300,
     "fb_views": 13,
     "tt_views": 0,
     "tracked_items": 57
@@ -17,7 +17,7 @@
   "format_summary": {
     "carousel": {
       "count": 13,
-      "views": 804,
+      "views": 808,
       "likes": 54,
       "comments": 0,
       "saved": 12,
@@ -39,7 +39,7 @@
     },
     "post": {
       "count": 23,
-      "views": 450,
+      "views": 457,
       "likes": 99,
       "comments": 3,
       "saved": 28,
@@ -2407,8 +2407,8 @@
       "type": "carousel",
       "ig": {
         "media_id": "18117588383242971",
-        "views": 98,
-        "reach": 29,
+        "views": 101,
+        "reach": 30,
         "likes": 3,
         "comments_count": 0,
         "shares": 0,
@@ -2430,13 +2430,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 98,
-        "reach": 29,
+        "views": 101,
+        "reach": 30,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 122
+        "score": 125
       },
       "comments": []
     },
@@ -2709,7 +2709,7 @@
       "type": "carousel",
       "ig": {
         "media_id": "17951424996365364",
-        "views": 11,
+        "views": 12,
         "reach": 6,
         "likes": 2,
         "comments_count": 0,
@@ -2732,13 +2732,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 11,
+        "views": 12,
         "reach": 6,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 1,
-        "score": 57
+        "score": 58
       },
       "comments": []
     },
@@ -2747,8 +2747,8 @@
       "type": "post",
       "ig": {
         "media_id": "17926339269495278",
-        "views": 3,
-        "reach": 2,
+        "views": 10,
+        "reach": 3,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
@@ -2770,13 +2770,13 @@
       },
       "tt": null,
       "totals": {
-        "views": 3,
-        "reach": 2,
+        "views": 10,
+        "reach": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 3
+        "score": 10
       },
       "comments": []
     }
