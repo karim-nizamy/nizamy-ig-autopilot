@@ -1879,5 +1879,18 @@
     "status": "draft_sent",
     "tt_publish_id": "p_inbox_url~v2.7725530450684299272",
     "published_at": "2026-12-31T20:04:00.604150+02:00"
+  },
+  {
+    "id": "nizamy_island_ep0_launch",
+    "type": "reel",
+    "platform": "instagram",
+    "status": "published",
+    "ig_media_id": "18156425761549037",
+    "creation_id": "17935448016260060",
+    "permalink": "https://www.instagram.com/reel/DhqWhvvhQNj/",
+    "media_urls": [
+      "https://karim-nizamy.github.io/nizamy-ig-autopilot/ig_queue/Nizamy_Island_Ep0_V4_Final.mp4"
+    ],
+    "published_at": "2027-01-01T19:36:32.596742+02:00"
   }
 ]
