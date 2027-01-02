@@ -1,30 +1,30 @@
 {
-  "updated_at": "2027-01-02T05:59:41.456400+00:00",
+  "updated_at": "2027-01-02T13:33:51.328639+00:00",
   "tiktok_status": "scope_not_authorized: The user did not authorize the scope required for completing this request.",
   "tiktok_unmatched_videos": 0,
   "totals": {
-    "views": 5382,
-    "reach": 3806,
-    "likes": 327,
-    "comments": 35,
-    "shares": 40,
-    "saved": 98,
-    "ig_views": 5369,
-    "fb_views": 13,
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_views": 0,
+    "fb_views": 0,
     "tt_views": 0,
     "tracked_items": 58
   },
   "format_summary": {
     "carousel": {
       "count": 13,
-      "views": 821,
-      "likes": 54,
+      "views": 0,
+      "likes": 0,
       "comments": 0,
-      "saved": 12,
+      "saved": 0,
       "shares": 0,
-      "avg_views": 63,
+      "avg_views": 0,
       "avg_comments": 0.0,
-      "avg_saved": 0.9
+      "avg_saved": 0.0
     },
     "story": {
       "count": 8,
@@ -39,43 +39,43 @@
     },
     "post": {
       "count": 23,
-      "views": 485,
-      "likes": 101,
-      "comments": 3,
-      "saved": 30,
-      "shares": 1,
-      "avg_views": 21,
-      "avg_comments": 0.1,
-      "avg_saved": 1.3
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "avg_views": 0,
+      "avg_comments": 0.0,
+      "avg_saved": 0.0
     },
     "reel": {
       "count": 14,
-      "views": 4076,
-      "likes": 172,
-      "comments": 32,
-      "saved": 56,
-      "shares": 39,
-      "avg_views": 291,
-      "avg_comments": 2.3,
-      "avg_saved": 4.0
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "avg_views": 0,
+      "avg_comments": 0.0,
+      "avg_saved": 0.0
     }
   },
   "top_ids": [
-    "reel_04_friday_kahf",
-    "reel_03_focus_garden",
+    "b1_qa_carousel",
+    "b2_story_night",
+    "b3_3mistakes_carousel",
+    "b1_typo",
+    "b3_story_midday",
+    "b3_one_percent",
+    "b1_split",
     "reel_05_streak_shield",
-    "reel_08_water_focus",
-    "reel_02_next_saturday",
-    "reel_01_three_habits",
+    "b3_phone_tool",
+    "b1_curve",
+    "reel_03_focus_garden",
+    "b1_story",
+    "v52_launch_carousel",
     "reel_v52_dawrati",
-    "b5_break_trick_carousel",
-    "reel_07_90_days",
-    "reel_v52_finance",
-    "b6_morning_barakah_carousel",
-    "b7_perfectionism_trap_carousel",
-    "b4_deep_work",
-    "b6_huberman_morning_light",
-    "nizamy_island_ep0_launch"
+    "reel_04_friday_kahf"
   ],
   "items": {
     "b1_qa_carousel": {
@@ -83,36 +83,25 @@
       "type": "carousel",
       "ig": {
         "media_id": "18236531911329312",
-        "views": 51,
-        "reach": 17,
-        "likes": 6,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dg5lPvlj-ky/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122111573997567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122111573997567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 51,
-        "reach": 17,
-        "likes": 7,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 137
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -128,18 +117,9 @@
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": "Unsupported get request. Object with ID '17884403109553960' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "1143974905113239",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": "Unsupported get request. Object with ID '1143974905113239' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
         "views": 0,
@@ -157,36 +137,25 @@
       "type": "carousel",
       "ig": {
         "media_id": "18021596249747432",
-        "views": 34,
-        "reach": 12,
-        "likes": 4,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dg7d7SiD6Fe/"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "1491203177416349_122111644773567228",
-        "views": 0,
-        "reach": 0,
-        "likes": 1,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122111644773567228"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 34,
-        "reach": 12,
-        "likes": 5,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 74
+        "score": 0
       },
       "comments": []
     },
@@ -195,36 +164,25 @@
       "type": "post",
       "ig": {
         "media_id": "18503794783119315",
-        "views": 17,
-        "reach": 6,
-        "likes": 3,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dg75EK0l3Q5/"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "1491203177416349_122111730561567228",
-        "views": 0,
-        "reach": 0,
-        "likes": 1,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122111730561567228"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 17,
-        "reach": 6,
-        "likes": 4,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 49
+        "score": 0
       },
       "comments": []
     },
@@ -240,18 +198,9 @@
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": "Unsupported get request. Object with ID '18017810441988888' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "1149958974505197",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": "(#100) Tried accessing nonexisting field (likes)"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
         "views": 0,
@@ -269,36 +218,25 @@
       "type": "post",
       "ig": {
         "media_id": "17946707418398860",
-        "views": 25,
-        "reach": 10,
-        "likes": 5,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dg-BfNGiU65/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122112058077567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122112058077567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 25,
-        "reach": 10,
-        "likes": 6,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 133
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -307,36 +245,25 @@
       "type": "post",
       "ig": {
         "media_id": "17991208388888714",
-        "views": 30,
-        "reach": 11,
-        "likes": 4,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dg-aY8WF0vx/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122112118101567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122112118101567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 30,
-        "reach": 11,
-        "likes": 5,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 100
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -345,112 +272,52 @@
       "type": "reel",
       "ig": {
         "media_id": "17928882339446349",
-        "views": 232,
-        "reach": 166,
-        "likes": 9,
-        "comments_count": 2,
-        "shares": 1,
-        "saved": 3,
-        "comments": [
-          {
-            "id": "18127151267515299",
-            "platform": "ig",
-            "author": "nmtbdlrzqbd",
-            "text": "درع",
-            "timestamp": "2026-12-18T09:06:56+0000",
-            "likes": 0,
-            "replies": []
-          },
-          {
-            "id": "17913360165327866",
-            "platform": "ig",
-            "author": "nmtbdlrzqbd",
-            "text": "ماشاء الله تبارك الله بالتوفيق",
-            "timestamp": "2026-12-18T09:05:30+0000",
-            "likes": 0,
-            "replies": []
-          }
-        ],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/Dg-wkzlu1Gz/"
-      },
-      "fb": {
-        "post_id": "1743535290461323",
-        "views": 2,
-        "reach": 2,
-        "likes": 1,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/1743535290461323/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 234,
-        "reach": 168,
-        "likes": 10,
-        "comments": 2,
-        "shares": 1,
-        "saved": 3,
-        "score": 474
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 0
       },
-      "comments": [
-        {
-          "id": "18127151267515299",
-          "platform": "ig",
-          "author": "nmtbdlrzqbd",
-          "text": "درع",
-          "timestamp": "2026-12-18T09:06:56+0000",
-          "likes": 0,
-          "replies": []
-        },
-        {
-          "id": "17913360165327866",
-          "platform": "ig",
-          "author": "nmtbdlrzqbd",
-          "text": "ماشاء الله تبارك الله بالتوفيق",
-          "timestamp": "2026-12-18T09:05:30+0000",
-          "likes": 0,
-          "replies": []
-        }
-      ]
+      "comments": []
     },
     "b3_phone_tool": {
       "id": "b3_phone_tool",
       "type": "post",
       "ig": {
         "media_id": "17876395083675252",
-        "views": 17,
-        "reach": 9,
-        "likes": 4,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhAnWgCDxIU/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122112558777567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122112558777567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 17,
-        "reach": 9,
-        "likes": 5,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 117
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -459,36 +326,25 @@
       "type": "post",
       "ig": {
         "media_id": "18121434677041073",
-        "views": 11,
-        "reach": 8,
-        "likes": 5,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhBAtm_jk0g/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122112647841567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122112647841567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 11,
-        "reach": 8,
-        "likes": 6,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 89
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -497,200 +353,27 @@
       "type": "reel",
       "ig": {
         "media_id": "18104246090672154",
-        "views": 1267,
-        "reach": 1021,
-        "likes": 22,
-        "comments_count": 10,
-        "shares": 3,
-        "saved": 16,
-        "comments": [
-          {
-            "id": "17937165678164622",
-            "platform": "ig",
-            "author": "vanthros.gaming",
-            "text": "تركيز",
-            "timestamp": "2026-12-30T15:47:17+0000",
-            "likes": 0,
-            "replies": [
-              {
-                "id": "17869164453692830",
-                "author": "nizamy.app",
-                "text": "بعتلك الرابط في الخاص 🌿",
-                "timestamp": "2026-12-30T15:47:28+0000"
-              }
-            ]
-          },
-          {
-            "id": "18238058713334303",
-            "platform": "ig",
-            "author": "nmtbdlrzqbd",
-            "text": "ماشاء الله تبارك الله ممتاز",
-            "timestamp": "2026-12-20T16:56:21+0000",
-            "likes": 0,
-            "replies": [
-              {
-                "id": "18141484099677740",
-                "author": "nizamy.app",
-                "text": "شوف الرسايل عندك، بعتلك التحميل 🤍",
-                "timestamp": "2026-12-20T16:56:26+0000"
-              }
-            ]
-          },
-          {
-            "id": "18084449696448946",
-            "platform": "ig",
-            "author": "hebasaadegy",
-            "text": "😍جميل",
-            "timestamp": "2026-12-17T10:52:14+0000",
-            "likes": 0,
-            "replies": [
-              {
-                "id": "18123846416471477",
-                "author": "nizamy.app",
-                "text": "بعتلك الرابط في الخاص 🌿",
-                "timestamp": "2026-12-17T10:52:22+0000"
-              }
-            ]
-          },
-          {
-            "id": "18475767223184247",
-            "platform": "ig",
-            "author": "huss9898ien",
-            "text": "تركيز",
-            "timestamp": "2026-12-17T06:06:21+0000",
-            "likes": 0,
-            "replies": [
-              {
-                "id": "18120305651176706",
-                "author": "nizamy.app",
-                "text": "بعتلك الرابط في الخاص 🌿",
-                "timestamp": "2026-12-17T06:06:30+0000"
-              }
-            ]
-          },
-          {
-            "id": "18140162263672760",
-            "platform": "ig",
-            "author": "its_karim_abdelaziz",
-            "text": "❤️❤️❤️😍🔥",
-            "timestamp": "2026-12-16T20:10:56+0000",
-            "likes": 0,
-            "replies": [
-              {
-                "id": "18100282382657115",
-                "author": "nizamy.app",
-                "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
-                "timestamp": "2026-12-16T20:11:00+0000"
-              }
-            ]
-          }
-        ],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhBVBqaB8Qs/"
-      },
-      "fb": {
-        "post_id": "1459673356332686",
-        "views": 3,
-        "reach": 3,
-        "likes": 1,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/1459673356332686/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 1270,
-        "reach": 1024,
-        "likes": 23,
-        "comments": 10,
-        "shares": 3,
-        "saved": 16,
-        "score": 2244
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 0
       },
-      "comments": [
-        {
-          "id": "17937165678164622",
-          "platform": "ig",
-          "author": "vanthros.gaming",
-          "text": "تركيز",
-          "timestamp": "2026-12-30T15:47:17+0000",
-          "likes": 0,
-          "replies": [
-            {
-              "id": "17869164453692830",
-              "author": "nizamy.app",
-              "text": "بعتلك الرابط في الخاص 🌿",
-              "timestamp": "2026-12-30T15:47:28+0000"
-            }
-          ]
-        },
-        {
-          "id": "18238058713334303",
-          "platform": "ig",
-          "author": "nmtbdlrzqbd",
-          "text": "ماشاء الله تبارك الله ممتاز",
-          "timestamp": "2026-12-20T16:56:21+0000",
-          "likes": 0,
-          "replies": [
-            {
-              "id": "18141484099677740",
-              "author": "nizamy.app",
-              "text": "شوف الرسايل عندك، بعتلك التحميل 🤍",
-              "timestamp": "2026-12-20T16:56:26+0000"
-            }
-          ]
-        },
-        {
-          "id": "18084449696448946",
-          "platform": "ig",
-          "author": "hebasaadegy",
-          "text": "😍جميل",
-          "timestamp": "2026-12-17T10:52:14+0000",
-          "likes": 0,
-          "replies": [
-            {
-              "id": "18123846416471477",
-              "author": "nizamy.app",
-              "text": "بعتلك الرابط في الخاص 🌿",
-              "timestamp": "2026-12-17T10:52:22+0000"
-            }
-          ]
-        },
-        {
-          "id": "18475767223184247",
-          "platform": "ig",
-          "author": "huss9898ien",
-          "text": "تركيز",
-          "timestamp": "2026-12-17T06:06:21+0000",
-          "likes": 0,
-          "replies": [
-            {
-              "id": "18120305651176706",
-              "author": "nizamy.app",
-              "text": "بعتلك الرابط في الخاص 🌿",
-              "timestamp": "2026-12-17T06:06:30+0000"
-            }
-          ]
-        },
-        {
-          "id": "18140162263672760",
-          "platform": "ig",
-          "author": "its_karim_abdelaziz",
-          "text": "❤️❤️❤️😍🔥",
-          "timestamp": "2026-12-16T20:10:56+0000",
-          "likes": 0,
-          "replies": [
-            {
-              "id": "18100282382657115",
-              "author": "nizamy.app",
-              "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
-              "timestamp": "2026-12-16T20:11:00+0000"
-            }
-          ]
-        }
-      ]
+      "comments": []
     },
     "b1_story": {
       "id": "b1_story",
@@ -704,18 +387,9 @@
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": "Unsupported get request. Object with ID '18655654045054256' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "1169974658727856",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": "(#100) Tried accessing nonexisting field (likes)"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
         "views": 0,
@@ -733,36 +407,25 @@
       "type": "carousel",
       "ig": {
         "media_id": "18144137212724614",
-        "views": 28,
-        "reach": 8,
-        "likes": 3,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 0,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhDNAS-DJ6D/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122112951975567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122112951975567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 28,
-        "reach": 8,
-        "likes": 3,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 52
+        "score": 0
       },
       "comments": []
     },
@@ -771,36 +434,25 @@
       "type": "reel",
       "ig": {
         "media_id": "17983997442156587",
-        "views": 162,
-        "reach": 122,
-        "likes": 8,
-        "comments_count": 0,
-        "shares": 1,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhDg7OMvGVC/"
-      },
-      "fb": {
-        "post_id": "2131395047550967",
-        "views": 1,
-        "reach": 1,
+        "views": 0,
+        "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/2131395047550967/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 163,
-        "reach": 123,
-        "likes": 8,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
-        "shares": 1,
-        "saved": 2,
-        "score": 307
+        "shares": 0,
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -809,312 +461,52 @@
       "type": "reel",
       "ig": {
         "media_id": "17906903595610197",
-        "views": 1492,
-        "reach": 1266,
-        "likes": 81,
-        "comments_count": 15,
-        "shares": 26,
-        "saved": 9,
-        "comments": [
-          {
-            "id": "18124847986752999",
-            "platform": "ig",
-            "author": "mohamed_samy203",
-            "text": "نظامي",
-            "timestamp": "2026-12-22T13:09:28+0000",
-            "likes": 0,
-            "replies": [
-              {
-                "id": "17891138082624532",
-                "author": "nizamy.app",
-                "text": "بعتلك الرابط في الخاص 🌿",
-                "timestamp": "2026-12-22T13:09:38+0000"
-              }
-            ]
-          },
-          {
-            "id": "18137490148747242",
-            "platform": "ig",
-            "author": "almostyaya",
-            "text": "❤️",
-            "timestamp": "2026-12-19T22:56:59+0000",
-            "likes": 0,
-            "replies": [
-              {
-                "id": "18081933044450634",
-                "author": "nizamy.app",
-                "text": "شوف الرسايل عندك، بعتلك التحميل 🤍",
-                "timestamp": "2026-12-19T22:57:06+0000"
-              }
-            ]
-          },
-          {
-            "id": "18104243528435513",
-            "platform": "ig",
-            "author": "ahmed_mustafa_449",
-            "text": "نظامي😍❤",
-            "timestamp": "2026-12-18T10:19:58+0000",
-            "likes": 1,
-            "replies": [
-              {
-                "id": "18114289136337291",
-                "author": "nizamy.app",
-                "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
-                "timestamp": "2026-12-18T10:20:05+0000"
-              }
-            ]
-          },
-          {
-            "id": "17870764578680393",
-            "platform": "ig",
-            "author": "aaaa_xxv",
-            "text": "نظامي",
-            "timestamp": "2026-12-18T10:03:24+0000",
-            "likes": 1,
-            "replies": [
-              {
-                "id": "18396616867225175",
-                "author": "nizamy.app",
-                "text": "بعتلك الرابط في الخاص 🌿",
-                "timestamp": "2026-12-18T10:03:33+0000"
-              }
-            ]
-          },
-          {
-            "id": "18129317494933966",
-            "platform": "ig",
-            "author": "rabah_saleem",
-            "text": "نظامي",
-            "timestamp": "2026-12-18T09:45:08+0000",
-            "likes": 1,
-            "replies": [
-              {
-                "id": "18151742785571229",
-                "author": "nizamy.app",
-                "text": "شوف الرسايل عندك، بعتلك التحميل 🤍",
-                "timestamp": "2026-12-18T09:45:16+0000"
-              }
-            ]
-          },
-          {
-            "id": "18661120792048658",
-            "platform": "ig",
-            "author": "_imed.m",
-            "text": "نظامي",
-            "timestamp": "2026-12-18T09:39:04+0000",
-            "likes": 1,
-            "replies": [
-              {
-                "id": "17983339044138350",
-                "author": "nizamy.app",
-                "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
-                "timestamp": "2026-12-18T09:39:20+0000"
-              }
-            ]
-          },
-          {
-            "id": "18068990729523316",
-            "platform": "ig",
-            "author": "myrmyrldbws",
-            "text": "نظامي",
-            "timestamp": "2026-12-18T09:14:33+0000",
-            "likes": 2,
-            "replies": [
-              {
-                "id": "17924680926463884",
-                "author": "nizamy.app",
-                "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
-                "timestamp": "2026-12-18T09:14:43+0000"
-              },
-              {
-                "id": "18362882347171805",
-                "author": "nizamy.app",
-                "text": "اتاكدي انك عاملة فولو و فاتحة الرسايل عشان نعرف نبعتلك اللينك😊💚",
-                "timestamp": "2026-12-18T09:33:30+0000"
-              }
-            ]
-          }
-        ],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhFWnbVTzr8/"
-      },
-      "fb": {
-        "post_id": "1367792615399222",
-        "views": 1,
-        "reach": 1,
+        "views": 0,
+        "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/1367792615399222/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 1493,
-        "reach": 1267,
-        "likes": 81,
-        "comments": 15,
-        "shares": 26,
-        "saved": 9,
-        "score": 3306
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 0
       },
-      "comments": [
-        {
-          "id": "18124847986752999",
-          "platform": "ig",
-          "author": "mohamed_samy203",
-          "text": "نظامي",
-          "timestamp": "2026-12-22T13:09:28+0000",
-          "likes": 0,
-          "replies": [
-            {
-              "id": "17891138082624532",
-              "author": "nizamy.app",
-              "text": "بعتلك الرابط في الخاص 🌿",
-              "timestamp": "2026-12-22T13:09:38+0000"
-            }
-          ]
-        },
-        {
-          "id": "18137490148747242",
-          "platform": "ig",
-          "author": "almostyaya",
-          "text": "❤️",
-          "timestamp": "2026-12-19T22:56:59+0000",
-          "likes": 0,
-          "replies": [
-            {
-              "id": "18081933044450634",
-              "author": "nizamy.app",
-              "text": "شوف الرسايل عندك، بعتلك التحميل 🤍",
-              "timestamp": "2026-12-19T22:57:06+0000"
-            }
-          ]
-        },
-        {
-          "id": "18104243528435513",
-          "platform": "ig",
-          "author": "ahmed_mustafa_449",
-          "text": "نظامي😍❤",
-          "timestamp": "2026-12-18T10:19:58+0000",
-          "likes": 1,
-          "replies": [
-            {
-              "id": "18114289136337291",
-              "author": "nizamy.app",
-              "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
-              "timestamp": "2026-12-18T10:20:05+0000"
-            }
-          ]
-        },
-        {
-          "id": "17870764578680393",
-          "platform": "ig",
-          "author": "aaaa_xxv",
-          "text": "نظامي",
-          "timestamp": "2026-12-18T10:03:24+0000",
-          "likes": 1,
-          "replies": [
-            {
-              "id": "18396616867225175",
-              "author": "nizamy.app",
-              "text": "بعتلك الرابط في الخاص 🌿",
-              "timestamp": "2026-12-18T10:03:33+0000"
-            }
-          ]
-        },
-        {
-          "id": "18129317494933966",
-          "platform": "ig",
-          "author": "rabah_saleem",
-          "text": "نظامي",
-          "timestamp": "2026-12-18T09:45:08+0000",
-          "likes": 1,
-          "replies": [
-            {
-              "id": "18151742785571229",
-              "author": "nizamy.app",
-              "text": "شوف الرسايل عندك، بعتلك التحميل 🤍",
-              "timestamp": "2026-12-18T09:45:16+0000"
-            }
-          ]
-        },
-        {
-          "id": "18661120792048658",
-          "platform": "ig",
-          "author": "_imed.m",
-          "text": "نظامي",
-          "timestamp": "2026-12-18T09:39:04+0000",
-          "likes": 1,
-          "replies": [
-            {
-              "id": "17983339044138350",
-              "author": "nizamy.app",
-              "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
-              "timestamp": "2026-12-18T09:39:20+0000"
-            }
-          ]
-        },
-        {
-          "id": "18068990729523316",
-          "platform": "ig",
-          "author": "myrmyrldbws",
-          "text": "نظامي",
-          "timestamp": "2026-12-18T09:14:33+0000",
-          "likes": 2,
-          "replies": [
-            {
-              "id": "17924680926463884",
-              "author": "nizamy.app",
-              "text": "DMتم يا بطل! الرابط وصلك في ال 👇",
-              "timestamp": "2026-12-18T09:14:43+0000"
-            },
-            {
-              "id": "18362882347171805",
-              "author": "nizamy.app",
-              "text": "اتاكدي انك عاملة فولو و فاتحة الرسايل عشان نعرف نبعتلك اللينك😊💚",
-              "timestamp": "2026-12-18T09:33:30+0000"
-            }
-          ]
-        }
-      ]
+      "comments": []
     },
     "b4_atomic_motion_carousel": {
       "id": "b4_atomic_motion_carousel",
       "type": "carousel",
       "ig": {
         "media_id": "17990352660131203",
-        "views": 25,
-        "reach": 6,
-        "likes": 4,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhFyELECU7H/"
-      },
-      "fb": {
-        "post_id": "2340916199785729",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/2340916199785729/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 25,
-        "reach": 6,
-        "likes": 4,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 117
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1123,36 +515,25 @@
       "type": "carousel",
       "ig": {
         "media_id": "18067885817801495",
-        "views": 33,
-        "reach": 10,
-        "likes": 5,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhGMBZZICFR/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122113327107567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122113327107567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 33,
-        "reach": 10,
-        "likes": 5,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 133
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1161,36 +542,25 @@
       "type": "reel",
       "ig": {
         "media_id": "18137427745707278",
-        "views": 148,
-        "reach": 111,
-        "likes": 7,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
-        "saved": 2,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhGfUyah3y3/"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "1704014161366120",
-        "views": 1,
-        "reach": 1,
-        "likes": 1,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": null,
-        "permalink": "/reel/1704014161366120/"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 149,
-        "reach": 112,
-        "likes": 8,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 273
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1199,36 +569,25 @@
       "type": "post",
       "ig": {
         "media_id": "18461621641122717",
-        "views": 73,
-        "reach": 33,
-        "likes": 8,
-        "comments_count": 0,
-        "shares": 1,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhIV7g9jj-V/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122113593291567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122113593291567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 73,
-        "reach": 33,
-        "likes": 9,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
-        "shares": 1,
-        "saved": 1,
-        "score": 195
+        "shares": 0,
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1237,36 +596,25 @@
       "type": "carousel",
       "ig": {
         "media_id": "18022282601966587",
-        "views": 26,
-        "reach": 6,
-        "likes": 3,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhI0vulDXnC/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122113650081567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122113650081567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 26,
-        "reach": 6,
-        "likes": 4,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 88
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1275,36 +623,25 @@
       "type": "reel",
       "ig": {
         "media_id": "17996014265864354",
-        "views": 146,
-        "reach": 118,
-        "likes": 5,
-        "comments_count": 0,
-        "shares": 4,
-        "saved": 3,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhI-dTKTiBl/"
-      },
-      "fb": {
-        "post_id": "4744594082444398",
-        "views": 1,
-        "reach": 1,
-        "likes": 1,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/4744594082444398/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 147,
-        "reach": 119,
-        "likes": 6,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
-        "shares": 4,
-        "saved": 3,
-        "score": 365
+        "shares": 0,
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1320,18 +657,9 @@
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": "Unsupported get request. Object with ID '18110035022359168' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "1478696357712260",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": "(#100) Tried accessing nonexisting field (likes)"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
         "views": 0,
@@ -1349,36 +677,25 @@
       "type": "post",
       "ig": {
         "media_id": "18185612233449461",
-        "views": 15,
-        "reach": 5,
-        "likes": 4,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhK7D5RDYkh/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122113905795567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122113905795567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 15,
-        "reach": 5,
-        "likes": 5,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 115
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1387,36 +704,25 @@
       "type": "post",
       "ig": {
         "media_id": "17892485655626032",
-        "views": 9,
-        "reach": 5,
-        "likes": 2,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhLXnySlJNZ/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122113971021567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122113971021567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 9,
-        "reach": 5,
-        "likes": 3,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 63
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1425,36 +731,25 @@
       "type": "reel",
       "ig": {
         "media_id": "18104736077449326",
-        "views": 177,
-        "reach": 167,
-        "likes": 4,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 5,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhLkk7RPuC6/"
-      },
-      "fb": {
-        "post_id": "1170512155678341",
-        "views": 1,
-        "reach": 1,
+        "views": 0,
+        "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/1170512155678341/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 178,
-        "reach": 168,
-        "likes": 4,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 5,
-        "score": 360
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1463,36 +758,25 @@
       "type": "carousel",
       "ig": {
         "media_id": "17890520172625877",
-        "views": 159,
-        "reach": 49,
-        "likes": 8,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhNhIQzGlEH/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122114212161567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122114212161567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 159,
-        "reach": 49,
-        "likes": 8,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 283
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1501,36 +785,25 @@
       "type": "post",
       "ig": {
         "media_id": "18086730308353745",
-        "views": 13,
-        "reach": 5,
-        "likes": 2,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhN7nwrH5bd/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122114278059567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122114278059567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 13,
-        "reach": 5,
-        "likes": 3,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 67
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1539,36 +812,25 @@
       "type": "reel",
       "ig": {
         "media_id": "18358442062264275",
-        "views": 240,
-        "reach": 213,
-        "likes": 7,
-        "comments_count": 0,
-        "shares": 2,
-        "saved": 4,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhOJHU1Saaf/"
-      },
-      "fb": {
-        "post_id": "1473782434382090",
-        "views": 1,
-        "reach": 1,
+        "views": 0,
+        "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/1473782434382090/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 241,
-        "reach": 214,
-        "likes": 7,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
-        "shares": 2,
-        "saved": 4,
-        "score": 457
+        "shares": 0,
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1584,18 +846,9 @@
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": "Unsupported get request. Object with ID '18206486422376172' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "3054103271614221",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": "(#100) Tried accessing nonexisting field (likes)"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
         "views": 0,
@@ -1613,36 +866,25 @@
       "type": "post",
       "ig": {
         "media_id": "17948547894402709",
-        "views": 19,
-        "reach": 5,
-        "likes": 2,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhQFf7uodcY/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122114539053567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122114539053567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 19,
-        "reach": 5,
-        "likes": 3,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 73
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1651,36 +893,25 @@
       "type": "post",
       "ig": {
         "media_id": "18156851626579249",
-        "views": 20,
-        "reach": 6,
-        "likes": 3,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhQgfUTjqZH/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122114623203567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122114623203567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 20,
-        "reach": 6,
-        "likes": 4,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 82
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1689,108 +920,52 @@
       "type": "reel",
       "ig": {
         "media_id": "17964086094270907",
-        "views": 14,
-        "reach": 7,
-        "likes": 4,
-        "comments_count": 2,
-        "shares": 0,
-        "saved": 2,
-        "comments": [
-          {
-            "id": "18109226447041012",
-            "platform": "ig",
-            "author": "nmtbdlrzqbd",
-            "text": "تطبيق ممتاز ماشاء الله تبارك الله ربنا يحفظك ياكيموا",
-            "timestamp": "2026-12-26T06:58:12+0000",
-            "likes": 1,
-            "replies": [
-              {
-                "id": "18121740827604800",
-                "author": "nizamy.app",
-                "text": "@nmtbdlrzqbd ❤️❤️❤️❤️❤️",
-                "timestamp": "2026-12-26T09:13:08+0000"
-              }
-            ]
-          }
-        ],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhQuD3QOCet/"
-      },
-      "fb": {
-        "post_id": "1037662135434776",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/1037662135434776/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 14,
-        "reach": 7,
-        "likes": 4,
-        "comments": 2,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 156
+        "saved": 0,
+        "score": 0
       },
-      "comments": [
-        {
-          "id": "18109226447041012",
-          "platform": "ig",
-          "author": "nmtbdlrzqbd",
-          "text": "تطبيق ممتاز ماشاء الله تبارك الله ربنا يحفظك ياكيموا",
-          "timestamp": "2026-12-26T06:58:12+0000",
-          "likes": 1,
-          "replies": [
-            {
-              "id": "18121740827604800",
-              "author": "nizamy.app",
-              "text": "@nmtbdlrzqbd ❤️❤️❤️❤️❤️",
-              "timestamp": "2026-12-26T09:13:08+0000"
-            }
-          ]
-        }
-      ]
+      "comments": []
     },
     "b5_time_thief": {
       "id": "b5_time_thief",
       "type": "post",
       "ig": {
         "media_id": "18347294809261295",
-        "views": 5,
-        "reach": 4,
-        "likes": 3,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhSqcFyDeOx/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122114883645567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122114883645567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 5,
-        "reach": 4,
-        "likes": 4,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 97
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1799,36 +974,25 @@
       "type": "carousel",
       "ig": {
         "media_id": "18111859301204926",
-        "views": 171,
-        "reach": 40,
-        "likes": 5,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhTFXAJj9qe/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122114980965567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122114980965567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 171,
-        "reach": 40,
-        "likes": 5,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 271
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1837,36 +1001,25 @@
       "type": "reel",
       "ig": {
         "media_id": "18085921559759151",
-        "views": 124,
-        "reach": 112,
-        "likes": 6,
-        "comments_count": 0,
-        "shares": 1,
-        "saved": 3,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhTS87XP2Eu/"
-      },
-      "fb": {
-        "post_id": "1180621461603564",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/1180621461603564/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 124,
-        "reach": 112,
-        "likes": 6,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
-        "shares": 1,
-        "saved": 3,
-        "score": 282
+        "shares": 0,
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -1882,18 +1035,9 @@
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": "Unsupported get request. Object with ID '17899006200434480' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "1928048665288363",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": "(#100) Tried accessing nonexisting field (likes)"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
         "views": 0,
@@ -1911,94 +1055,52 @@
       "type": "post",
       "ig": {
         "media_id": "18125031562751222",
-        "views": 61,
-        "reach": 32,
-        "likes": 5,
-        "comments_count": 1,
-        "shares": 0,
-        "saved": 2,
-        "comments": [
-          {
-            "id": "18029409662948230",
-            "platform": "ig",
-            "author": "hebasaadegy",
-            "text": "ماشاءالله صح كلامك 👏👏",
-            "timestamp": "2026-12-26T11:29:30+0000",
-            "likes": 2,
-            "replies": []
-          }
-        ],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhVwJjuFNGt/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122115284805567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122115284805567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 61,
-        "reach": 32,
-        "likes": 6,
-        "comments": 1,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 194
+        "saved": 0,
+        "score": 0
       },
-      "comments": [
-        {
-          "id": "18029409662948230",
-          "platform": "ig",
-          "author": "hebasaadegy",
-          "text": "ماشاءالله صح كلامك 👏👏",
-          "timestamp": "2026-12-26T11:29:30+0000",
-          "likes": 2,
-          "replies": []
-        }
-      ]
+      "comments": []
     },
     "b6_multitasking_myth": {
       "id": "b6_multitasking_myth",
       "type": "post",
       "ig": {
         "media_id": "18022617548748871",
-        "views": 8,
-        "reach": 5,
-        "likes": 4,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhVwLCamsSc/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122115284973567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122115284973567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 8,
-        "reach": 5,
-        "likes": 5,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 78
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2007,36 +1109,25 @@
       "type": "reel",
       "ig": {
         "media_id": "17966991989998914",
-        "views": 10,
-        "reach": 6,
-        "likes": 3,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhWSbg8hpc6/"
-      },
-      "fb": {
-        "post_id": "1890267961996438",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/1890267961996438/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 10,
-        "reach": 6,
-        "likes": 3,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 94
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2045,94 +1136,52 @@
       "type": "post",
       "ig": {
         "media_id": "18134546087485758",
-        "views": 14,
-        "reach": 7,
-        "likes": 4,
-        "comments_count": 1,
-        "shares": 0,
-        "saved": 2,
-        "comments": [
-          {
-            "id": "18097527104292151",
-            "platform": "ig",
-            "author": "nmtbdlrzqbd",
-            "text": "الله يبارك فيك ويجعله في ميزان حسناتك يارب العالمين",
-            "timestamp": "2026-12-28T10:26:58+0000",
-            "likes": 0,
-            "replies": []
-          }
-        ],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhYSK2NlBwY/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122115577227567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122115577227567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 14,
-        "reach": 7,
-        "likes": 5,
-        "comments": 1,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 139
+        "saved": 0,
+        "score": 0
       },
-      "comments": [
-        {
-          "id": "18097527104292151",
-          "platform": "ig",
-          "author": "nmtbdlrzqbd",
-          "text": "الله يبارك فيك ويجعله في ميزان حسناتك يارب العالمين",
-          "timestamp": "2026-12-28T10:26:58+0000",
-          "likes": 0,
-          "replies": []
-        }
-      ]
+      "comments": []
     },
     "b7_perfectionism_trap_carousel": {
       "id": "b7_perfectionism_trap_carousel",
       "type": "carousel",
       "ig": {
         "media_id": "18142784947730182",
-        "views": 138,
-        "reach": 34,
-        "likes": 5,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhYSQCDlON3/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122115577737567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122115577737567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 138,
-        "reach": 34,
-        "likes": 5,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 208
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2141,36 +1190,25 @@
       "type": "reel",
       "ig": {
         "media_id": "18143071456651531",
-        "views": 10,
-        "reach": 9,
-        "likes": 5,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhYzzMQht9N/"
-      },
-      "fb": {
-        "post_id": "1507481411471086",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/1507481411471086/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 10,
-        "reach": 9,
-        "likes": 5,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 110
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2186,18 +1224,9 @@
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": "Unsupported get request. Object with ID '18091466309713895' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "4540405239555491",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": "(#100) Tried accessing nonexisting field (likes)"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
         "views": 0,
@@ -2215,36 +1244,25 @@
       "type": "post",
       "ig": {
         "media_id": "18221368807361994",
-        "views": 8,
-        "reach": 6,
-        "likes": 2,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhavQFgjXHp/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122115864243567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122115864243567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 8,
-        "reach": 6,
-        "likes": 3,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 62
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2253,36 +1271,25 @@
       "type": "post",
       "ig": {
         "media_id": "18139624444774200",
-        "views": 14,
-        "reach": 7,
-        "likes": 3,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhavRz2DPot/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122115864447567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122115864447567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 14,
-        "reach": 7,
-        "likes": 4,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 76
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2291,152 +1298,79 @@
       "type": "reel",
       "ig": {
         "media_id": "17989682465962108",
-        "views": 18,
-        "reach": 9,
-        "likes": 3,
-        "comments_count": 1,
-        "shares": 0,
-        "saved": 1,
-        "comments": [
-          {
-            "id": "18005739864046620",
-            "platform": "ig",
-            "author": "nmtbdlrzqbd",
-            "text": "الله يبارك فيك أحلا تطبيق",
-            "timestamp": "2026-12-27T03:59:13+0000",
-            "likes": 0,
-            "replies": []
-          }
-        ],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhbMHdBv7pe/"
-      },
-      "fb": {
-        "post_id": "29821873027444007",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/29821873027444007/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 18,
-        "reach": 9,
-        "likes": 3,
-        "comments": 1,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 97
+        "saved": 0,
+        "score": 0
       },
-      "comments": [
-        {
-          "id": "18005739864046620",
-          "platform": "ig",
-          "author": "nmtbdlrzqbd",
-          "text": "الله يبارك فيك أحلا تطبيق",
-          "timestamp": "2026-12-27T03:59:13+0000",
-          "likes": 0,
-          "replies": []
-        }
-      ]
+      "comments": []
     },
     "b7_ibn_aljawzi_time": {
       "id": "b7_ibn_aljawzi_time",
       "type": "post",
       "ig": {
         "media_id": "18394758811232494",
-        "views": 10,
-        "reach": 6,
-        "likes": 4,
-        "comments_count": 1,
-        "shares": 0,
-        "saved": 1,
-        "comments": [
-          {
-            "id": "18099664214166107",
-            "platform": "ig",
-            "author": "nmtbdlrzqbd",
-            "text": "اللهم امين يارب العالمين",
-            "timestamp": "2026-12-28T03:59:40+0000",
-            "likes": 0,
-            "replies": []
-          }
-        ],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dhdgd_Pj2x7/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122116212363567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122116212363567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 10,
-        "reach": 6,
-        "likes": 5,
-        "comments": 1,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 105
+        "saved": 0,
+        "score": 0
       },
-      "comments": [
-        {
-          "id": "18099664214166107",
-          "platform": "ig",
-          "author": "nmtbdlrzqbd",
-          "text": "اللهم امين يارب العالمين",
-          "timestamp": "2026-12-28T03:59:40+0000",
-          "likes": 0,
-          "replies": []
-        }
-      ]
+      "comments": []
     },
     "b8_brain_dump_carousel": {
       "id": "b8_brain_dump_carousel",
       "type": "carousel",
       "ig": {
         "media_id": "18117588383242971",
-        "views": 110,
-        "reach": 31,
-        "likes": 3,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 0,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dhdglf6j9L7/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122116212885567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122116212885567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 110,
-        "reach": 31,
-        "likes": 3,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 134
+        "score": 0
       },
       "comments": []
     },
@@ -2445,36 +1379,25 @@
       "type": "carousel",
       "ig": {
         "media_id": "18118843349177812",
-        "views": 12,
-        "reach": 6,
-        "likes": 1,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 0,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dhd81ienDcV/"
-      },
-      "fb": {
-        "post_id": "3871563489648601",
-        "views": 2,
-        "reach": 2,
+        "views": 0,
+        "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "/reel/3871563489648601/"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 14,
-        "reach": 8,
-        "likes": 1,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 22
+        "score": 0
       },
       "comments": []
     },
@@ -2490,18 +1413,9 @@
         "shares": 0,
         "saved": 0,
         "comments": [],
-        "error": "Unsupported get request. Object with ID '18121285216837647' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+        "error": "API access blocked."
       },
-      "fb": {
-        "post_id": "1531752842178264",
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
-        "comments_count": 0,
-        "shares": 0,
-        "comments": [],
-        "error": "(#100) Tried accessing nonexisting field (likes)"
-      },
+      "fb": null,
       "tt": null,
       "totals": {
         "views": 0,
@@ -2519,36 +1433,25 @@
       "type": "post",
       "ig": {
         "media_id": "18174047539489496",
-        "views": 47,
-        "reach": 25,
-        "likes": 3,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhgYZUoiaD-/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122116567197567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122116567197567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 47,
-        "reach": 25,
-        "likes": 4,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 139
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2557,36 +1460,25 @@
       "type": "post",
       "ig": {
         "media_id": "17924245101523494",
-        "views": 17,
-        "reach": 7,
-        "likes": 4,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhgYb9tiUD7/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122116567323567228",
         "views": 0,
         "reach": 0,
-        "likes": 1,
+        "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122116567323567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 17,
-        "reach": 7,
-        "likes": 5,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 87
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2595,36 +1487,25 @@
       "type": "post",
       "ig": {
         "media_id": "18129022046061121",
-        "views": 10,
-        "reach": 6,
-        "likes": 3,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhiCVs9HdQH/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122116735761567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122116735761567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 10,
-        "reach": 6,
-        "likes": 3,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 64
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2633,36 +1514,25 @@
       "type": "carousel",
       "ig": {
         "media_id": "17992702011094726",
-        "views": 17,
-        "reach": 5,
-        "likes": 2,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 0,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dhi61AVmMt6/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122116858197567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122116858197567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 17,
-        "reach": 5,
-        "likes": 2,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "score": 33
+        "score": 0
       },
       "comments": []
     },
@@ -2671,36 +1541,25 @@
       "type": "post",
       "ig": {
         "media_id": "18127840757087779",
-        "views": 11,
-        "reach": 9,
-        "likes": 2,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dhk6k2YoYtb/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122117043615567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122117043615567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 11,
-        "reach": 9,
-        "likes": 2,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 57
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2709,36 +1568,25 @@
       "type": "carousel",
       "ig": {
         "media_id": "17951424996365364",
-        "views": 15,
-        "reach": 7,
-        "likes": 2,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 1,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/DhlFMTPiWvh/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122117074203567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122117074203567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 15,
-        "reach": 7,
-        "likes": 2,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 1,
-        "score": 61
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2747,36 +1595,25 @@
       "type": "post",
       "ig": {
         "media_id": "17926339269495278",
-        "views": 31,
-        "reach": 9,
-        "likes": 2,
-        "comments_count": 0,
-        "shares": 0,
-        "saved": 2,
-        "comments": [],
-        "error": null,
-        "permalink": "https://www.instagram.com/p/Dhn08XlGruL/"
-      },
-      "fb": {
-        "post_id": "1491203177416349_122117424183567228",
         "views": 0,
         "reach": 0,
         "likes": 0,
         "comments_count": 0,
         "shares": 0,
+        "saved": 0,
         "comments": [],
-        "error": null,
-        "permalink": "https://www.facebook.com/122113515279567228/posts/122117424183567228"
+        "error": "API access blocked."
       },
+      "fb": null,
       "tt": null,
       "totals": {
-        "views": 31,
-        "reach": 9,
-        "likes": 2,
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
-        "saved": 2,
-        "score": 107
+        "saved": 0,
+        "score": 0
       },
       "comments": []
     },
@@ -2785,66 +1622,27 @@
       "type": "reel",
       "ig": {
         "media_id": "18156425761549037",
-        "views": 25,
-        "reach": 9,
-        "likes": 4,
-        "comments_count": 2,
-        "shares": 1,
-        "saved": 2,
-        "comments": [
-          {
-            "id": "18042924020888452",
-            "platform": "ig",
-            "author": "its_karim_abdelaziz",
-            "text": "😍🔥🔥🔥🔥🔥",
-            "timestamp": "2027-01-01T18:36:42+0000",
-            "likes": 1,
-            "replies": []
-          },
-          {
-            "id": "18666873229048632",
-            "platform": "ig",
-            "author": "menna_elzarka_",
-            "text": "❤️❤️❤️",
-            "timestamp": "2027-01-01T18:11:13+0000",
-            "likes": 1,
-            "replies": []
-          }
-        ],
-        "error": null,
-        "permalink": "https://www.instagram.com/reel/DhqWhvvhQNj/"
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "shares": 0,
+        "saved": 0,
+        "comments": [],
+        "error": "API access blocked."
       },
       "fb": null,
       "tt": null,
       "totals": {
-        "views": 25,
-        "reach": 9,
-        "likes": 4,
-        "comments": 2,
-        "shares": 1,
-        "saved": 2,
-        "score": 187
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "score": 0
       },
-      "comments": [
-        {
-          "id": "18042924020888452",
-          "platform": "ig",
-          "author": "its_karim_abdelaziz",
-          "text": "😍🔥🔥🔥🔥🔥",
-          "timestamp": "2027-01-01T18:36:42+0000",
-          "likes": 1,
-          "replies": []
-        },
-        {
-          "id": "18666873229048632",
-          "platform": "ig",
-          "author": "menna_elzarka_",
-          "text": "❤️❤️❤️",
-          "timestamp": "2027-01-01T18:11:13+0000",
-          "likes": 1,
-          "replies": []
-        }
-      ]
+      "comments": []
     }
   }
 }
